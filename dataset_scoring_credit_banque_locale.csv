@@ -1,0 +1,2001 @@
+client_id,age,revenu_mensuel,situation_familiale,niveau_etude,statut_emploi,anciennete_emploi,montant_credit,duree_credit,type_contrat,score_interne,retard_paiement_30j,defaut_remboursement
+1,56,185002.0,Célibataire,Secondaire,Informel,209.0,4213121,48,Microcrédit,58.0,Oui,True
+2,69,343722.0,Marié(e),,Indépendant,39.0,4585484,6,Crédit auto,57.0,Oui,False
+3,46,233837.0,Marié(e),Aucun,Informel,141.0,3736788,60,Microcrédit,91.0,Non,False
+4,32,115872.0,Marié(e),Universitaire,Indépendant,102.0,4161818,60,Crédit conso,80.0,Non,False
+5,60,107387.0,Célibataire,Universitaire,Chômeur,123.0,2723383,60,Microcrédit,74.0,Non,False
+6,25,310616.0,Marié(e),Universitaire,Indépendant,122.0,381012,6,Crédit auto,42.0,Non,False
+7,38,101322.0,Divorcé(e),Universitaire,Salarié,99.0,727578,24,Crédit conso,59.0,Non,True
+8,56,281642.0,Célibataire,Secondaire,Indépendant,208.0,4869716,6,Microcrédit,13.0,Non,False
+9,36,294465.0,Célibataire,Aucun,Salarié,164.0,4458355,24,Crédit conso,93.0,Non,False
+10,40,,Marié(e),Secondaire,Salarié,171.0,600162,48,Microcrédit,45.0,Non,False
+11,28,339073.0,Célibataire,Universitaire,Salarié,136.0,2802447,6,Microcrédit,37.0,Non,False
+12,28,78220.0,Célibataire,Secondaire,Informel,57.0,4769893,24,Microcrédit,12.0,Oui,False
+13,41,279645.0,Célibataire,Aucun,Indépendant,147.0,1418737,48,Microcrédit,15.0,Non,True
+14,53,245914.0,Célibataire,Universitaire,Indépendant,108.0,3413019,48,Crédit conso,54.0,Non,True
+15,57,,Marié(e),Aucun,Salarié,120.0,3159848,24,Crédit auto,,Non,True
+16,41,132210.0,Célibataire,Secondaire,Salarié,91.0,4528903,24,Crédit auto,16.0,Oui,True
+17,20,,Marié(e),Universitaire,Chômeur,49.0,2806624,12,Crédit conso,70.0,Non,False
+18,39,411880.0,Marié(e),Secondaire,Indépendant,147.0,3514905,48,Crédit auto,74.0,Non,False
+19,19,371515.0,Marié(e),Aucun,Chômeur,104.0,1601870,24,Crédit conso,15.0,Non,False
+20,41,324208.0,Marié(e),Universitaire,Salarié,163.0,3385160,48,Crédit auto,33.0,Non,False
+21,61,343984.0,Marié(e),Universitaire,Salarié,116.0,4236321,6,Crédit auto,46.0,Non,False
+22,47,334601.0,Célibataire,Universitaire,Informel,26.0,1339783,36,Crédit auto,54.0,Non,True
+23,55,217664.0,Marié(e),Secondaire,Indépendant,199.0,1730913,36,Microcrédit,60.0,Non,True
+24,19,254760.0,Marié(e),Aucun,Salarié,31.0,4659231,60,Crédit conso,97.0,Non,False
+25,38,102749.0,Marié(e),Universitaire,Salarié,0.0,184278,24,Crédit conso,54.0,Non,False
+26,50,241030.0,Marié(e),Secondaire,Informel,16.0,892721,24,Microcrédit,72.0,Oui,False
+27,29,368341.0,Célibataire,Secondaire,Indépendant,136.0,331097,48,Crédit auto,38.0,Non,False
+28,39,183929.0,Célibataire,Universitaire,Indépendant,83.0,2226082,60,Microcrédit,34.0,Non,False
+29,61,352314.0,Marié(e),Secondaire,Salarié,44.0,3458939,24,Crédit conso,,Non,False
+30,42,259158.0,Célibataire,Secondaire,Salarié,223.0,3508530,48,Crédit auto,44.0,Non,True
+31,66,111462.0,Marié(e),Aucun,Chômeur,65.0,2723605,24,Crédit conso,64.0,Non,False
+32,44,139268.0,Célibataire,Secondaire,Salarié,31.0,4587229,48,Microcrédit,34.0,Non,True
+33,59,341930.0,Célibataire,Secondaire,Indépendant,44.0,2288083,24,Crédit conso,54.0,Non,True
+34,45,305252.0,Célibataire,Secondaire,Informel,8.0,1310561,12,Microcrédit,21.0,Non,False
+35,33,260176.0,Célibataire,Universitaire,Salarié,29.0,3061164,48,Crédit auto,13.0,Oui,True
+36,32,222596.0,Marié(e),Universitaire,Indépendant,83.0,2508547,12,Crédit conso,99.0,Non,False
+37,64,271056.0,Célibataire,Secondaire,Indépendant,165.0,3740789,12,Crédit auto,76.0,Non,False
+38,68,338029.0,Divorcé(e),Aucun,Indépendant,59.0,2597663,12,Crédit conso,26.0,Non,False
+39,61,397585.0,Marié(e),Aucun,Indépendant,0.0,301442,12,Crédit conso,82.0,Non,False
+40,69,402368.0,Célibataire,Secondaire,Salarié,4.0,3470690,6,Microcrédit,74.0,Non,False
+41,20,,Marié(e),Universitaire,Indépendant,62.0,1370055,60,Crédit auto,91.0,Non,False
+42,54,232806.0,Marié(e),Universitaire,Indépendant,226.0,367152,36,Crédit conso,62.0,Non,False
+43,68,264624.0,Marié(e),Universitaire,Indépendant,163.0,3791761,6,Crédit conso,93.0,Non,False
+44,24,302212.0,Célibataire,Secondaire,Salarié,64.0,4942812,24,Microcrédit,66.0,Non,True
+45,38,301806.0,Marié(e),Secondaire,Indépendant,77.0,4510025,24,Microcrédit,37.0,Non,False
+46,26,380798.0,Marié(e),Secondaire,Chômeur,200.0,123916,60,Microcrédit,25.0,Non,False
+47,56,461575.0,Célibataire,Aucun,Indépendant,221.0,476141,36,Microcrédit,30.0,Non,False
+48,35,229474.0,Célibataire,Universitaire,Informel,151.0,2067949,36,Microcrédit,86.0,Non,False
+49,21,465588.0,Marié(e),Universitaire,Indépendant,131.0,4303618,36,Microcrédit,51.0,Non,False
+50,42,367223.0,Célibataire,Secondaire,Informel,113.0,4648615,12,Microcrédit,63.0,Non,False
+51,31,239917.0,Marié(e),Universitaire,Chômeur,205.0,3833599,6,Crédit auto,41.0,Non,False
+52,67,399856.0,Célibataire,Secondaire,Salarié,216.0,659003,24,Crédit conso,47.0,Non,False
+53,26,418564.0,Divorcé(e),Secondaire,Indépendant,195.0,2383728,6,Crédit conso,79.0,Non,False
+54,43,203970.0,Marié(e),Secondaire,Salarié,24.0,106680,6,Crédit conso,47.0,Non,False
+55,19,423221.0,Célibataire,Secondaire,Indépendant,201.0,2100377,6,Crédit conso,63.0,Non,False
+56,37,,Célibataire,Aucun,Salarié,226.0,4750671,36,Crédit conso,69.0,Non,False
+57,45,486855.0,Marié(e),Universitaire,Informel,134.0,4875937,60,Microcrédit,86.0,Non,False
+58,64,207596.0,Marié(e),Universitaire,Salarié,233.0,3918434,60,Crédit auto,86.0,Non,False
+59,99,214657.0,Marié(e),Secondaire,Indépendant,140.0,3282838,36,Microcrédit,56.0,Non,False
+60,61,47333.0,Célibataire,Secondaire,Indépendant,195.0,3105319,24,Microcrédit,21.0,Non,False
+61,25,307119.0,Célibataire,Universitaire,Salarié,42.0,68510,24,Microcrédit,62.0,Oui,True
+62,64,287525.0,Célibataire,Universitaire,Chômeur,56.0,3781624,24,Microcrédit,42.0,Non,False
+63,52,968500.0,Marié(e),Universitaire,Informel,163.0,4710009,60,Microcrédit,37.0,Non,False
+64,31,,Célibataire,Secondaire,Indépendant,141.0,3510054,60,Crédit conso,12.0,Non,False
+65,34,118877.0,Célibataire,Universitaire,Indépendant,209.0,2698323,6,Crédit conso,91.0,Oui,True
+66,53,369844.0,Marié(e),Secondaire,Salarié,71.0,4971091,36,Crédit conso,35.0,Non,False
+67,67,201030.0,Divorcé(e),Universitaire,Informel,223.0,986232,12,Microcrédit,63.0,Non,False
+68,57,,Célibataire,Aucun,Salarié,26.0,4998587,6,Microcrédit,49.0,Non,False
+69,21,,Célibataire,Universitaire,Indépendant,127.0,4779686,48,Microcrédit,75.0,Non,False
+70,19,174038.0,Marié(e),Secondaire,Informel,105.0,2018487,60,Crédit auto,77.0,Non,True
+71,23,208768.0,Marié(e),Secondaire,Salarié,164.0,1635508,6,Crédit conso,98.0,Oui,False
+72,59,108803.0,Célibataire,Secondaire,Informel,214.0,1469702,36,Crédit conso,99.0,Non,True
+73,21,298227.0,Divorcé(e),Secondaire,Salarié,70.0,102748,48,Crédit auto,56.0,Non,False
+74,46,208010.0,Marié(e),Universitaire,Chômeur,203.0,4041181,6,Crédit conso,11.0,Non,True
+75,35,363125.0,Célibataire,Universitaire,Salarié,152.0,1161227,36,Crédit auto,51.0,Oui,False
+76,43,,Célibataire,Universitaire,Indépendant,66.0,4147304,36,Microcrédit,43.0,Non,False
+77,61,388444.0,Marié(e),Secondaire,Salarié,89.0,78669,60,Crédit conso,30.0,Oui,False
+78,51,,Marié(e),Universitaire,Informel,,3596226,12,Crédit conso,53.0,Non,False
+79,27,252859.0,Célibataire,Universitaire,Indépendant,105.0,2435835,6,Microcrédit,96.0,Non,False
+80,53,408023.0,Marié(e),Secondaire,Salarié,227.0,2019387,36,Crédit conso,11.0,Non,False
+81,31,,Marié(e),Aucun,Indépendant,78.0,3999905,24,Crédit auto,68.0,Non,False
+82,48,544621.0,Célibataire,Universitaire,Indépendant,95.0,4477974,36,Crédit conso,95.0,Non,False
+83,65,209054.0,Marié(e),Universitaire,Indépendant,92.0,1917691,12,Crédit auto,25.0,Non,False
+84,32,257661.0,Divorcé(e),Universitaire,Informel,73.0,1251934,36,Crédit auto,29.0,Oui,True
+85,25,406870.0,Célibataire,,Indépendant,212.0,53599,60,Crédit auto,,Non,False
+86,31,95646.0,Célibataire,Secondaire,Salarié,125.0,1227089,6,Crédit conso,,Non,True
+87,40,381694.0,Célibataire,Secondaire,Salarié,15.0,3473261,60,Crédit auto,79.0,Non,False
+88,57,293930.0,Marié(e),Universitaire,Indépendant,238.0,2650017,6,Crédit conso,32.0,Oui,True
+89,38,161178.0,Divorcé(e),Universitaire,Indépendant,146.0,1373038,48,Microcrédit,51.0,Oui,True
+90,33,113696.0,Célibataire,Secondaire,Salarié,156.0,2412351,6,Crédit conso,46.0,Oui,True
+91,62,182751.0,Marié(e),Universitaire,Salarié,115.0,695452,48,Microcrédit,,Non,False
+92,35,21518.0,Marié(e),Secondaire,Indépendant,178.0,1705443,60,Crédit conso,15.0,Non,False
+93,64,201046.0,Marié(e),Universitaire,Chômeur,17.0,2151794,24,Crédit conso,46.0,Non,False
+94,41,312255.0,Célibataire,Secondaire,Salarié,185.0,1632185,12,Microcrédit,31.0,Non,True
+95,43,202369.0,Célibataire,Secondaire,Indépendant,171.0,1440688,24,Crédit auto,15.0,Non,False
+96,42,388831.0,Célibataire,Secondaire,Informel,15.0,3939381,48,Crédit auto,41.0,Oui,True
+97,62,415994.0,Marié(e),,Informel,192.0,571315,36,Crédit conso,26.0,Oui,True
+98,58,377564.0,Célibataire,Aucun,Salarié,,1517836,36,Crédit conso,47.0,Non,False
+99,46,273064.0,Divorcé(e),Secondaire,Indépendant,129.0,3348771,24,Microcrédit,26.0,Non,False
+100,32,17532.0,Célibataire,Secondaire,Informel,55.0,1878918,36,Microcrédit,46.0,Non,True
+101,62,179630.0,Célibataire,Universitaire,Salarié,78.0,2788599,48,Crédit conso,32.0,Non,False
+102,18,235796.0,Marié(e),Aucun,Indépendant,102.0,4007887,60,Crédit conso,58.0,Non,False
+103,42,160613.0,Marié(e),Secondaire,Salarié,27.0,2220972,12,Crédit conso,70.0,Non,False
+104,24,236049.0,Célibataire,Aucun,Salarié,192.0,2780502,6,Microcrédit,58.0,Non,False
+105,26,411006.0,Célibataire,Universitaire,Indépendant,4.0,601764,48,Microcrédit,70.0,Non,False
+106,41,85422.0,Divorcé(e),Aucun,Informel,105.0,3651627,48,Microcrédit,86.0,Oui,True
+107,18,431169.0,Célibataire,Universitaire,Salarié,21.0,3862079,6,Crédit conso,41.0,Non,False
+108,61,338472.0,Célibataire,,Indépendant,116.0,1839033,6,Microcrédit,95.0,Oui,False
+109,25,276821.0,Marié(e),Secondaire,Indépendant,99.0,1218931,12,Crédit conso,72.0,Oui,False
+110,41,178638.0,Célibataire,Secondaire,Indépendant,237.0,3265775,12,Crédit conso,16.0,Non,False
+111,28,162604.0,Célibataire,Secondaire,Informel,12.0,4386172,12,Microcrédit,31.0,Non,True
+112,68,,Célibataire,Secondaire,Salarié,,2687108,36,Crédit auto,94.0,Non,True
+113,34,421676.0,Célibataire,Universitaire,Chômeur,143.0,2175258,48,Microcrédit,15.0,Non,True
+114,25,403761.0,Célibataire,Universitaire,Indépendant,232.0,4992422,60,Crédit auto,70.0,Oui,False
+115,52,109371.0,Célibataire,Aucun,Indépendant,85.0,2073106,6,Microcrédit,23.0,Non,False
+116,52,194737.0,Célibataire,Secondaire,Informel,63.0,416074,48,Crédit conso,25.0,Oui,True
+117,50,293314.0,Célibataire,Universitaire,Salarié,31.0,2034030,48,Crédit conso,12.0,Non,False
+118,22,220049.0,Marié(e),Universitaire,Salarié,79.0,3444493,12,Crédit conso,18.0,Non,False
+119,59,58132.0,Célibataire,Aucun,Informel,50.0,316651,12,Crédit conso,56.0,Non,True
+120,56,184222.0,Célibataire,Secondaire,Indépendant,78.0,227375,48,Crédit conso,94.0,Non,True
+121,58,445103.0,Marié(e),Secondaire,Informel,,3298280,12,Crédit conso,51.0,Oui,True
+122,45,,Marié(e),Universitaire,Chômeur,173.0,3351467,36,Crédit auto,51.0,Non,True
+123,24,233653.0,Célibataire,Secondaire,Salarié,179.0,2277666,6,Crédit auto,,Oui,True
+124,26,135482.0,Divorcé(e),Secondaire,Indépendant,105.0,2388500,48,Crédit auto,12.0,Non,False
+125,25,308776.0,Célibataire,Universitaire,Indépendant,62.0,1876669,6,Crédit conso,10.0,Non,False
+126,29,261515.0,Célibataire,Universitaire,Salarié,,4165361,36,Microcrédit,76.0,Oui,False
+127,51,175798.0,Marié(e),Universitaire,Informel,59.0,3675153,12,Microcrédit,80.0,Non,False
+128,50,119534.0,Marié(e),Secondaire,Informel,64.0,2639201,24,Crédit conso,12.0,Non,True
+129,65,390454.0,Célibataire,Secondaire,Indépendant,116.0,1150620,36,Crédit conso,58.0,Non,False
+130,40,89445.0,Célibataire,Universitaire,Salarié,80.0,1058882,24,Microcrédit,76.0,Oui,True
+131,41,300381.0,Marié(e),Secondaire,Salarié,104.0,180436,6,Crédit conso,64.0,Non,False
+132,54,,Célibataire,Secondaire,Salarié,127.0,4333667,48,Crédit conso,13.0,Non,False
+133,52,320721.0,Divorcé(e),Secondaire,Informel,182.0,2468113,12,Crédit conso,40.0,Non,True
+134,61,347029.0,Célibataire,Aucun,Salarié,184.0,1725902,36,Crédit auto,75.0,Non,False
+135,57,359478.0,Marié(e),Secondaire,Informel,219.0,1669530,12,Crédit auto,87.0,Non,True
+136,39,233879.0,Marié(e),Universitaire,Indépendant,70.0,3615117,24,Crédit auto,73.0,Non,False
+137,44,408400.0,Marié(e),Universitaire,Informel,200.0,4650505,24,Crédit conso,40.0,Non,False
+138,52,480779.0,Marié(e),Universitaire,Indépendant,85.0,3183105,60,Crédit auto,72.0,Oui,True
+139,18,217837.0,Marié(e),Secondaire,Indépendant,153.0,3218253,48,Crédit auto,75.0,Non,False
+140,52,204899.0,Célibataire,Secondaire,Indépendant,139.0,3308021,24,Crédit conso,40.0,Non,True
+141,54,264917.0,Célibataire,Aucun,Informel,70.0,4281707,48,Crédit auto,56.0,Non,True
+142,64,202231.0,Célibataire,Universitaire,Indépendant,45.0,447046,60,Crédit auto,31.0,Oui,False
+143,31,187612.0,Marié(e),Secondaire,Indépendant,46.0,3120800,36,Microcrédit,,Non,False
+144,20,196326.0,Marié(e),Universitaire,Indépendant,78.0,2299170,60,Crédit auto,92.0,Non,False
+145,18,,Célibataire,Universitaire,Salarié,165.0,2432800,48,Crédit conso,55.0,Non,False
+146,22,327188.0,Célibataire,Secondaire,Indépendant,,1733415,24,Crédit conso,98.0,Oui,False
+147,43,201905.0,Célibataire,Secondaire,Chômeur,141.0,3513587,6,Crédit conso,67.0,Non,True
+148,31,4487.0,Marié(e),Universitaire,Salarié,129.0,3121097,48,Crédit conso,70.0,Non,True
+149,56,95553.0,Célibataire,Universitaire,Salarié,199.0,3756871,12,Crédit conso,55.0,Non,False
+150,44,,Marié(e),Secondaire,Salarié,126.0,161597,6,Microcrédit,10.0,Non,True
+151,26,37844.0,Divorcé(e),Secondaire,Indépendant,108.0,4417226,48,Crédit conso,34.0,Non,False
+152,32,279299.0,Célibataire,Universitaire,Salarié,118.0,1461379,12,Microcrédit,70.0,Non,False
+153,32,143443.0,Célibataire,Aucun,Indépendant,,2444019,60,Crédit conso,90.0,Non,False
+154,43,259180.0,Célibataire,,Salarié,228.0,3886827,6,Microcrédit,23.0,Oui,False
+155,59,256385.0,Célibataire,Secondaire,Salarié,100.0,4241161,48,Microcrédit,54.0,Non,False
+156,30,262058.0,Célibataire,Secondaire,Informel,160.0,3725555,36,Microcrédit,86.0,Oui,True
+157,68,210557.0,Célibataire,Aucun,Salarié,232.0,4177741,60,Crédit conso,48.0,Non,False
+158,49,207271.0,Marié(e),Secondaire,Chômeur,5.0,1739224,12,Crédit conso,75.0,Non,True
+159,56,177920.0,Célibataire,Secondaire,Salarié,217.0,2510436,36,Microcrédit,41.0,Non,False
+160,66,298389.0,Célibataire,Secondaire,Indépendant,125.0,4592429,24,Microcrédit,67.0,Non,False
+161,69,330519.0,Divorcé(e),Universitaire,Salarié,,1920942,60,Microcrédit,65.0,Non,False
+162,49,128102.0,Marié(e),Universitaire,Salarié,232.0,4122743,60,Crédit conso,15.0,Non,False
+163,21,244837.0,Célibataire,Universitaire,Chômeur,36.0,2943059,48,Microcrédit,98.0,Non,True
+164,47,269658.0,Marié(e),Universitaire,Informel,141.0,244202,48,Crédit conso,76.0,Non,False
+165,54,268377.0,Célibataire,Aucun,Salarié,36.0,4566025,12,Crédit conso,91.0,Non,False
+166,40,266676.0,Marié(e),Secondaire,Indépendant,7.0,3978056,60,Crédit auto,59.0,Oui,True
+167,56,209796.0,Marié(e),Universitaire,Indépendant,230.0,2879380,48,Crédit conso,47.0,Non,False
+168,62,277903.0,Marié(e),Secondaire,Salarié,76.0,2588309,24,Microcrédit,12.0,Non,True
+169,32,311802.0,Célibataire,Secondaire,Salarié,140.0,1665620,48,Crédit auto,14.0,Non,False
+170,60,264103.0,Marié(e),Universitaire,Chômeur,39.0,4851294,60,Crédit conso,33.0,Non,False
+171,46,,Célibataire,Secondaire,Chômeur,106.0,2980424,6,Crédit conso,63.0,Oui,False
+172,53,349035.0,Célibataire,Secondaire,Chômeur,91.0,350767,36,Crédit auto,43.0,Non,False
+173,30,64905.0,Célibataire,Universitaire,Informel,185.0,4028222,60,Crédit conso,,Oui,True
+174,49,344346.0,Célibataire,Universitaire,Indépendant,17.0,4300994,24,Crédit conso,97.0,Non,False
+175,24,284242.0,Célibataire,Secondaire,Salarié,56.0,1197556,60,Crédit auto,57.0,Oui,False
+176,68,138837.0,Marié(e),Universitaire,Salarié,82.0,567926,24,Microcrédit,58.0,Non,False
+177,39,330247.0,Divorcé(e),,Salarié,165.0,971594,60,Microcrédit,43.0,Non,False
+178,45,210167.0,Célibataire,Universitaire,Indépendant,31.0,506082,36,Crédit conso,89.0,Non,False
+179,99,223803.0,Célibataire,Aucun,Informel,213.0,1478094,36,Crédit auto,,Non,False
+180,59,199232.0,Célibataire,Secondaire,Informel,,3766714,24,Crédit conso,27.0,Non,True
+181,62,,Célibataire,Universitaire,Chômeur,204.0,2410406,60,Microcrédit,79.0,Non,True
+182,23,171464.0,Célibataire,Universitaire,Informel,214.0,525197,36,Crédit conso,43.0,Non,False
+183,45,340147.0,Divorcé(e),Universitaire,Chômeur,24.0,1230034,12,Crédit auto,60.0,Non,False
+184,45,236113.0,Célibataire,Secondaire,Salarié,219.0,1340858,60,Crédit conso,77.0,Non,False
+185,61,213579.0,Célibataire,Secondaire,Informel,185.0,4213219,36,Microcrédit,23.0,Non,False
+186,61,325287.0,Célibataire,Universitaire,Indépendant,202.0,1932809,6,Crédit conso,78.0,Non,False
+187,37,218044.0,Marié(e),Secondaire,Salarié,32.0,932517,6,Crédit conso,98.0,Oui,False
+188,47,344817.0,Marié(e),Secondaire,Chômeur,87.0,3154632,12,Microcrédit,17.0,Non,False
+189,28,347959.0,Divorcé(e),Aucun,Informel,193.0,1122374,36,Crédit conso,24.0,Non,False
+190,45,116519.0,Marié(e),Aucun,Salarié,157.0,1505357,6,Microcrédit,92.0,Non,True
+191,42,360926.0,Célibataire,Universitaire,Salarié,208.0,2170179,60,Crédit conso,68.0,Non,False
+192,56,,Célibataire,Universitaire,Indépendant,103.0,550252,48,Microcrédit,20.0,Non,False
+193,50,367158.0,Marié(e),Secondaire,Indépendant,33.0,3765222,36,Crédit conso,29.0,Non,False
+194,18,452835.0,Célibataire,Secondaire,Chômeur,101.0,4302638,12,Microcrédit,64.0,Non,True
+195,44,337483.0,Marié(e),Universitaire,Salarié,126.0,2725059,36,Crédit conso,,Non,False
+196,69,34301.0,Célibataire,Secondaire,Salarié,213.0,470091,24,Microcrédit,91.0,Non,False
+197,30,,Célibataire,Secondaire,Salarié,68.0,4924178,24,Crédit conso,23.0,Non,True
+198,58,474612.0,Marié(e),Universitaire,Salarié,175.0,3349380,6,Crédit conso,67.0,Non,False
+199,20,219696.0,Marié(e),Secondaire,Salarié,39.0,309201,24,Microcrédit,47.0,Oui,False
+200,56,246529.0,Marié(e),Universitaire,Chômeur,178.0,2888339,12,Crédit conso,98.0,Non,False
+201,23,131151.0,Célibataire,Secondaire,Salarié,79.0,4117520,6,Crédit conso,89.0,Non,True
+202,25,281207.0,Marié(e),Secondaire,Indépendant,140.0,4775326,12,Crédit conso,91.0,Non,False
+203,44,376917.0,Célibataire,,Salarié,217.0,1836936,60,Microcrédit,10.0,Non,False
+204,26,319773.0,Célibataire,Universitaire,Salarié,30.0,4555797,12,Crédit auto,74.0,Non,False
+205,54,564196.0,Célibataire,Secondaire,Informel,115.0,4383227,24,Microcrédit,10.0,Non,True
+206,50,253302.0,Célibataire,Secondaire,Indépendant,166.0,2203766,60,Crédit conso,94.0,Non,False
+207,68,86932.0,Célibataire,Universitaire,Informel,62.0,253474,24,Crédit auto,69.0,Non,False
+208,59,267097.0,Célibataire,,Indépendant,,176745,12,Crédit conso,34.0,Non,True
+209,61,8354.0,Célibataire,Secondaire,Salarié,86.0,1852572,24,Crédit conso,19.0,Non,False
+210,41,,Célibataire,Secondaire,Indépendant,,4700325,24,Crédit conso,59.0,Non,False
+211,32,412438.0,Célibataire,Universitaire,Salarié,60.0,3145039,24,Crédit conso,21.0,Non,False
+212,49,282513.0,Célibataire,Aucun,Informel,139.0,2685947,36,Crédit auto,41.0,Non,False
+213,49,267941.0,Célibataire,Aucun,Salarié,77.0,1423651,60,Microcrédit,42.0,Non,False
+214,41,432078.0,Marié(e),Secondaire,Indépendant,183.0,2746939,60,Crédit auto,81.0,Oui,True
+215,58,222940.0,Célibataire,Secondaire,Salarié,17.0,950794,60,Crédit conso,35.0,Non,False
+216,69,376182.0,Célibataire,Universitaire,Indépendant,154.0,1982457,12,Crédit conso,51.0,Non,False
+217,66,262930.0,Célibataire,Universitaire,Chômeur,27.0,1457539,48,Crédit conso,59.0,Non,False
+218,66,288004.0,Marié(e),Universitaire,Indépendant,209.0,2146958,12,Crédit conso,,Non,False
+219,69,128269.0,Marié(e),,Indépendant,79.0,4330424,60,Crédit conso,50.0,Non,False
+220,29,201795.0,Marié(e),Universitaire,Chômeur,179.0,927350,6,Microcrédit,66.0,Oui,True
+221,56,110248.0,Marié(e),Secondaire,Indépendant,15.0,640888,24,Crédit conso,11.0,Non,False
+222,19,240475.0,Célibataire,Universitaire,Salarié,76.0,2713288,24,Crédit auto,79.0,Non,False
+223,20,289040.0,Marié(e),Secondaire,Salarié,185.0,581108,48,Crédit conso,40.0,Non,False
+224,66,138996.0,Marié(e),Secondaire,Informel,220.0,363678,6,Crédit conso,32.0,Non,True
+225,54,454917.0,Célibataire,Universitaire,Informel,136.0,1839087,36,Crédit auto,85.0,Non,True
+226,66,277810.0,Célibataire,Secondaire,Salarié,25.0,3583063,12,Crédit conso,63.0,Oui,True
+227,34,255779.0,Célibataire,Universitaire,Salarié,27.0,2492716,36,Crédit conso,37.0,Non,False
+228,66,326965.0,Divorcé(e),Secondaire,Chômeur,104.0,1277103,6,Crédit conso,88.0,Non,False
+229,19,167107.0,Marié(e),Universitaire,Salarié,76.0,1444208,48,Microcrédit,28.0,Non,False
+230,19,266347.0,Marié(e),Aucun,Indépendant,,2660948,6,Crédit conso,85.0,Non,False
+231,45,178313.0,Célibataire,Universitaire,Salarié,8.0,2886297,48,Crédit conso,57.0,Non,True
+232,40,405867.0,Célibataire,,Informel,174.0,583885,36,Crédit auto,11.0,Non,False
+233,54,144136.0,Célibataire,Secondaire,Salarié,205.0,1841456,36,Crédit conso,20.0,Non,False
+234,49,256316.0,Célibataire,Secondaire,Indépendant,50.0,2661111,6,Crédit conso,53.0,Non,False
+235,50,282931.0,Marié(e),Aucun,Salarié,,4457300,6,Crédit conso,68.0,Non,False
+236,18,289482.0,Marié(e),Secondaire,Indépendant,121.0,3695207,24,Microcrédit,68.0,Oui,False
+237,36,191876.0,Célibataire,Universitaire,Informel,184.0,3180512,48,Crédit conso,47.0,Non,False
+238,19,160449.0,Marié(e),Universitaire,Salarié,31.0,4656302,24,Crédit conso,34.0,Non,True
+239,61,193320.0,Célibataire,Secondaire,Indépendant,229.0,4709664,12,Crédit conso,30.0,Oui,False
+240,43,302832.0,Divorcé(e),Universitaire,Indépendant,194.0,2114731,12,Crédit conso,51.0,Oui,True
+241,49,235615.0,Célibataire,Universitaire,Salarié,56.0,2648677,6,Crédit conso,45.0,Oui,True
+242,23,329620.0,Célibataire,Secondaire,Informel,53.0,908468,36,Crédit conso,18.0,Non,True
+243,49,297700.0,Célibataire,Universitaire,Salarié,,3493214,12,Crédit auto,21.0,Non,False
+244,21,22308.0,Célibataire,Universitaire,Informel,143.0,3085633,12,Crédit auto,19.0,Non,True
+245,28,274749.0,Célibataire,Secondaire,Salarié,61.0,1333224,24,Crédit conso,68.0,Oui,False
+246,34,475045.0,Marié(e),Secondaire,Salarié,83.0,3310564,24,Microcrédit,14.0,Non,False
+247,55,382526.0,Marié(e),Aucun,Salarié,223.0,156998,12,Crédit conso,42.0,Non,True
+248,41,292201.0,Marié(e),Universitaire,Indépendant,,4764714,6,Crédit auto,78.0,Non,False
+249,22,144060.0,Célibataire,Universitaire,Indépendant,22.0,430703,24,Microcrédit,89.0,Non,False
+250,69,297755.0,Marié(e),Universitaire,Informel,16.0,4989179,12,Microcrédit,72.0,Non,False
+251,51,323974.0,Célibataire,Aucun,Salarié,207.0,4668322,36,Microcrédit,38.0,Non,False
+252,23,224625.0,Célibataire,Secondaire,Salarié,165.0,2880273,24,Crédit conso,27.0,Non,False
+253,39,281674.0,Marié(e),Secondaire,Informel,199.0,2748457,12,Microcrédit,,Non,False
+254,28,400966.0,Marié(e),Aucun,Informel,210.0,1578545,48,Crédit auto,62.0,Non,True
+255,65,164272.0,Célibataire,Universitaire,Salarié,157.0,761182,24,Crédit auto,91.0,Non,False
+256,33,144170.0,Célibataire,Universitaire,Indépendant,185.0,130291,48,Crédit auto,41.0,Oui,True
+257,50,319269.0,Divorcé(e),Universitaire,Salarié,225.0,4072610,24,Microcrédit,51.0,Non,False
+258,26,295754.0,Célibataire,Universitaire,Informel,77.0,1789528,24,Crédit auto,56.0,Non,False
+259,23,352883.0,Célibataire,Aucun,Informel,21.0,4824598,60,Crédit conso,40.0,Oui,False
+260,33,,Marié(e),Secondaire,Informel,107.0,2042349,60,Crédit conso,71.0,Oui,True
+261,46,193224.0,Célibataire,Secondaire,Informel,16.0,678556,48,Crédit conso,65.0,Non,False
+262,20,293219.0,Célibataire,Universitaire,Salarié,14.0,3508010,6,Microcrédit,20.0,Non,False
+263,37,135787.0,Célibataire,Universitaire,Informel,113.0,2733838,12,Crédit auto,35.0,Non,True
+264,53,224968.0,Marié(e),Secondaire,Indépendant,47.0,271163,6,Crédit conso,36.0,Non,True
+265,36,300279.0,Marié(e),Secondaire,Salarié,159.0,1947678,6,Microcrédit,92.0,Oui,False
+266,43,213948.0,Marié(e),Aucun,Indépendant,204.0,3321341,60,Crédit auto,66.0,Non,False
+267,20,496805.0,Divorcé(e),Secondaire,Chômeur,212.0,2249223,12,Crédit conso,36.0,Oui,False
+268,36,60781.0,Marié(e),Secondaire,Informel,112.0,3700824,60,Microcrédit,,Non,True
+269,37,195250.0,Célibataire,Secondaire,Salarié,167.0,160572,60,Microcrédit,71.0,Oui,False
+270,49,156222.0,Célibataire,Secondaire,Informel,96.0,2286149,60,Microcrédit,29.0,Non,True
+271,24,179965.0,Marié(e),Universitaire,Informel,184.0,2767159,36,Crédit conso,12.0,Non,False
+272,69,185700.0,Marié(e),Secondaire,Salarié,185.0,859063,6,Crédit conso,25.0,Non,False
+273,58,117357.0,Marié(e),Aucun,Indépendant,90.0,4891712,6,Crédit auto,53.0,Oui,True
+274,50,325270.0,Marié(e),,Informel,226.0,451099,6,Crédit conso,88.0,Non,True
+275,57,195290.0,Célibataire,Secondaire,Indépendant,15.0,4132940,36,Crédit auto,39.0,Non,True
+276,56,266357.0,Célibataire,Secondaire,Salarié,155.0,1246845,24,Crédit conso,49.0,Non,False
+277,35,206517.0,Célibataire,Secondaire,Informel,97.0,2037214,48,Microcrédit,74.0,Non,False
+278,57,180911.0,Célibataire,Secondaire,Chômeur,110.0,326786,48,Crédit conso,38.0,Non,True
+279,18,417227.0,Célibataire,Secondaire,Indépendant,0.0,4133671,36,Crédit conso,39.0,Non,False
+280,28,342293.0,Marié(e),Universitaire,Informel,40.0,4211011,6,Crédit conso,41.0,Non,True
+281,45,63179.0,Marié(e),Secondaire,Salarié,47.0,2777533,48,Crédit conso,19.0,Non,False
+282,42,52586.0,Célibataire,Universitaire,Salarié,158.0,467799,36,Microcrédit,60.0,Oui,False
+283,67,354260.0,Célibataire,Secondaire,Indépendant,163.0,3813901,60,Crédit conso,17.0,Oui,False
+284,40,198014.0,Célibataire,Aucun,Salarié,107.0,4848130,12,Crédit conso,60.0,Non,False
+285,48,85091.0,Célibataire,Secondaire,Informel,160.0,4568462,48,Crédit conso,45.0,Non,True
+286,47,354573.0,Marié(e),Secondaire,Salarié,160.0,2953107,12,Crédit auto,64.0,Non,False
+287,59,266912.0,Marié(e),Universitaire,Indépendant,102.0,4616733,6,Crédit conso,,Non,False
+288,52,275157.0,Marié(e),Universitaire,Salarié,127.0,4874471,48,Microcrédit,45.0,Non,False
+289,24,330953.0,Marié(e),Universitaire,Chômeur,209.0,4334933,36,Crédit auto,65.0,Non,True
+290,33,119002.0,Marié(e),Universitaire,Salarié,,3703432,24,Crédit auto,45.0,Non,False
+291,43,86849.0,Célibataire,Universitaire,Salarié,187.0,2486126,48,Crédit auto,,Non,False
+292,65,408095.0,Célibataire,Secondaire,Salarié,214.0,1406258,48,Microcrédit,93.0,Non,False
+293,69,106283.0,Célibataire,Secondaire,Informel,206.0,2456606,48,Microcrédit,70.0,Non,True
+294,66,127776.0,Divorcé(e),Universitaire,Salarié,217.0,1213842,48,Crédit conso,,Non,True
+295,19,,Célibataire,Universitaire,Salarié,29.0,4691154,36,Crédit conso,90.0,Non,False
+296,18,457994.0,Célibataire,Secondaire,Salarié,216.0,2946283,36,Microcrédit,96.0,Non,False
+297,65,299338.0,Marié(e),Universitaire,Informel,44.0,4323487,24,Microcrédit,34.0,Non,False
+298,29,346540.0,Divorcé(e),Secondaire,Salarié,,110282,36,Microcrédit,73.0,Non,False
+299,22,269616.0,Marié(e),,Salarié,38.0,2205401,36,Microcrédit,69.0,Oui,True
+300,54,189811.0,Célibataire,Secondaire,Salarié,239.0,4776755,6,Crédit conso,66.0,Oui,True
+301,49,313129.0,Célibataire,Universitaire,Indépendant,44.0,173844,6,Crédit conso,,Non,False
+302,26,94338.0,Célibataire,Universitaire,Informel,77.0,4999944,12,Microcrédit,61.0,Non,True
+303,58,140471.0,Célibataire,Secondaire,Indépendant,80.0,2481275,24,Microcrédit,65.0,Non,True
+304,52,323297.0,Célibataire,Aucun,Chômeur,139.0,2121979,6,Crédit auto,72.0,Non,False
+305,36,114274.0,Célibataire,,Chômeur,92.0,3987080,24,Crédit auto,77.0,Non,False
+306,65,231091.0,Divorcé(e),Universitaire,Salarié,31.0,2971580,24,Microcrédit,29.0,Oui,True
+307,33,235648.0,Célibataire,Secondaire,Informel,183.0,4700699,48,Crédit conso,63.0,Non,False
+308,20,197133.0,Marié(e),Secondaire,Informel,23.0,2540388,60,Microcrédit,10.0,Non,False
+309,37,54888.0,Marié(e),Secondaire,Informel,115.0,962234,60,Crédit conso,99.0,Oui,True
+310,41,187107.0,Célibataire,Secondaire,Indépendant,12.0,4226116,60,Crédit auto,19.0,Non,False
+311,50,167503.0,Marié(e),Secondaire,Indépendant,147.0,4243352,24,Crédit auto,32.0,Non,False
+312,41,266143.0,Célibataire,Universitaire,Indépendant,78.0,3074320,48,Crédit auto,60.0,Non,False
+313,69,,Célibataire,Aucun,Informel,55.0,2956809,12,Crédit conso,33.0,Non,True
+314,28,287796.0,Marié(e),Universitaire,Salarié,52.0,2346397,12,Crédit conso,22.0,Non,False
+315,66,182401.0,Célibataire,Secondaire,Salarié,67.0,1597840,60,Microcrédit,38.0,Non,False
+316,25,302277.0,Divorcé(e),Secondaire,Salarié,181.0,1183909,12,Microcrédit,67.0,Non,False
+317,53,94399.0,Célibataire,Secondaire,Salarié,33.0,3891313,48,Crédit conso,52.0,Oui,True
+318,55,67809.0,Marié(e),Universitaire,Indépendant,27.0,4517255,60,Crédit conso,19.0,Non,False
+319,57,16442.0,Célibataire,Universitaire,Salarié,49.0,1050778,48,Crédit conso,40.0,Oui,True
+320,37,200070.0,Célibataire,Universitaire,Salarié,129.0,4962829,12,Crédit conso,83.0,Non,False
+321,52,174670.0,Célibataire,Secondaire,Chômeur,110.0,2922325,60,Crédit conso,97.0,Oui,False
+322,65,328931.0,Marié(e),Secondaire,Indépendant,93.0,3048277,48,Crédit auto,23.0,Non,False
+323,42,185133.0,Marié(e),Universitaire,Informel,153.0,566243,36,Crédit auto,43.0,Non,False
+324,52,277337.0,Marié(e),Universitaire,Salarié,178.0,589353,36,Crédit auto,26.0,Non,True
+325,42,331329.0,Célibataire,Secondaire,Salarié,46.0,2161577,48,Crédit auto,30.0,Non,True
+326,46,181368.0,Marié(e),Universitaire,Informel,25.0,2946695,48,Microcrédit,76.0,Non,False
+327,35,279805.0,Marié(e),Secondaire,Informel,83.0,4106150,6,Crédit conso,67.0,Non,False
+328,63,350192.0,Marié(e),Secondaire,Salarié,105.0,2012821,6,Microcrédit,88.0,Oui,False
+329,35,126183.0,Célibataire,Secondaire,Chômeur,,2490342,24,Microcrédit,17.0,Non,True
+330,19,252485.0,Marié(e),Secondaire,Chômeur,119.0,52175,60,Microcrédit,47.0,Non,True
+331,52,181796.0,Marié(e),Secondaire,Chômeur,211.0,1372061,24,Microcrédit,35.0,Non,True
+332,33,132551.0,Célibataire,Secondaire,Indépendant,74.0,2997492,24,Crédit conso,73.0,Non,False
+333,58,96354.0,Marié(e),Secondaire,Salarié,121.0,3876742,12,Crédit conso,39.0,Oui,False
+334,53,130935.0,Marié(e),Secondaire,Indépendant,201.0,3649839,36,Crédit auto,18.0,Non,False
+335,50,256002.0,Célibataire,Secondaire,Indépendant,188.0,3779712,12,Microcrédit,41.0,Non,False
+336,21,88915.0,Célibataire,Universitaire,Salarié,150.0,2336113,60,Microcrédit,20.0,Oui,True
+337,50,194927.0,Célibataire,Secondaire,Informel,164.0,4589563,48,Microcrédit,95.0,Non,True
+338,31,331319.0,Marié(e),Aucun,Salarié,40.0,2439490,6,Crédit conso,43.0,Non,False
+339,38,294901.0,Marié(e),Secondaire,Indépendant,51.0,4672357,60,Microcrédit,27.0,Non,False
+340,65,196949.0,Célibataire,Universitaire,Salarié,210.0,3657838,48,Crédit auto,28.0,Oui,False
+341,37,418969.0,Marié(e),Secondaire,Informel,236.0,3280086,60,Crédit auto,63.0,Non,True
+342,25,439303.0,Marié(e),Secondaire,Salarié,81.0,3560420,48,Microcrédit,91.0,Non,False
+343,24,252612.0,Célibataire,Aucun,Informel,176.0,608867,6,Crédit conso,46.0,Non,False
+344,20,3145.0,Marié(e),Universitaire,Indépendant,154.0,2819067,48,Microcrédit,91.0,Non,True
+345,34,338644.0,Divorcé(e),Secondaire,Informel,133.0,90751,24,Crédit auto,21.0,Non,False
+346,50,20602.0,Marié(e),Secondaire,Chômeur,73.0,1299247,60,Microcrédit,13.0,Oui,False
+347,65,,Marié(e),Secondaire,Indépendant,65.0,3269908,6,Crédit conso,52.0,Non,True
+348,29,358358.0,Divorcé(e),Secondaire,Chômeur,23.0,4449054,48,Microcrédit,36.0,Non,False
+349,68,427421.0,Marié(e),Universitaire,Salarié,165.0,3229249,24,Microcrédit,60.0,Oui,False
+350,39,276026.0,Célibataire,Universitaire,Salarié,27.0,2683004,24,Microcrédit,14.0,Non,False
+351,39,213861.0,Marié(e),Universitaire,Salarié,155.0,679443,36,Crédit conso,15.0,Non,False
+352,63,204989.0,Marié(e),Universitaire,Salarié,116.0,1038144,24,Microcrédit,86.0,Non,False
+353,47,195373.0,Marié(e),Secondaire,Informel,236.0,1089535,12,Crédit auto,96.0,Non,True
+354,55,348106.0,Célibataire,Secondaire,Salarié,113.0,2334302,6,Crédit auto,65.0,Non,True
+355,55,321227.0,Marié(e),Universitaire,Indépendant,230.0,3546619,6,Crédit conso,98.0,Non,True
+356,62,262022.0,Célibataire,Secondaire,Indépendant,193.0,847634,6,Microcrédit,77.0,Non,False
+357,68,177781.0,Divorcé(e),Universitaire,Indépendant,60.0,421551,48,Crédit conso,53.0,Oui,False
+358,25,512921.0,Célibataire,Secondaire,Indépendant,173.0,2058265,60,Microcrédit,24.0,Non,False
+359,44,341237.0,Célibataire,Secondaire,Informel,68.0,4219895,48,Microcrédit,99.0,Oui,False
+360,44,90228.0,Célibataire,Universitaire,Salarié,113.0,1757621,12,Crédit conso,51.0,Non,False
+361,51,198374.0,Célibataire,Universitaire,Salarié,74.0,3285925,60,Microcrédit,20.0,Non,False
+362,38,1715885.0,Marié(e),Universitaire,Indépendant,201.0,1141213,24,Crédit auto,,Non,False
+363,47,170046.0,Divorcé(e),Secondaire,Indépendant,170.0,4918030,48,Microcrédit,20.0,Non,False
+364,50,285154.0,Marié(e),Universitaire,Indépendant,58.0,3692192,60,Crédit conso,75.0,Oui,False
+365,45,345079.0,Célibataire,Secondaire,Informel,129.0,1965954,24,Crédit conso,36.0,Non,True
+366,64,-88842.0,Célibataire,Secondaire,Indépendant,14.0,4057374,60,Crédit conso,67.0,Non,False
+367,50,239196.0,Marié(e),Universitaire,Indépendant,230.0,205647,24,Crédit auto,99.0,Non,False
+368,22,,Divorcé(e),Universitaire,Salarié,104.0,3630345,60,Crédit conso,81.0,Non,False
+369,65,208792.0,Célibataire,Secondaire,Indépendant,164.0,1228102,48,Crédit auto,30.0,Non,False
+370,36,280169.0,Célibataire,Universitaire,Informel,198.0,3703451,48,Crédit conso,30.0,Oui,True
+371,21,315751.0,Célibataire,Aucun,Salarié,147.0,511833,12,Crédit auto,81.0,Non,True
+372,52,264205.0,Marié(e),Aucun,Salarié,97.0,4922685,36,Crédit conso,10.0,Oui,False
+373,66,212617.0,Marié(e),Secondaire,Informel,34.0,4122681,6,Microcrédit,67.0,Oui,True
+374,34,313262.0,Célibataire,Universitaire,Salarié,161.0,2666670,48,Crédit conso,22.0,Non,True
+375,61,254905.0,Célibataire,Secondaire,Salarié,213.0,3298394,48,Microcrédit,82.0,Non,False
+376,45,,Marié(e),Universitaire,Indépendant,30.0,1804741,24,Crédit conso,15.0,Non,True
+377,47,118772.0,Célibataire,Secondaire,Salarié,126.0,1180127,36,Crédit conso,96.0,Non,False
+378,46,93734.0,Célibataire,Universitaire,Informel,214.0,3791896,48,Crédit conso,67.0,Non,True
+379,63,116877.0,Marié(e),Secondaire,Salarié,18.0,4974306,60,Crédit conso,26.0,Non,True
+380,23,277832.0,Célibataire,Universitaire,Informel,195.0,1001710,36,Crédit conso,82.0,Non,False
+381,52,242092.0,Célibataire,Secondaire,Indépendant,23.0,4357427,6,Crédit auto,21.0,Non,False
+382,58,101971.0,Marié(e),Universitaire,Informel,83.0,2877700,60,Microcrédit,95.0,Non,True
+383,54,314591.0,Marié(e),Universitaire,Salarié,166.0,3089206,24,Microcrédit,61.0,Non,False
+384,41,387430.0,Marié(e),Universitaire,Indépendant,91.0,3564734,12,Crédit conso,85.0,Non,False
+385,46,190150.0,Marié(e),Secondaire,Indépendant,181.0,1347327,60,Microcrédit,79.0,Oui,False
+386,66,75901.0,Marié(e),Universitaire,Indépendant,166.0,4061577,6,Crédit auto,82.0,Non,False
+387,63,179087.0,Marié(e),Aucun,Indépendant,144.0,885669,60,Crédit conso,61.0,Non,False
+388,48,335446.0,Célibataire,Universitaire,Informel,146.0,720774,36,Crédit auto,46.0,Non,False
+389,52,304852.0,Marié(e),Universitaire,Chômeur,117.0,1227209,36,Microcrédit,12.0,Oui,True
+390,50,157756.0,Divorcé(e),Aucun,Salarié,175.0,916297,6,Microcrédit,17.0,Oui,True
+391,69,402117.0,Célibataire,Secondaire,Salarié,162.0,1740045,36,Microcrédit,19.0,Non,False
+392,38,384828.0,Célibataire,Secondaire,Informel,159.0,4830651,60,Crédit auto,56.0,Non,False
+393,49,176699.0,Célibataire,Secondaire,Salarié,174.0,361294,12,Crédit conso,50.0,Non,False
+394,40,175670.0,Célibataire,Universitaire,Chômeur,237.0,1663955,60,Microcrédit,73.0,Non,False
+395,50,190717.0,Célibataire,Secondaire,Indépendant,46.0,2351348,12,Crédit auto,51.0,Oui,False
+396,20,,Marié(e),Secondaire,Indépendant,191.0,2988926,36,Crédit conso,52.0,Non,False
+397,35,345053.0,Divorcé(e),Secondaire,Salarié,173.0,3999770,60,Crédit auto,18.0,Non,False
+398,42,292532.0,Célibataire,Secondaire,Salarié,102.0,1919060,36,Crédit auto,23.0,Non,False
+399,59,337707.0,Célibataire,Secondaire,Indépendant,120.0,4593511,12,Crédit conso,13.0,Non,False
+400,48,317356.0,Célibataire,Universitaire,Chômeur,162.0,3118689,36,Crédit conso,11.0,Non,False
+401,20,421452.0,Marié(e),Aucun,Chômeur,93.0,2569379,48,Crédit auto,94.0,Non,False
+402,57,144061.0,Célibataire,Universitaire,Salarié,144.0,4147996,24,Crédit auto,,Non,True
+403,63,288035.0,Célibataire,Secondaire,Salarié,41.0,4866132,60,Crédit conso,84.0,Non,False
+404,41,32617.0,Célibataire,Secondaire,Salarié,110.0,4297837,48,Crédit conso,74.0,Oui,True
+405,67,591520.0,Célibataire,Universitaire,Informel,,1218964,36,Crédit conso,55.0,Non,False
+406,49,242514.0,Célibataire,Secondaire,Salarié,197.0,845063,36,Crédit conso,68.0,Non,False
+407,64,291820.0,Marié(e),Secondaire,Salarié,123.0,3283116,24,Crédit conso,84.0,Non,False
+408,39,239818.0,Marié(e),Secondaire,Salarié,16.0,4179295,36,Crédit conso,,Oui,False
+409,40,193280.0,Marié(e),Secondaire,Salarié,208.0,4017924,24,Microcrédit,75.0,Non,False
+410,19,211058.0,Célibataire,Secondaire,Chômeur,13.0,3952859,60,Microcrédit,24.0,Non,False
+411,44,386944.0,Marié(e),Aucun,Indépendant,151.0,4234737,12,Crédit auto,81.0,Oui,False
+412,59,211596.0,Marié(e),Secondaire,Salarié,184.0,4357380,24,Crédit auto,56.0,Non,False
+413,19,424924.0,Célibataire,Aucun,Salarié,49.0,3819023,24,Microcrédit,99.0,Non,False
+414,43,329401.0,Marié(e),Secondaire,Salarié,56.0,2868710,48,Crédit auto,49.0,Non,False
+415,34,295753.0,Célibataire,Aucun,Salarié,228.0,4007100,36,Crédit auto,51.0,Non,True
+416,57,130640.0,Marié(e),Secondaire,Salarié,188.0,3041002,60,Crédit auto,60.0,Non,False
+417,50,,Célibataire,,Indépendant,103.0,1170368,12,Crédit conso,44.0,Oui,False
+418,99,200622.0,Divorcé(e),Universitaire,Salarié,38.0,2568800,6,Crédit conso,50.0,Non,False
+419,60,130556.0,Célibataire,Aucun,Salarié,182.0,845005,24,Microcrédit,94.0,Non,True
+420,65,301284.0,Marié(e),Universitaire,Salarié,95.0,3332178,6,Microcrédit,66.0,Non,False
+421,56,111205.0,Marié(e),Secondaire,Informel,35.0,4572289,36,Crédit conso,47.0,Oui,True
+422,46,173775.0,Marié(e),Universitaire,Indépendant,113.0,1644745,24,Crédit conso,81.0,Oui,True
+423,59,248988.0,Célibataire,Aucun,Indépendant,,4833877,6,Crédit conso,17.0,Non,False
+424,43,471842.0,Célibataire,Universitaire,Indépendant,239.0,815127,48,Crédit auto,83.0,Non,False
+425,52,181308.0,Marié(e),Universitaire,Indépendant,13.0,2618805,6,Crédit auto,72.0,Non,False
+426,67,204178.0,Célibataire,Aucun,Salarié,154.0,3018174,48,Crédit auto,96.0,Non,False
+427,42,323234.0,Célibataire,Universitaire,Chômeur,122.0,4565593,12,Crédit auto,13.0,Oui,True
+428,41,126170.0,Marié(e),Secondaire,Salarié,82.0,1418240,36,Crédit conso,57.0,Non,False
+429,30,294280.0,Marié(e),Secondaire,Indépendant,158.0,2988396,60,Crédit conso,61.0,Oui,True
+430,24,370592.0,Célibataire,Universitaire,Informel,237.0,3398410,6,Microcrédit,47.0,Non,True
+431,53,219290.0,Célibataire,Universitaire,Indépendant,72.0,1984062,24,Crédit conso,96.0,Non,False
+432,62,352615.0,Célibataire,Secondaire,Chômeur,101.0,2041524,36,Microcrédit,14.0,Non,True
+433,99,279144.0,Marié(e),Secondaire,Indépendant,80.0,3613733,6,Crédit conso,94.0,Non,False
+434,18,,Marié(e),Universitaire,Informel,82.0,4504015,24,Crédit conso,79.0,Non,False
+435,25,230219.0,Marié(e),Universitaire,Informel,43.0,675122,24,Crédit conso,90.0,Non,True
+436,63,212024.0,Divorcé(e),Universitaire,Chômeur,67.0,2187154,60,Crédit auto,98.0,Oui,False
+437,33,241236.0,Célibataire,Universitaire,Chômeur,47.0,305549,60,Crédit auto,33.0,Non,False
+438,31,265271.0,Célibataire,Secondaire,Informel,56.0,1841624,24,Microcrédit,95.0,Non,False
+439,29,308819.0,Célibataire,Universitaire,Informel,74.0,4727147,60,Microcrédit,86.0,Non,False
+440,68,300866.0,Célibataire,Secondaire,Salarié,21.0,424994,24,Crédit auto,26.0,Oui,False
+441,40,6828.0,Divorcé(e),,Salarié,131.0,1752875,6,Crédit auto,87.0,Non,False
+442,32,240269.0,Marié(e),Secondaire,Indépendant,208.0,4199285,12,Crédit conso,99.0,Non,False
+443,45,99057.0,Célibataire,Secondaire,Chômeur,199.0,1828650,60,Crédit auto,92.0,Oui,True
+444,51,222427.0,Célibataire,Aucun,Informel,45.0,3476349,48,Crédit conso,35.0,Non,False
+445,19,237621.0,Marié(e),Universitaire,Chômeur,186.0,2849045,48,Crédit auto,12.0,Non,True
+446,49,347614.0,Marié(e),Secondaire,Informel,161.0,4514944,48,Crédit conso,11.0,Oui,True
+447,40,246988.0,Célibataire,Secondaire,Salarié,10.0,1219098,12,Crédit conso,11.0,Non,False
+448,39,275921.0,Divorcé(e),Universitaire,Salarié,30.0,4649790,24,Crédit conso,31.0,Non,False
+449,68,,Marié(e),Secondaire,Salarié,138.0,2878520,24,Crédit auto,80.0,Oui,False
+450,42,372775.0,Célibataire,Aucun,Salarié,119.0,2430020,36,Crédit conso,13.0,Non,True
+451,39,237698.0,Marié(e),Secondaire,Indépendant,55.0,4718710,48,Microcrédit,47.0,Non,False
+452,39,259417.0,Célibataire,Universitaire,Chômeur,37.0,1699478,48,Crédit conso,93.0,Non,False
+453,66,251002.0,Divorcé(e),Aucun,Informel,20.0,1192142,24,Microcrédit,79.0,Non,True
+454,69,978700.0,Divorcé(e),Secondaire,Indépendant,109.0,3322920,48,Microcrédit,82.0,Non,False
+455,59,173088.0,Marié(e),Secondaire,Salarié,93.0,4646218,24,Microcrédit,61.0,Non,False
+456,23,22811.0,Marié(e),Secondaire,Salarié,137.0,3663725,24,Microcrédit,40.0,Non,True
+457,32,142333.0,Célibataire,Aucun,Indépendant,153.0,3312983,60,Crédit conso,35.0,Non,False
+458,60,72136.0,Divorcé(e),Secondaire,Salarié,218.0,4076642,24,Microcrédit,45.0,Oui,False
+459,54,375519.0,Marié(e),Secondaire,Salarié,135.0,4281659,6,Crédit auto,35.0,Non,False
+460,50,268841.0,Marié(e),Universitaire,Indépendant,230.0,1136266,6,Crédit conso,37.0,Non,False
+461,25,237406.0,Divorcé(e),Secondaire,Salarié,7.0,3626758,6,Microcrédit,14.0,Non,False
+462,61,178251.0,Divorcé(e),,Chômeur,187.0,3882733,6,Microcrédit,83.0,Non,False
+463,61,252977.0,Marié(e),Secondaire,Salarié,71.0,790174,12,Microcrédit,27.0,Non,False
+464,22,165202.0,Célibataire,Secondaire,Salarié,118.0,253811,36,Microcrédit,24.0,Non,True
+465,56,267401.0,Divorcé(e),Universitaire,Salarié,,1679494,36,Microcrédit,66.0,Non,False
+466,21,274573.0,Marié(e),Secondaire,Salarié,143.0,4423547,24,Microcrédit,14.0,Non,False
+467,23,163861.0,Divorcé(e),Secondaire,Indépendant,104.0,1644522,48,Microcrédit,46.0,Non,False
+468,62,161953.0,Marié(e),Universitaire,Informel,140.0,4522245,6,Crédit conso,95.0,Non,False
+469,49,346219.0,Célibataire,Secondaire,Indépendant,86.0,2992383,36,Microcrédit,,Non,False
+470,69,244714.0,Célibataire,Secondaire,Indépendant,203.0,3576173,36,Microcrédit,31.0,Non,True
+471,47,171897.0,Marié(e),Secondaire,Salarié,218.0,580553,6,Microcrédit,61.0,Non,False
+472,64,212949.0,Marié(e),,Indépendant,149.0,3845627,12,Crédit conso,24.0,Non,False
+473,52,148940.0,Célibataire,Aucun,Salarié,223.0,1301782,12,Crédit conso,26.0,Non,True
+474,57,243281.0,Marié(e),Aucun,Salarié,154.0,2116799,36,Crédit auto,60.0,Oui,False
+475,69,333162.0,Célibataire,Secondaire,Informel,63.0,496710,12,Microcrédit,54.0,Oui,False
+476,33,247232.0,Marié(e),Universitaire,Informel,1.0,3180108,60,Crédit conso,72.0,Non,True
+477,30,486363.0,Célibataire,Secondaire,Informel,108.0,1780934,6,Crédit conso,37.0,Non,False
+478,67,,Célibataire,Secondaire,Salarié,224.0,3159070,36,Crédit auto,,Oui,True
+479,59,272995.0,Célibataire,Secondaire,Salarié,,2077419,6,Microcrédit,95.0,Non,False
+480,47,159169.0,Célibataire,Secondaire,Chômeur,219.0,1506098,12,Microcrédit,30.0,Non,False
+481,36,226146.0,Célibataire,Aucun,Salarié,,3374145,6,Microcrédit,51.0,Non,False
+482,34,172098.0,Célibataire,Universitaire,Salarié,106.0,3338685,12,Crédit conso,90.0,Non,False
+483,36,33435.0,Célibataire,Universitaire,Salarié,68.0,3829697,12,Crédit conso,78.0,Non,False
+484,45,347426.0,Divorcé(e),Universitaire,Salarié,96.0,3775613,6,Crédit conso,91.0,Non,False
+485,43,198854.0,Marié(e),Universitaire,Salarié,211.0,4120675,12,Crédit auto,26.0,Non,False
+486,54,173959.0,Célibataire,Secondaire,Indépendant,29.0,147375,60,Microcrédit,77.0,Non,False
+487,43,271057.0,Divorcé(e),Secondaire,Indépendant,236.0,1869941,24,Crédit auto,16.0,Oui,True
+488,40,301249.0,Célibataire,Secondaire,Chômeur,7.0,3999244,6,Crédit conso,98.0,Non,False
+489,26,217922.0,Marié(e),Secondaire,Salarié,37.0,3547319,24,Crédit conso,49.0,Non,False
+490,29,249739.0,Marié(e),Universitaire,Salarié,188.0,2239465,6,Crédit conso,,Oui,True
+491,18,324618.0,Célibataire,Aucun,Indépendant,80.0,2967945,12,Microcrédit,52.0,Non,False
+492,18,213980.0,Célibataire,Universitaire,Indépendant,107.0,130294,12,Crédit auto,82.0,Non,False
+493,64,280233.0,Célibataire,Secondaire,Indépendant,64.0,2242209,36,Microcrédit,92.0,Non,False
+494,51,84075.0,Célibataire,Universitaire,Informel,66.0,2298753,60,Crédit auto,,Oui,True
+495,49,125868.0,Marié(e),Universitaire,Salarié,173.0,3909662,36,Crédit auto,82.0,Oui,True
+496,65,310553.0,Célibataire,Universitaire,Informel,89.0,433829,24,Crédit conso,32.0,Non,False
+497,42,120644.0,Célibataire,Universitaire,Indépendant,94.0,4218562,12,Crédit auto,41.0,Non,False
+498,57,273413.0,Célibataire,Secondaire,Salarié,71.0,1592708,36,Microcrédit,40.0,Non,False
+499,62,235300.0,Célibataire,Universitaire,Informel,42.0,2125713,12,Crédit conso,26.0,Oui,True
+500,18,213553.0,Marié(e),Universitaire,Indépendant,186.0,4759607,6,Crédit auto,67.0,Non,False
+501,33,167153.0,Célibataire,Universitaire,Salarié,45.0,1072762,36,Crédit auto,95.0,Non,False
+502,56,340934.0,Marié(e),Universitaire,Salarié,199.0,604700,24,Crédit conso,44.0,Non,False
+503,22,422989.0,Célibataire,Universitaire,Salarié,124.0,4498232,36,Microcrédit,39.0,Non,False
+504,39,280019.0,Célibataire,Universitaire,Indépendant,162.0,1310680,12,Crédit conso,73.0,Oui,False
+505,46,282249.0,Marié(e),Secondaire,Salarié,38.0,4247232,48,Crédit conso,62.0,Non,False
+506,20,181766.0,Célibataire,Universitaire,Salarié,219.0,901590,48,Microcrédit,60.0,Non,False
+507,29,130390.0,Marié(e),Secondaire,Salarié,50.0,1260280,60,Crédit conso,46.0,Non,False
+508,43,246026.0,Marié(e),Aucun,Informel,3.0,82309,12,Crédit conso,99.0,Non,True
+509,33,152625.0,Célibataire,Secondaire,Informel,120.0,90449,6,Crédit conso,15.0,Non,True
+510,68,72738.0,Célibataire,Secondaire,Informel,79.0,1790831,36,Crédit conso,43.0,Non,True
+511,54,330344.0,Célibataire,Secondaire,Salarié,76.0,3567937,48,Microcrédit,65.0,Non,True
+512,39,335216.0,Célibataire,Secondaire,Chômeur,211.0,2652226,6,Crédit conso,34.0,Non,True
+513,46,164116.0,Célibataire,Secondaire,Indépendant,178.0,4843485,12,Microcrédit,22.0,Non,False
+514,31,274396.0,Célibataire,Aucun,Informel,132.0,1554915,6,Crédit auto,72.0,Non,True
+515,45,350195.0,Célibataire,Secondaire,Indépendant,54.0,2958760,12,Microcrédit,75.0,Non,True
+516,22,270502.0,Marié(e),Universitaire,Indépendant,228.0,4918073,60,Crédit conso,14.0,Non,False
+517,64,130684.0,Marié(e),Universitaire,Informel,19.0,3394301,36,Crédit conso,84.0,Oui,True
+518,66,226710.0,Marié(e),Universitaire,Salarié,151.0,3221743,6,Crédit auto,20.0,Non,False
+519,47,382680.0,Célibataire,Universitaire,Indépendant,163.0,1586519,36,Crédit conso,97.0,Non,True
+520,63,274702.0,Célibataire,Universitaire,Informel,33.0,4618798,6,Microcrédit,87.0,Non,False
+521,69,303913.0,Marié(e),Secondaire,Informel,,1951412,12,Microcrédit,53.0,Non,False
+522,22,284162.0,Marié(e),Universitaire,Chômeur,108.0,166751,12,Crédit auto,94.0,Non,False
+523,29,164448.0,Marié(e),Universitaire,Indépendant,125.0,1804217,6,Crédit conso,78.0,Non,False
+524,33,187915.0,Célibataire,Secondaire,Salarié,239.0,1782968,60,Crédit auto,11.0,Oui,False
+525,43,283886.0,Marié(e),Aucun,Salarié,53.0,1389025,12,Microcrédit,49.0,Non,False
+526,43,331687.0,Marié(e),Universitaire,Indépendant,161.0,3250034,24,Microcrédit,46.0,Oui,False
+527,65,359990.0,Célibataire,Aucun,Indépendant,210.0,2366400,24,Crédit auto,58.0,Non,False
+528,38,164189.0,Célibataire,Universitaire,Salarié,144.0,1219715,36,Microcrédit,84.0,Oui,False
+529,56,293312.0,Marié(e),Secondaire,Salarié,132.0,3098500,24,Microcrédit,,Oui,True
+530,53,368704.0,Célibataire,Secondaire,Indépendant,88.0,2918839,24,Crédit conso,84.0,Non,False
+531,50,151291.0,Célibataire,Secondaire,Informel,145.0,4119617,60,Microcrédit,82.0,Non,False
+532,47,398674.0,Marié(e),Aucun,Chômeur,182.0,3835407,60,Crédit conso,79.0,Non,False
+533,54,413894.0,Divorcé(e),Secondaire,Informel,52.0,3725378,48,Crédit conso,43.0,Oui,False
+534,40,512508.0,Célibataire,Universitaire,Informel,49.0,2183520,48,Crédit conso,67.0,Non,True
+535,27,273093.0,Célibataire,Universitaire,Indépendant,71.0,4288413,60,Crédit conso,46.0,Non,False
+536,22,273642.0,Célibataire,Universitaire,Chômeur,218.0,1287293,48,Crédit conso,69.0,Non,False
+537,53,332699.0,Marié(e),Secondaire,Indépendant,206.0,1024501,60,Crédit auto,21.0,Non,False
+538,51,329780.0,Célibataire,Universitaire,Informel,172.0,77426,48,Microcrédit,41.0,Non,True
+539,69,362636.0,Divorcé(e),Secondaire,Chômeur,,954064,12,Crédit conso,90.0,Non,True
+540,48,328403.0,Célibataire,Secondaire,Chômeur,15.0,2660320,60,Crédit conso,13.0,Non,True
+541,27,239393.0,Célibataire,Secondaire,Salarié,213.0,4091371,36,Microcrédit,42.0,Non,False
+542,36,372199.0,Marié(e),Secondaire,Salarié,211.0,1026729,36,Crédit conso,52.0,Non,True
+543,49,142874.0,Marié(e),Secondaire,Salarié,12.0,721367,60,Crédit conso,,Non,False
+544,18,250585.0,Célibataire,,Salarié,19.0,2192010,24,Microcrédit,60.0,Non,False
+545,22,406373.0,Célibataire,Universitaire,Salarié,65.0,2061153,36,Microcrédit,29.0,Non,False
+546,62,124975.0,Divorcé(e),Universitaire,Salarié,,3547914,24,Crédit auto,48.0,Non,True
+547,21,182252.0,Célibataire,Secondaire,Salarié,46.0,3740255,36,Crédit conso,32.0,Oui,False
+548,33,317174.0,Marié(e),Aucun,Indépendant,146.0,506185,6,Microcrédit,50.0,Non,False
+549,41,289391.0,Célibataire,Secondaire,Informel,172.0,1139867,6,Crédit conso,53.0,Non,False
+550,33,162497.0,Marié(e),Secondaire,Salarié,164.0,1137381,60,Crédit conso,44.0,Non,False
+551,19,208380.0,Marié(e),Universitaire,Indépendant,121.0,1197407,36,Crédit auto,32.0,Non,False
+552,66,131921.0,Célibataire,Secondaire,Informel,53.0,2296667,12,Crédit auto,67.0,Non,False
+553,45,348048.0,Marié(e),,Indépendant,5.0,59290,24,Microcrédit,57.0,Non,False
+554,49,224411.0,Célibataire,Universitaire,Chômeur,13.0,1904080,36,Microcrédit,96.0,Non,True
+555,44,429215.0,Célibataire,Secondaire,Salarié,131.0,879722,60,Microcrédit,67.0,Non,False
+556,37,258110.0,Marié(e),Universitaire,Salarié,85.0,4329490,24,Microcrédit,66.0,Non,True
+557,41,228025.0,Célibataire,Secondaire,Indépendant,182.0,1900123,48,Crédit conso,96.0,Oui,True
+558,29,218317.0,Marié(e),Secondaire,Salarié,230.0,1628013,60,Crédit auto,48.0,Non,False
+559,67,225580.0,Célibataire,Secondaire,Indépendant,227.0,2975576,36,Microcrédit,37.0,Oui,True
+560,52,261082.0,Célibataire,Aucun,Salarié,161.0,4079884,12,Crédit conso,73.0,Non,False
+561,50,501240.0,Célibataire,Secondaire,Salarié,26.0,835088,48,Crédit conso,71.0,Non,False
+562,50,216114.0,Célibataire,Secondaire,Salarié,6.0,2058880,60,Microcrédit,,Non,False
+563,68,219364.0,Célibataire,Universitaire,Salarié,130.0,1915407,36,Crédit conso,71.0,Oui,True
+564,60,256559.0,Marié(e),Universitaire,Indépendant,174.0,1930519,6,Crédit conso,,Non,False
+565,54,359027.0,Divorcé(e),Universitaire,Indépendant,224.0,2524427,36,Microcrédit,97.0,Non,False
+566,29,,Marié(e),,Salarié,1.0,1622566,6,Microcrédit,94.0,Oui,True
+567,20,295509.0,Célibataire,Universitaire,Salarié,233.0,3418410,6,Crédit auto,35.0,Non,True
+568,18,168257.0,Célibataire,Universitaire,Salarié,79.0,984814,60,Microcrédit,60.0,Non,False
+569,50,305327.0,Célibataire,,Salarié,152.0,4982206,36,Crédit conso,59.0,Non,False
+570,57,200624.0,Célibataire,Universitaire,Informel,59.0,356489,36,Crédit conso,45.0,Non,False
+571,27,19589.0,Marié(e),Universitaire,Salarié,206.0,4860321,6,Microcrédit,35.0,Non,False
+572,60,286957.0,Célibataire,Secondaire,Informel,23.0,2812734,24,Microcrédit,42.0,Non,False
+573,61,1430570.0,Célibataire,Universitaire,Informel,14.0,4202554,48,Crédit conso,77.0,Oui,True
+574,46,,Divorcé(e),Secondaire,Salarié,94.0,3096165,12,Crédit conso,82.0,Oui,True
+575,30,186165.0,Célibataire,Universitaire,Indépendant,141.0,2278610,36,Crédit auto,17.0,Non,False
+576,29,118862.0,Célibataire,Secondaire,Chômeur,,2188030,48,Crédit conso,75.0,Non,True
+577,48,327309.0,Célibataire,,Informel,,3951359,48,Crédit auto,32.0,Oui,True
+578,63,338221.0,Célibataire,Secondaire,Indépendant,133.0,1713216,24,Crédit conso,79.0,Non,False
+579,19,162094.0,Marié(e),Universitaire,Informel,205.0,1038807,48,Crédit auto,64.0,Non,False
+580,68,196006.0,Célibataire,Secondaire,Informel,80.0,2976473,36,Crédit conso,52.0,Non,True
+581,67,243671.0,Célibataire,Secondaire,Salarié,17.0,2733684,60,Crédit auto,30.0,Non,False
+582,52,477086.0,Célibataire,Universitaire,Informel,19.0,2035243,60,Microcrédit,31.0,Non,False
+583,40,,Célibataire,Universitaire,Indépendant,114.0,3939200,48,Crédit conso,18.0,Oui,True
+584,34,778290.0,Célibataire,Secondaire,Indépendant,189.0,750461,36,Crédit conso,43.0,Non,False
+585,43,280378.0,Marié(e),Secondaire,Chômeur,208.0,750066,36,Microcrédit,68.0,Non,False
+586,25,112330.0,Marié(e),Universitaire,Informel,207.0,782444,6,Microcrédit,35.0,Non,False
+587,46,321799.0,Marié(e),Universitaire,Salarié,,4259419,24,Crédit conso,10.0,Non,True
+588,43,417554.0,Célibataire,,Salarié,38.0,614267,12,Crédit auto,14.0,Non,False
+589,27,417979.0,Marié(e),Universitaire,Indépendant,179.0,2843153,6,Microcrédit,50.0,Oui,False
+590,43,323489.0,Marié(e),Secondaire,Informel,31.0,3972874,12,Crédit conso,72.0,Oui,True
+591,51,191658.0,Célibataire,Universitaire,Indépendant,123.0,4216421,36,Microcrédit,,Non,False
+592,68,119909.0,Marié(e),Universitaire,Chômeur,107.0,4900258,60,Crédit conso,77.0,Non,False
+593,58,109979.0,Célibataire,Secondaire,Informel,200.0,457609,6,Crédit conso,57.0,Non,True
+594,24,-30621.0,Célibataire,Aucun,Indépendant,26.0,4672900,48,Crédit conso,75.0,Non,False
+595,21,319385.0,Marié(e),Universitaire,Salarié,109.0,750416,48,Microcrédit,25.0,Non,False
+596,67,239716.0,Célibataire,Universitaire,Indépendant,179.0,4201511,12,Microcrédit,89.0,Oui,False
+597,62,340921.0,Marié(e),Secondaire,Indépendant,96.0,3588236,36,Crédit auto,62.0,Non,False
+598,28,392803.0,Célibataire,Universitaire,Indépendant,190.0,2132264,60,Crédit conso,95.0,Non,False
+599,46,259990.0,Marié(e),Universitaire,Indépendant,73.0,4886835,12,Crédit auto,74.0,Non,False
+600,53,264596.0,Divorcé(e),Secondaire,Indépendant,190.0,3069517,60,Crédit conso,88.0,Non,False
+601,42,203567.0,Marié(e),Universitaire,Salarié,16.0,1658990,24,Microcrédit,73.0,Non,False
+602,38,215391.0,Célibataire,Secondaire,Salarié,48.0,2751822,60,Crédit conso,97.0,Non,False
+603,53,322846.0,Célibataire,Universitaire,Indépendant,227.0,3418513,48,Microcrédit,77.0,Non,True
+604,27,232562.0,Célibataire,Aucun,Salarié,80.0,2689668,6,Crédit conso,72.0,Non,False
+605,54,218099.0,Célibataire,,Salarié,209.0,4792601,6,Microcrédit,71.0,Non,False
+606,26,248168.0,Célibataire,Secondaire,Salarié,115.0,836526,6,Microcrédit,91.0,Non,False
+607,41,338633.0,Marié(e),Universitaire,Indépendant,22.0,1598780,60,Crédit auto,90.0,Non,False
+608,52,180733.0,Marié(e),Universitaire,Salarié,97.0,3276364,48,Crédit conso,80.0,Non,False
+609,66,243347.0,Divorcé(e),Universitaire,Informel,71.0,3294181,60,Crédit conso,54.0,Non,True
+610,52,274527.0,Célibataire,Universitaire,Indépendant,140.0,2637033,36,Crédit auto,61.0,Non,False
+611,65,366022.0,Célibataire,Secondaire,Indépendant,150.0,2128850,48,Crédit conso,83.0,Non,False
+612,53,226070.0,Célibataire,Universitaire,Informel,56.0,2407395,48,Crédit conso,74.0,Non,False
+613,35,178217.0,Divorcé(e),,Salarié,189.0,2482108,60,Microcrédit,11.0,Non,False
+614,66,201563.0,Marié(e),Universitaire,Indépendant,181.0,1426807,60,Crédit conso,58.0,Non,False
+615,56,355305.0,Marié(e),Secondaire,Chômeur,147.0,3440584,6,Microcrédit,31.0,Oui,True
+616,49,453330.0,Divorcé(e),Universitaire,Informel,85.0,3245335,48,Microcrédit,38.0,Non,False
+617,41,118624.0,Marié(e),Universitaire,Chômeur,238.0,1501537,6,Microcrédit,44.0,Non,True
+618,40,140469.0,Célibataire,Universitaire,Informel,179.0,3564536,36,Crédit conso,90.0,Non,False
+619,49,233120.0,Célibataire,Secondaire,Salarié,,2689770,24,Crédit conso,85.0,Non,False
+620,54,261095.0,Marié(e),Secondaire,Salarié,,1809268,6,Crédit conso,33.0,Non,False
+621,29,328696.0,Célibataire,Secondaire,Indépendant,162.0,2644489,60,Crédit conso,39.0,Oui,True
+622,66,160886.0,Célibataire,Universitaire,Salarié,66.0,2070612,12,Crédit conso,93.0,Non,False
+623,30,143689.0,Divorcé(e),Secondaire,Salarié,33.0,1874998,24,Microcrédit,51.0,Non,False
+624,40,263808.0,Divorcé(e),Universitaire,Informel,32.0,4465741,36,Crédit conso,80.0,Oui,True
+625,42,224159.0,Marié(e),Secondaire,Salarié,45.0,582358,60,Crédit conso,59.0,Non,False
+626,52,342672.0,Marié(e),Secondaire,Salarié,80.0,925475,24,Microcrédit,80.0,Non,False
+627,58,298735.0,Marié(e),Universitaire,Informel,172.0,351065,60,Crédit auto,69.0,Non,True
+628,47,305537.0,Célibataire,Secondaire,Informel,146.0,2153741,6,Crédit conso,39.0,Non,True
+629,34,239551.0,Célibataire,Universitaire,Salarié,,2080489,60,Microcrédit,21.0,Non,False
+630,66,,Marié(e),Universitaire,Informel,86.0,3026579,36,Crédit auto,58.0,Non,True
+631,37,166225.0,Marié(e),Secondaire,Informel,14.0,2183527,12,Crédit conso,91.0,Non,False
+632,65,311080.0,Célibataire,Aucun,Indépendant,122.0,2190237,6,Crédit conso,55.0,Oui,False
+633,42,123031.0,Divorcé(e),Secondaire,Salarié,120.0,4829432,6,Microcrédit,52.0,Oui,True
+634,39,142653.0,Célibataire,Secondaire,Salarié,77.0,3030631,36,Crédit conso,11.0,Non,False
+635,30,189265.0,Célibataire,Universitaire,Indépendant,65.0,1944728,36,Crédit conso,84.0,Oui,False
+636,36,412932.0,Marié(e),Secondaire,Salarié,38.0,3081402,24,Crédit conso,89.0,Non,False
+637,66,276389.0,Célibataire,,Chômeur,17.0,3486386,12,Crédit auto,63.0,Non,False
+638,53,190952.0,Célibataire,Secondaire,Informel,197.0,245961,60,Crédit conso,44.0,Oui,False
+639,29,287443.0,Célibataire,Secondaire,Informel,186.0,4133028,24,Crédit conso,61.0,Non,True
+640,58,253514.0,Marié(e),Secondaire,Chômeur,159.0,3796050,60,Crédit conso,42.0,Oui,True
+641,36,200802.0,Célibataire,Universitaire,Informel,20.0,4176030,60,Crédit conso,94.0,Non,True
+642,29,110337.0,Marié(e),Universitaire,Salarié,,3556260,60,Crédit conso,93.0,Non,False
+643,26,393854.0,Marié(e),Universitaire,Salarié,219.0,1554777,24,Crédit conso,81.0,Non,False
+644,24,270981.0,Célibataire,Universitaire,Informel,26.0,4147824,6,Crédit conso,,Oui,True
+645,45,467373.0,Divorcé(e),Secondaire,Salarié,1.0,2191997,36,Crédit conso,35.0,Non,False
+646,31,344032.0,Célibataire,,Indépendant,96.0,4129162,6,Crédit auto,71.0,Oui,True
+647,48,305131.0,Divorcé(e),Secondaire,Indépendant,,3449987,12,Microcrédit,70.0,Non,False
+648,69,206479.0,Marié(e),Secondaire,Chômeur,38.0,3479031,24,Microcrédit,35.0,Non,False
+649,36,140465.0,Divorcé(e),Secondaire,Indépendant,213.0,2635440,12,Crédit conso,46.0,Non,False
+650,64,228226.0,Célibataire,,Informel,55.0,2777162,36,Crédit conso,39.0,Non,False
+651,33,137570.0,Célibataire,Universitaire,Salarié,106.0,3432172,36,Crédit conso,,Non,True
+652,22,315019.0,Célibataire,,Indépendant,126.0,2986036,48,Crédit conso,,Oui,False
+653,52,413265.0,Célibataire,Universitaire,Salarié,238.0,1864099,12,Crédit conso,50.0,Non,False
+654,29,223908.0,Marié(e),Secondaire,Informel,12.0,3933734,6,Crédit auto,14.0,Non,False
+655,42,344449.0,Célibataire,Secondaire,Salarié,125.0,321984,12,Microcrédit,75.0,Oui,True
+656,69,181077.0,Marié(e),Universitaire,Informel,183.0,4740136,24,Crédit auto,22.0,Non,False
+657,38,219753.0,Célibataire,Secondaire,Salarié,193.0,352912,36,Crédit conso,72.0,Non,False
+658,53,168503.0,Célibataire,Secondaire,Salarié,205.0,857359,36,Microcrédit,91.0,Non,False
+659,40,36686.0,Marié(e),Aucun,Indépendant,55.0,1983630,12,Crédit conso,99.0,Non,True
+660,33,246346.0,Célibataire,Universitaire,Indépendant,229.0,3211057,12,Crédit auto,34.0,Non,False
+661,56,262845.0,Marié(e),Universitaire,Salarié,232.0,1114367,60,Microcrédit,53.0,Non,False
+662,62,356586.0,Marié(e),Secondaire,Salarié,27.0,1489605,12,Microcrédit,23.0,Non,True
+663,59,329543.0,Marié(e),Universitaire,Informel,63.0,2816884,60,Microcrédit,78.0,Non,False
+664,56,330895.0,Célibataire,Universitaire,Indépendant,70.0,421698,24,Crédit conso,68.0,Non,False
+665,31,152596.0,Marié(e),Universitaire,Salarié,209.0,2277588,24,Crédit auto,65.0,Non,False
+666,48,295949.0,Divorcé(e),Universitaire,Informel,191.0,3445622,6,Microcrédit,61.0,Non,False
+667,22,408259.0,Marié(e),Secondaire,Salarié,183.0,2443666,12,Crédit conso,75.0,Non,False
+668,52,287986.0,Célibataire,Universitaire,Indépendant,168.0,1149984,6,Microcrédit,77.0,Non,False
+669,40,432859.0,Marié(e),,Salarié,118.0,1244882,48,Crédit conso,21.0,Non,False
+670,46,451896.0,Marié(e),Secondaire,Indépendant,99.0,2444712,24,Crédit conso,84.0,Non,False
+671,60,223153.0,Marié(e),Universitaire,Salarié,40.0,1171015,36,Microcrédit,77.0,Non,False
+672,28,180306.0,Célibataire,Universitaire,Chômeur,227.0,592530,60,Crédit conso,52.0,Oui,True
+673,35,173853.0,Célibataire,Secondaire,Salarié,235.0,2852766,48,Crédit auto,82.0,Non,False
+674,99,98386.0,Marié(e),Secondaire,Salarié,3.0,1964332,36,Crédit conso,83.0,Non,True
+675,29,198159.0,Célibataire,Universitaire,Salarié,184.0,871681,48,Crédit conso,15.0,Non,True
+676,26,370766.0,Marié(e),Aucun,Informel,157.0,1985132,6,Crédit auto,24.0,Non,True
+677,27,29596.0,Célibataire,Aucun,Indépendant,87.0,3435375,6,Crédit conso,51.0,Non,False
+678,61,146254.0,Marié(e),Aucun,Informel,83.0,921510,60,Crédit conso,40.0,Non,False
+679,34,237286.0,Célibataire,Secondaire,Chômeur,45.0,3910872,24,Microcrédit,95.0,Non,False
+680,55,162281.0,Célibataire,Universitaire,Chômeur,183.0,4641204,60,Crédit conso,62.0,Non,False
+681,24,197271.0,Divorcé(e),Aucun,Informel,158.0,4661315,36,Microcrédit,15.0,Non,False
+682,63,993835.0,Marié(e),Universitaire,Salarié,87.0,4706707,48,Crédit auto,42.0,Oui,True
+683,30,224245.0,Marié(e),Secondaire,Informel,6.0,4385807,60,Crédit conso,38.0,Non,True
+684,57,177054.0,Célibataire,Universitaire,Salarié,217.0,401771,12,Crédit auto,30.0,Non,False
+685,59,168878.0,Marié(e),Universitaire,Informel,76.0,2237533,12,Microcrédit,63.0,Non,False
+686,26,343430.0,Marié(e),Universitaire,Indépendant,181.0,4596475,24,Microcrédit,65.0,Non,False
+687,67,1774825.0,Marié(e),Universitaire,Informel,135.0,3448369,60,Microcrédit,30.0,Non,False
+688,44,559725.0,Célibataire,Universitaire,Indépendant,182.0,1809308,36,Crédit conso,64.0,Non,False
+689,19,-25959.0,Marié(e),Secondaire,Indépendant,196.0,906798,12,Crédit conso,,Non,True
+690,22,356337.0,Marié(e),Universitaire,Chômeur,171.0,144176,24,Microcrédit,73.0,Non,True
+691,46,127119.0,Divorcé(e),Universitaire,Salarié,140.0,385014,60,Microcrédit,95.0,Non,True
+692,54,271274.0,Célibataire,Secondaire,Salarié,92.0,4815979,24,Microcrédit,55.0,Non,False
+693,55,93432.0,Marié(e),Secondaire,Indépendant,19.0,3904015,36,Crédit conso,93.0,Non,False
+694,36,379775.0,Marié(e),Universitaire,Chômeur,77.0,845736,12,Microcrédit,31.0,Non,True
+695,25,504366.0,Célibataire,Universitaire,Salarié,159.0,1902040,12,Crédit auto,69.0,Non,False
+696,65,268280.0,Célibataire,Secondaire,Salarié,187.0,141291,12,Crédit conso,20.0,Non,False
+697,62,240589.0,Célibataire,Secondaire,Salarié,177.0,949321,6,Crédit auto,56.0,Non,True
+698,18,217786.0,Célibataire,Universitaire,Salarié,26.0,3785568,12,Crédit conso,40.0,Non,False
+699,39,328179.0,Célibataire,Secondaire,Chômeur,119.0,2570022,48,Microcrédit,86.0,Non,False
+700,69,306768.0,Marié(e),Universitaire,Informel,24.0,3234972,6,Microcrédit,27.0,Non,True
+701,34,350349.0,Marié(e),Universitaire,Indépendant,51.0,3594886,60,Microcrédit,31.0,Non,False
+702,24,187208.0,Marié(e),Universitaire,Indépendant,195.0,2197849,6,Crédit conso,65.0,Non,True
+703,42,,Divorcé(e),Secondaire,Informel,20.0,3984853,6,Crédit conso,26.0,Non,True
+704,62,195753.0,Célibataire,Universitaire,Salarié,17.0,762111,6,Microcrédit,47.0,Non,False
+705,21,144228.0,Célibataire,Universitaire,Salarié,38.0,2791186,24,Crédit conso,34.0,Non,False
+706,53,245898.0,Marié(e),Universitaire,Indépendant,14.0,557099,48,Microcrédit,41.0,Oui,True
+707,23,157748.0,Célibataire,Secondaire,Salarié,52.0,2254924,36,Crédit conso,24.0,Non,True
+708,48,367372.0,Célibataire,Secondaire,Indépendant,37.0,2265080,12,Crédit conso,22.0,Non,False
+709,36,163807.0,Célibataire,,Salarié,175.0,1416825,6,Crédit conso,67.0,Non,False
+710,61,286354.0,Célibataire,Secondaire,Salarié,51.0,4441283,36,Microcrédit,99.0,Oui,True
+711,56,189657.0,Marié(e),Secondaire,Salarié,215.0,3878471,24,Crédit conso,59.0,Oui,False
+712,44,277706.0,Célibataire,Secondaire,Informel,71.0,2170556,36,Crédit conso,20.0,Non,False
+713,27,197600.0,Célibataire,Universitaire,Salarié,27.0,1565675,6,Microcrédit,22.0,Oui,True
+714,43,124278.0,Célibataire,Secondaire,Chômeur,212.0,150965,60,Crédit conso,59.0,Non,False
+715,36,298377.0,Marié(e),Secondaire,Salarié,143.0,3776348,48,Microcrédit,47.0,Non,False
+716,56,226458.0,Célibataire,Aucun,Informel,117.0,3366219,36,Crédit conso,10.0,Non,False
+717,20,278598.0,Marié(e),Universitaire,Informel,143.0,1987627,6,Crédit conso,48.0,Oui,False
+718,62,207115.0,Célibataire,Secondaire,Chômeur,34.0,4352573,6,Microcrédit,36.0,Non,False
+719,30,117206.0,Célibataire,Secondaire,Informel,144.0,3007428,12,Crédit conso,45.0,Non,True
+720,67,358317.0,Marié(e),Secondaire,Salarié,200.0,2579610,60,Crédit conso,41.0,Non,False
+721,45,323675.0,Célibataire,Universitaire,Salarié,98.0,2256851,12,Crédit conso,50.0,Non,False
+722,37,,Célibataire,Secondaire,Indépendant,51.0,1719090,60,Crédit conso,24.0,Non,False
+723,45,256977.0,Célibataire,Secondaire,Salarié,220.0,2249433,48,Crédit conso,40.0,Oui,False
+724,25,354201.0,Divorcé(e),Secondaire,Salarié,230.0,550508,12,Crédit auto,,Non,False
+725,58,204296.0,Célibataire,Universitaire,Informel,209.0,1161545,48,Microcrédit,98.0,Non,False
+726,56,219811.0,Marié(e),Universitaire,Indépendant,139.0,3756676,24,Microcrédit,61.0,Non,False
+727,18,274363.0,Célibataire,Universitaire,Indépendant,82.0,139244,24,Crédit auto,91.0,Non,False
+728,20,204090.0,Célibataire,Universitaire,Chômeur,47.0,3089382,60,Crédit conso,31.0,Non,False
+729,30,335709.0,Célibataire,Aucun,Indépendant,21.0,244068,60,Crédit conso,40.0,Non,False
+730,45,233109.0,Divorcé(e),Universitaire,Indépendant,122.0,4786137,12,Crédit auto,82.0,Non,False
+731,66,171596.0,Célibataire,Secondaire,Informel,126.0,707739,24,Crédit conso,55.0,Non,False
+732,42,310863.0,Célibataire,Secondaire,Salarié,176.0,1325421,36,Crédit conso,76.0,Non,False
+733,50,135786.0,Célibataire,Secondaire,Salarié,,2651852,36,Crédit conso,52.0,Non,False
+734,55,451487.0,Célibataire,Secondaire,Chômeur,78.0,746480,36,Crédit conso,10.0,Non,True
+735,23,408249.0,Célibataire,,Chômeur,128.0,1378529,24,Crédit conso,53.0,Non,False
+736,61,301349.0,Marié(e),Secondaire,Informel,65.0,1993419,36,Microcrédit,66.0,Non,False
+737,99,292933.0,Célibataire,Universitaire,Indépendant,63.0,1832414,48,Microcrédit,18.0,Oui,False
+738,49,288244.0,Célibataire,Aucun,Informel,7.0,4657011,6,Crédit conso,14.0,Non,False
+739,62,201090.0,Marié(e),Aucun,Salarié,213.0,3376254,60,Microcrédit,88.0,Non,False
+740,64,279730.0,Célibataire,Universitaire,Salarié,24.0,2479365,12,Crédit conso,18.0,Non,False
+741,38,157686.0,Célibataire,Universitaire,Indépendant,193.0,3022703,48,Microcrédit,54.0,Oui,False
+742,33,300381.0,Célibataire,Universitaire,Indépendant,200.0,2437117,36,Crédit conso,86.0,Non,False
+743,38,336784.0,Marié(e),Secondaire,Salarié,200.0,1070576,6,Microcrédit,33.0,Non,False
+744,28,212191.0,Célibataire,Secondaire,Salarié,,735305,12,Crédit conso,83.0,Non,False
+745,54,190489.0,Célibataire,Universitaire,Salarié,197.0,3617354,48,Crédit conso,51.0,Non,False
+746,53,128752.0,Célibataire,Universitaire,Indépendant,93.0,506982,12,Crédit conso,31.0,Non,False
+747,52,395795.0,Marié(e),Secondaire,Informel,206.0,4470266,60,Crédit conso,69.0,Non,True
+748,36,992165.0,Célibataire,Universitaire,Indépendant,178.0,2547537,24,Crédit conso,95.0,Non,False
+749,37,230126.0,Marié(e),Universitaire,Salarié,180.0,578118,36,Crédit conso,46.0,Non,False
+750,35,280015.0,Marié(e),Universitaire,Indépendant,14.0,3120962,48,Microcrédit,48.0,Non,True
+751,64,278220.0,Marié(e),Universitaire,Indépendant,177.0,1971948,48,Crédit conso,,Non,False
+752,58,324656.0,Célibataire,Universitaire,Indépendant,198.0,1257405,6,Crédit conso,83.0,Oui,False
+753,66,212067.0,Célibataire,Aucun,Salarié,121.0,3259595,6,Crédit conso,83.0,Non,False
+754,31,136133.0,Célibataire,Secondaire,Indépendant,74.0,2836278,6,Microcrédit,99.0,Non,False
+755,32,118633.0,Célibataire,Universitaire,Chômeur,103.0,1917427,12,Microcrédit,98.0,Oui,True
+756,48,192074.0,Célibataire,Secondaire,Salarié,37.0,1508038,36,Microcrédit,62.0,Non,False
+757,18,154814.0,Marié(e),Secondaire,Salarié,167.0,1123572,12,Crédit conso,37.0,Non,False
+758,20,219638.0,Célibataire,Secondaire,Indépendant,193.0,4557760,36,Crédit conso,86.0,Non,False
+759,33,,Célibataire,Secondaire,Indépendant,114.0,3854153,48,Crédit auto,24.0,Oui,True
+760,40,212272.0,Marié(e),Universitaire,Salarié,239.0,1371187,12,Crédit conso,69.0,Non,False
+761,28,212234.0,Marié(e),Universitaire,Salarié,38.0,1340028,12,Crédit auto,69.0,Non,False
+762,29,248360.0,Célibataire,Secondaire,Salarié,201.0,4862961,12,Crédit conso,15.0,Oui,True
+763,27,209437.0,Marié(e),Aucun,Chômeur,107.0,366096,24,Crédit conso,61.0,Oui,False
+764,49,243260.0,Célibataire,Universitaire,Informel,16.0,3122721,60,Crédit conso,21.0,Non,True
+765,33,304086.0,Marié(e),Universitaire,Indépendant,134.0,2705609,36,Crédit conso,28.0,Oui,True
+766,25,338475.0,Marié(e),Universitaire,Informel,117.0,3212557,36,Microcrédit,84.0,Oui,True
+767,55,350321.0,Marié(e),Secondaire,Salarié,231.0,2151674,12,Crédit auto,11.0,Non,False
+768,29,455685.0,Marié(e),Secondaire,Informel,38.0,1970695,24,Microcrédit,64.0,Non,True
+769,41,306935.0,Célibataire,Secondaire,Indépendant,195.0,1527111,12,Crédit auto,24.0,Oui,False
+770,45,473447.0,Célibataire,Universitaire,Salarié,34.0,3578206,36,Crédit auto,73.0,Non,False
+771,25,,Marié(e),Universitaire,Informel,50.0,4139775,60,Crédit auto,,Non,False
+772,45,459128.0,Célibataire,Universitaire,Informel,46.0,2265728,60,Microcrédit,24.0,Oui,True
+773,53,211962.0,Marié(e),Secondaire,Informel,35.0,3692064,48,Crédit conso,52.0,Non,False
+774,43,221798.0,Célibataire,Universitaire,Salarié,63.0,3051003,24,Microcrédit,83.0,Oui,False
+775,25,238012.0,Célibataire,Universitaire,Chômeur,94.0,1166741,60,Crédit conso,26.0,Oui,True
+776,99,228137.0,Célibataire,Secondaire,Chômeur,216.0,3629399,24,Crédit auto,33.0,Non,False
+777,45,258584.0,Célibataire,Secondaire,Salarié,104.0,4786033,12,Microcrédit,83.0,Non,False
+778,45,191997.0,Marié(e),Secondaire,Salarié,12.0,2177868,48,Crédit auto,39.0,Oui,False
+779,54,332996.0,Marié(e),Secondaire,Salarié,145.0,1685039,36,Microcrédit,76.0,Non,False
+780,58,194716.0,Marié(e),Aucun,Chômeur,148.0,68179,60,Crédit auto,60.0,Non,False
+781,53,315561.0,Marié(e),Secondaire,Indépendant,111.0,3484091,60,Crédit conso,69.0,Non,True
+782,44,,Marié(e),Secondaire,Salarié,64.0,2250305,6,Microcrédit,12.0,Non,False
+783,34,214289.0,Marié(e),Aucun,Salarié,227.0,1573155,36,Microcrédit,14.0,Non,False
+784,26,329438.0,Célibataire,Secondaire,Salarié,7.0,4843559,60,Crédit conso,37.0,Non,False
+785,50,305915.0,Marié(e),Universitaire,Indépendant,,3174249,60,Microcrédit,87.0,Non,False
+786,37,475288.0,Célibataire,Secondaire,Indépendant,84.0,3729512,36,Crédit auto,,Non,False
+787,30,199516.0,Célibataire,Universitaire,Chômeur,42.0,1842803,48,Microcrédit,81.0,Non,False
+788,45,329507.0,Marié(e),Secondaire,Indépendant,180.0,1793174,24,Crédit conso,81.0,Oui,True
+789,65,87398.0,Célibataire,Universitaire,Informel,84.0,3456009,36,Crédit auto,85.0,Non,False
+790,46,200414.0,Célibataire,Secondaire,Salarié,154.0,3517758,24,Crédit conso,24.0,Non,True
+791,30,285339.0,Célibataire,Universitaire,Salarié,18.0,3551939,48,Crédit auto,92.0,Non,False
+792,63,389315.0,Célibataire,,Indépendant,22.0,357633,48,Crédit conso,57.0,Non,False
+793,52,127406.0,Divorcé(e),Universitaire,Salarié,114.0,193492,12,Crédit conso,55.0,Non,False
+794,23,328609.0,Célibataire,Secondaire,Salarié,49.0,2938899,6,Crédit conso,37.0,Non,True
+795,35,243677.0,Célibataire,Universitaire,Chômeur,178.0,275648,48,Microcrédit,16.0,Non,False
+796,68,97847.0,Célibataire,Secondaire,Indépendant,42.0,2638279,48,Crédit auto,80.0,Non,False
+797,22,268158.0,Célibataire,Secondaire,Salarié,98.0,4847622,24,Crédit conso,91.0,Non,True
+798,64,420916.0,Divorcé(e),Secondaire,Salarié,103.0,802648,48,Crédit conso,97.0,Non,True
+799,42,137957.0,Célibataire,Universitaire,Salarié,115.0,4103235,36,Microcrédit,15.0,Non,True
+800,19,239006.0,Marié(e),Universitaire,Chômeur,,4980952,12,Crédit conso,67.0,Non,True
+801,27,151336.0,Marié(e),Universitaire,Salarié,,1594718,12,Crédit conso,77.0,Non,False
+802,47,203141.0,Divorcé(e),Aucun,Salarié,111.0,447348,36,Crédit conso,64.0,Non,False
+803,67,393217.0,Marié(e),Secondaire,Indépendant,196.0,548515,60,Crédit conso,,Non,False
+804,62,222847.0,Marié(e),Universitaire,Salarié,168.0,2108591,48,Crédit auto,58.0,Non,False
+805,22,390156.0,Célibataire,Secondaire,Salarié,,4050366,6,Crédit conso,60.0,Non,False
+806,50,360905.0,Célibataire,Universitaire,Salarié,138.0,76296,48,Crédit auto,68.0,Non,False
+807,18,213726.0,Célibataire,,Salarié,79.0,2747017,12,Crédit conso,,Oui,False
+808,35,199740.0,Marié(e),Universitaire,Salarié,230.0,2877102,6,Crédit conso,99.0,Non,False
+809,49,160400.0,Célibataire,Secondaire,Salarié,238.0,1700037,60,Crédit conso,60.0,Non,False
+810,64,156911.0,Célibataire,Secondaire,Informel,215.0,149074,24,Crédit auto,47.0,Non,True
+811,66,285320.0,Célibataire,Secondaire,Salarié,212.0,573136,24,Microcrédit,20.0,Non,False
+812,28,248021.0,Célibataire,Universitaire,Informel,179.0,2828550,48,Microcrédit,61.0,Non,False
+813,38,187639.0,Célibataire,Secondaire,Informel,150.0,2708062,48,Crédit auto,29.0,Non,True
+814,43,95123.0,Divorcé(e),,Indépendant,48.0,2067364,6,Crédit conso,19.0,Non,True
+815,42,260617.0,Célibataire,Secondaire,Salarié,165.0,2989961,6,Crédit conso,35.0,Non,False
+816,39,203044.0,Marié(e),Secondaire,Salarié,46.0,4327214,60,Crédit auto,57.0,Oui,False
+817,44,230470.0,Marié(e),Universitaire,Informel,71.0,1279510,48,Crédit conso,23.0,Non,True
+818,66,280466.0,Célibataire,Universitaire,Indépendant,6.0,4757575,12,Crédit conso,68.0,Non,False
+819,30,,Célibataire,Secondaire,Indépendant,65.0,4749346,24,Microcrédit,21.0,Non,False
+820,50,96672.0,Célibataire,Secondaire,Salarié,221.0,1081810,60,Microcrédit,32.0,Oui,True
+821,51,479644.0,Célibataire,Universitaire,Chômeur,76.0,204525,6,Crédit conso,94.0,Non,True
+822,58,,Marié(e),Aucun,Salarié,61.0,3659337,12,Crédit conso,81.0,Non,False
+823,52,-1743.0,Célibataire,Universitaire,Salarié,214.0,2949896,48,Microcrédit,48.0,Non,False
+824,18,105005.0,Célibataire,Universitaire,Indépendant,156.0,2935020,36,Microcrédit,18.0,Non,False
+825,38,498446.0,Marié(e),,Salarié,37.0,691075,6,Microcrédit,97.0,Non,False
+826,65,179700.0,Divorcé(e),,Indépendant,124.0,3810501,60,Crédit auto,34.0,Non,False
+827,23,365901.0,Marié(e),Universitaire,Informel,,2089309,36,Crédit auto,26.0,Non,True
+828,45,262111.0,Marié(e),Secondaire,Informel,83.0,3193197,12,Crédit conso,51.0,Non,True
+829,34,,Marié(e),Secondaire,Informel,160.0,82646,24,Crédit conso,38.0,Non,False
+830,22,327544.0,Célibataire,Secondaire,Indépendant,28.0,1174702,12,Crédit auto,69.0,Non,False
+831,48,11564.0,Marié(e),Secondaire,Indépendant,113.0,3837938,24,Crédit auto,,Non,False
+832,22,105886.0,Célibataire,,Salarié,78.0,1353793,12,Microcrédit,94.0,Non,False
+833,55,,Marié(e),Universitaire,Indépendant,22.0,434382,6,Microcrédit,66.0,Non,False
+834,20,115709.0,Marié(e),Universitaire,Salarié,105.0,642947,6,Crédit conso,81.0,Non,True
+835,40,191922.0,Célibataire,Secondaire,Salarié,130.0,4883933,60,Microcrédit,23.0,Oui,True
+836,54,335371.0,Marié(e),Aucun,Salarié,100.0,733098,36,Crédit conso,48.0,Oui,True
+837,54,263213.0,Divorcé(e),Universitaire,Indépendant,220.0,4254183,12,Microcrédit,25.0,Non,False
+838,27,383061.0,Célibataire,Aucun,Indépendant,172.0,4380919,12,Crédit conso,27.0,Non,True
+839,27,269537.0,Marié(e),Universitaire,Chômeur,7.0,686572,36,Crédit auto,84.0,Non,False
+840,36,349246.0,Célibataire,Secondaire,Salarié,85.0,2326148,48,Crédit conso,29.0,Non,True
+841,34,243592.0,Marié(e),Universitaire,Chômeur,116.0,2493413,60,Crédit conso,55.0,Non,False
+842,38,190972.0,Célibataire,Secondaire,Informel,28.0,1004183,12,Crédit conso,54.0,Non,True
+843,31,398056.0,Marié(e),Secondaire,Indépendant,1.0,4454494,60,Crédit auto,,Non,False
+844,26,179064.0,Divorcé(e),Secondaire,Indépendant,232.0,4773391,12,Microcrédit,93.0,Oui,False
+845,63,284384.0,Marié(e),Secondaire,Salarié,112.0,533843,12,Crédit conso,29.0,Oui,False
+846,18,326889.0,Marié(e),Secondaire,Informel,177.0,799130,48,Crédit auto,20.0,Non,False
+847,68,334149.0,Célibataire,Universitaire,Indépendant,236.0,3058297,6,Crédit conso,74.0,Non,False
+848,62,133455.0,Divorcé(e),Universitaire,Chômeur,64.0,1028062,60,Crédit conso,27.0,Oui,True
+849,30,355195.0,Célibataire,Universitaire,Indépendant,107.0,3489540,36,Crédit conso,48.0,Oui,True
+850,21,152104.0,Marié(e),Universitaire,Informel,19.0,1233759,60,Microcrédit,53.0,Non,True
+851,18,331070.0,Célibataire,Secondaire,Informel,179.0,1516478,48,Crédit conso,27.0,Oui,False
+852,66,303517.0,Célibataire,Aucun,Salarié,212.0,2350775,24,Crédit conso,56.0,Non,True
+853,57,331863.0,Marié(e),Secondaire,Salarié,,3212218,24,Microcrédit,40.0,Non,True
+854,49,129499.0,Célibataire,Universitaire,Indépendant,,478410,48,Crédit auto,48.0,Non,False
+855,51,308792.0,Célibataire,Secondaire,Indépendant,26.0,4127729,48,Crédit conso,47.0,Non,False
+856,45,358559.0,Célibataire,Universitaire,Salarié,174.0,824426,6,Microcrédit,88.0,Non,False
+857,48,,Célibataire,Secondaire,Informel,122.0,2593884,60,Crédit auto,56.0,Non,False
+858,25,168138.0,Célibataire,Universitaire,Indépendant,226.0,2788659,60,Crédit conso,79.0,Non,False
+859,56,341974.0,Célibataire,,Chômeur,133.0,4812696,24,Microcrédit,,Non,False
+860,43,261391.0,Célibataire,Aucun,Informel,187.0,1136706,36,Crédit conso,95.0,Non,True
+861,51,82555.0,Célibataire,Secondaire,Indépendant,44.0,4707749,60,Crédit conso,74.0,Non,False
+862,20,160381.0,Marié(e),Universitaire,Chômeur,171.0,866386,12,Microcrédit,22.0,Non,False
+863,67,197370.0,Célibataire,Secondaire,Indépendant,82.0,4134884,12,Crédit auto,64.0,Non,True
+864,29,400581.0,Divorcé(e),Secondaire,Informel,145.0,2292402,6,Crédit auto,97.0,Non,False
+865,18,383018.0,Marié(e),Universitaire,Salarié,119.0,232235,6,Microcrédit,94.0,Non,False
+866,61,382696.0,Célibataire,Secondaire,Salarié,64.0,3079407,24,Microcrédit,52.0,Non,False
+867,22,273236.0,Marié(e),Universitaire,Indépendant,24.0,4179193,36,Crédit conso,13.0,Oui,False
+868,47,341359.0,Marié(e),Universitaire,Indépendant,,637453,36,Crédit conso,80.0,Non,False
+869,47,135922.0,Divorcé(e),Aucun,Indépendant,134.0,4649000,48,Microcrédit,69.0,Non,False
+870,34,250680.0,Marié(e),Secondaire,Indépendant,171.0,3916527,6,Microcrédit,21.0,Non,False
+871,65,295163.0,Célibataire,Secondaire,Salarié,105.0,2907045,60,Crédit conso,68.0,Non,False
+872,64,142510.0,Marié(e),Universitaire,Chômeur,156.0,2738215,12,Crédit auto,86.0,Non,True
+873,40,270991.0,Marié(e),Secondaire,Indépendant,222.0,4644086,60,Crédit conso,63.0,Non,False
+874,32,418663.0,Marié(e),Universitaire,Indépendant,43.0,4591759,12,Microcrédit,53.0,Oui,True
+875,54,305876.0,Célibataire,Secondaire,Indépendant,106.0,1594309,24,Microcrédit,25.0,Oui,True
+876,38,341754.0,Marié(e),Secondaire,Informel,35.0,1676013,12,Microcrédit,15.0,Non,True
+877,31,4759.0,Divorcé(e),Secondaire,Chômeur,146.0,1511215,60,Microcrédit,23.0,Non,False
+878,19,405796.0,Célibataire,Secondaire,Indépendant,5.0,4218094,60,Crédit conso,67.0,Non,False
+879,28,231387.0,Célibataire,Secondaire,Salarié,152.0,1713574,36,Crédit conso,40.0,Non,False
+880,68,173131.0,Célibataire,Secondaire,Indépendant,158.0,4336503,36,Microcrédit,,Oui,False
+881,56,232536.0,Marié(e),Secondaire,Indépendant,8.0,3360752,6,Microcrédit,44.0,Oui,False
+882,55,101497.0,Marié(e),Secondaire,Informel,211.0,2698766,60,Crédit conso,19.0,Non,False
+883,51,354794.0,Marié(e),Aucun,Salarié,201.0,3226867,24,Crédit auto,90.0,Non,False
+884,55,,Célibataire,,Chômeur,164.0,767463,12,Microcrédit,39.0,Non,False
+885,67,176136.0,Marié(e),Secondaire,Indépendant,154.0,4750254,6,Crédit conso,53.0,Non,False
+886,51,233194.0,Célibataire,Secondaire,Chômeur,12.0,1290505,48,Crédit conso,64.0,Non,False
+887,35,361801.0,Célibataire,,Salarié,40.0,1434358,48,Crédit conso,80.0,Oui,False
+888,47,263145.0,Marié(e),Secondaire,Informel,127.0,3176829,12,Crédit conso,27.0,Non,False
+889,32,109030.0,Divorcé(e),Universitaire,Chômeur,65.0,4579100,12,Crédit conso,92.0,Non,True
+890,44,296498.0,Divorcé(e),Secondaire,Chômeur,84.0,3453734,12,Microcrédit,88.0,Non,True
+891,68,157102.0,Divorcé(e),Aucun,Salarié,224.0,4753907,36,Crédit conso,95.0,Non,False
+892,51,34389.0,Célibataire,Universitaire,Salarié,23.0,3527915,12,Crédit auto,48.0,Non,False
+893,69,,Célibataire,,Indépendant,43.0,1768671,48,Crédit conso,51.0,Oui,False
+894,55,295722.0,Marié(e),Universitaire,Salarié,105.0,1442775,12,Microcrédit,63.0,Non,False
+895,50,242172.0,Divorcé(e),Secondaire,Salarié,97.0,2607929,60,Microcrédit,39.0,Non,False
+896,41,215439.0,Célibataire,Universitaire,Salarié,59.0,3626566,24,Microcrédit,29.0,Non,False
+897,32,389707.0,Célibataire,Universitaire,Indépendant,8.0,2447431,48,Microcrédit,51.0,Oui,True
+898,47,558715.0,Célibataire,Aucun,Indépendant,129.0,4379149,24,Crédit auto,98.0,Non,True
+899,59,294878.0,Marié(e),Universitaire,Salarié,55.0,1123532,48,Crédit auto,96.0,Non,False
+900,68,147036.0,Célibataire,Secondaire,Salarié,157.0,4234572,6,Crédit conso,14.0,Oui,False
+901,34,234553.0,Célibataire,Universitaire,Indépendant,21.0,1900827,60,Crédit conso,59.0,Oui,False
+902,22,293057.0,Célibataire,Secondaire,Indépendant,237.0,4507976,48,Microcrédit,50.0,Non,False
+903,46,15047.0,Célibataire,Universitaire,Salarié,202.0,2537077,60,Crédit conso,48.0,Non,True
+904,21,283449.0,Marié(e),Aucun,Salarié,234.0,2233643,48,Microcrédit,66.0,Non,False
+905,27,293642.0,Célibataire,Secondaire,Chômeur,80.0,251657,24,Crédit conso,,Oui,False
+906,34,382634.0,Marié(e),Universitaire,Chômeur,99.0,1197728,24,Crédit conso,46.0,Oui,False
+907,27,372212.0,Marié(e),Universitaire,Chômeur,12.0,846551,48,Crédit conso,16.0,Non,False
+908,34,261117.0,Marié(e),Aucun,Informel,70.0,3533765,48,Crédit conso,14.0,Non,True
+909,37,401463.0,Célibataire,,Salarié,15.0,3211895,36,Crédit conso,88.0,Oui,False
+910,41,453567.0,Divorcé(e),Secondaire,Indépendant,224.0,3306510,60,Crédit conso,60.0,Non,False
+911,22,252795.0,Marié(e),Secondaire,Indépendant,44.0,3185210,60,Crédit conso,17.0,Oui,False
+912,51,291818.0,Divorcé(e),Secondaire,Indépendant,64.0,180775,60,Crédit conso,,Non,False
+913,23,73270.0,Divorcé(e),Universitaire,Salarié,138.0,3230617,60,Crédit auto,82.0,Oui,False
+914,19,104902.0,Célibataire,Secondaire,Indépendant,69.0,2454974,6,Crédit conso,20.0,Oui,True
+915,30,166180.0,Célibataire,Universitaire,Indépendant,147.0,276406,6,Crédit conso,31.0,Non,False
+916,60,205638.0,Célibataire,Universitaire,Salarié,,3780278,12,Crédit auto,86.0,Non,False
+917,60,140387.0,Marié(e),Secondaire,Informel,235.0,4380057,48,Crédit conso,20.0,Non,True
+918,65,246400.0,Célibataire,Secondaire,Salarié,,2751731,48,Crédit conso,69.0,Oui,False
+919,28,208629.0,Célibataire,Secondaire,Salarié,,2737448,48,Crédit conso,24.0,Oui,True
+920,68,357089.0,Célibataire,Secondaire,Salarié,104.0,3967563,48,Crédit auto,47.0,Non,False
+921,64,202522.0,Célibataire,Universitaire,Salarié,217.0,4473793,60,Crédit conso,10.0,Non,False
+922,40,21328.0,Célibataire,Secondaire,Salarié,139.0,1505482,60,Crédit conso,55.0,Non,False
+923,33,262575.0,Célibataire,Universitaire,Chômeur,189.0,862344,6,Crédit conso,97.0,Non,False
+924,48,248580.0,Célibataire,Secondaire,Indépendant,93.0,1795234,24,Microcrédit,52.0,Non,False
+925,28,163795.0,Célibataire,Secondaire,Indépendant,219.0,1510461,36,Crédit conso,31.0,Oui,False
+926,33,259499.0,Célibataire,Aucun,Salarié,,4081660,60,Crédit conso,12.0,Non,False
+927,25,142473.0,Célibataire,Aucun,Indépendant,41.0,1723820,60,Microcrédit,23.0,Non,True
+928,21,282983.0,Marié(e),Secondaire,Informel,82.0,4438803,60,Crédit conso,11.0,Non,True
+929,57,513292.0,Marié(e),Secondaire,Indépendant,196.0,4625454,24,Microcrédit,70.0,Non,False
+930,21,69439.0,Célibataire,Universitaire,Informel,185.0,2420128,24,Crédit conso,41.0,Non,True
+931,42,198375.0,Célibataire,Universitaire,Chômeur,132.0,3070041,6,Crédit conso,47.0,Oui,True
+932,20,182349.0,Marié(e),Secondaire,Informel,104.0,3684842,60,Microcrédit,55.0,Non,False
+933,49,206674.0,Marié(e),Secondaire,Indépendant,154.0,3341508,36,Crédit auto,51.0,Oui,False
+934,20,351992.0,Marié(e),Secondaire,Salarié,27.0,4062267,48,Crédit conso,15.0,Non,False
+935,44,,Marié(e),Secondaire,Indépendant,25.0,2474724,60,Crédit conso,50.0,Non,False
+936,46,334876.0,Célibataire,Secondaire,Indépendant,218.0,3206730,6,Crédit conso,34.0,Non,False
+937,49,253049.0,Célibataire,Secondaire,Informel,115.0,989944,6,Crédit conso,20.0,Non,False
+938,67,117790.0,Célibataire,Secondaire,Informel,48.0,4049661,36,Crédit conso,50.0,Non,True
+939,68,138531.0,Divorcé(e),Secondaire,Informel,233.0,2179708,12,Microcrédit,80.0,Oui,True
+940,36,324625.0,Marié(e),Aucun,Informel,148.0,2739403,6,Microcrédit,66.0,Non,False
+941,38,267083.0,Marié(e),Secondaire,Salarié,0.0,3155381,24,Crédit conso,55.0,Oui,False
+942,22,376020.0,Célibataire,Universitaire,Salarié,91.0,271746,24,Microcrédit,95.0,Non,True
+943,35,279326.0,Marié(e),Secondaire,Salarié,239.0,2153715,48,Crédit conso,57.0,Non,False
+944,45,131698.0,Célibataire,Secondaire,Chômeur,57.0,4455299,6,Crédit conso,72.0,Non,False
+945,59,197809.0,Célibataire,,Informel,78.0,2686594,48,Microcrédit,48.0,Oui,False
+946,39,306481.0,Célibataire,Universitaire,Indépendant,182.0,3744210,6,Microcrédit,19.0,Non,False
+947,38,321033.0,Marié(e),Universitaire,Informel,80.0,4946525,36,Microcrédit,,Non,True
+948,23,335510.0,Célibataire,Universitaire,Informel,25.0,3349248,60,Crédit auto,79.0,Non,False
+949,18,145147.0,Marié(e),Aucun,Chômeur,211.0,472618,6,Crédit conso,74.0,Oui,False
+950,22,,Célibataire,Secondaire,Informel,152.0,2413648,12,Microcrédit,68.0,Non,True
+951,58,231019.0,Marié(e),Universitaire,Indépendant,76.0,312328,24,Crédit conso,87.0,Non,False
+952,29,394007.0,Marié(e),Aucun,Indépendant,160.0,1375039,36,Crédit conso,45.0,Oui,False
+953,43,180613.0,Célibataire,Secondaire,Salarié,216.0,201521,60,Crédit conso,36.0,Non,False
+954,63,295497.0,Marié(e),Universitaire,Indépendant,71.0,4562781,60,Microcrédit,82.0,Non,False
+955,51,295506.0,Marié(e),Secondaire,Indépendant,68.0,1926213,24,Crédit conso,64.0,Non,False
+956,66,326077.0,Marié(e),Aucun,Salarié,5.0,4240198,60,Crédit conso,79.0,Non,False
+957,31,416444.0,Marié(e),Aucun,Informel,22.0,2681866,48,Crédit auto,90.0,Non,False
+958,43,406190.0,Marié(e),Secondaire,Indépendant,157.0,2596946,36,Crédit conso,62.0,Non,False
+959,62,,Célibataire,Secondaire,Chômeur,205.0,3909297,12,Microcrédit,69.0,Oui,False
+960,44,40210.0,Marié(e),Universitaire,Salarié,53.0,4361079,24,Crédit auto,70.0,Non,False
+961,26,182147.0,Célibataire,Universitaire,Indépendant,86.0,1073612,6,Crédit conso,45.0,Oui,False
+962,43,257567.0,Célibataire,Secondaire,Indépendant,10.0,816913,6,Crédit conso,94.0,Non,True
+963,64,213835.0,Célibataire,,Salarié,158.0,1202417,6,Crédit auto,36.0,Non,False
+964,39,446789.0,Marié(e),Secondaire,Indépendant,133.0,2068265,36,Crédit conso,50.0,Oui,True
+965,64,251878.0,Marié(e),Secondaire,Salarié,10.0,4735150,12,Crédit auto,37.0,Oui,False
+966,47,315371.0,Célibataire,Universitaire,Salarié,76.0,2526040,60,Crédit conso,25.0,Non,True
+967,60,,Marié(e),Universitaire,Salarié,11.0,2358445,12,Crédit conso,44.0,Non,False
+968,65,215336.0,Divorcé(e),Universitaire,Salarié,193.0,4253028,12,Microcrédit,45.0,Non,False
+969,34,57518.0,Célibataire,,Informel,52.0,1496876,24,Microcrédit,65.0,Non,True
+970,43,242138.0,Célibataire,Universitaire,Salarié,98.0,1788746,36,Crédit conso,28.0,Non,False
+971,53,575464.0,Marié(e),Universitaire,Indépendant,35.0,4235880,6,Crédit auto,66.0,Non,False
+972,18,125554.0,Célibataire,Secondaire,Informel,144.0,918729,24,Microcrédit,94.0,Non,False
+973,25,68512.0,Marié(e),Universitaire,Indépendant,27.0,961531,60,Crédit conso,42.0,Non,False
+974,66,443638.0,Célibataire,Universitaire,Chômeur,219.0,3274600,12,Crédit auto,32.0,Non,True
+975,52,324208.0,Célibataire,Universitaire,Informel,149.0,2036952,6,Microcrédit,72.0,Non,True
+976,69,268741.0,Marié(e),Secondaire,Informel,101.0,3143606,36,Crédit conso,79.0,Non,False
+977,32,386267.0,Marié(e),Secondaire,Salarié,6.0,4968507,48,Crédit conso,31.0,Non,False
+978,64,166849.0,Marié(e),Secondaire,Informel,14.0,1327752,12,Crédit conso,76.0,Non,True
+979,39,239340.0,Marié(e),,Informel,223.0,1902175,12,Crédit conso,89.0,Oui,False
+980,31,345515.0,Marié(e),Universitaire,Salarié,138.0,2234996,12,Microcrédit,68.0,Non,False
+981,43,461035.0,Marié(e),Secondaire,Salarié,23.0,2919579,12,Crédit conso,34.0,Non,True
+982,45,133145.0,Célibataire,Secondaire,Salarié,194.0,1228393,6,Crédit auto,26.0,Oui,False
+983,40,378073.0,Marié(e),Universitaire,Informel,29.0,1569123,36,Microcrédit,48.0,Non,False
+984,31,288183.0,Célibataire,Secondaire,Indépendant,197.0,108326,24,Microcrédit,86.0,Non,False
+985,41,266306.0,Marié(e),Aucun,Informel,65.0,3797686,6,Crédit conso,84.0,Non,False
+986,19,249227.0,Célibataire,Secondaire,Salarié,60.0,573292,36,Crédit conso,83.0,Non,False
+987,62,111535.0,Marié(e),Universitaire,Informel,77.0,1271650,24,Crédit auto,48.0,Non,True
+988,43,346308.0,Célibataire,Aucun,Salarié,40.0,74022,12,Microcrédit,33.0,Non,False
+989,31,171773.0,Marié(e),Universitaire,Salarié,81.0,4328762,36,Crédit auto,47.0,Non,False
+990,68,142030.0,Marié(e),Secondaire,Indépendant,50.0,198317,12,Crédit auto,97.0,Oui,False
+991,24,338545.0,Célibataire,Secondaire,Salarié,171.0,3803812,36,Crédit conso,90.0,Oui,False
+992,20,328913.0,Marié(e),Secondaire,Salarié,94.0,4647547,60,Crédit auto,66.0,Non,False
+993,64,257900.0,Célibataire,Universitaire,Salarié,12.0,446742,48,Crédit auto,53.0,Non,False
+994,40,357954.0,Marié(e),Secondaire,Indépendant,89.0,4991461,12,Crédit conso,45.0,Non,False
+995,63,392593.0,Marié(e),Secondaire,Chômeur,235.0,1405081,12,Crédit auto,79.0,Non,False
+996,60,380822.0,Célibataire,Secondaire,Informel,139.0,4180390,12,Crédit auto,89.0,Non,False
+997,64,197172.0,Divorcé(e),Universitaire,Indépendant,81.0,3225261,60,Crédit auto,54.0,Non,False
+998,62,351410.0,Célibataire,Aucun,Salarié,8.0,1238347,6,Crédit conso,35.0,Non,False
+999,35,271164.0,Célibataire,Universitaire,Indépendant,212.0,2882003,24,Microcrédit,20.0,Non,False
+1000,55,422590.0,Divorcé(e),Universitaire,Informel,47.0,2798881,12,Microcrédit,61.0,Non,True
+1001,52,237627.0,Célibataire,Secondaire,Salarié,,1085670,12,Crédit conso,34.0,Non,False
+1002,68,214352.0,Divorcé(e),Aucun,Salarié,52.0,150960,6,Crédit conso,40.0,Non,False
+1003,32,188620.0,Divorcé(e),Secondaire,Salarié,183.0,3481267,6,Crédit auto,94.0,Non,False
+1004,42,268928.0,Célibataire,Secondaire,Informel,39.0,1202738,48,Crédit auto,54.0,Non,True
+1005,54,296672.0,Marié(e),Secondaire,Salarié,106.0,1229280,36,Crédit conso,76.0,Non,False
+1006,45,298596.0,Célibataire,,Informel,23.0,527965,12,Crédit conso,85.0,Non,True
+1007,27,284917.0,Célibataire,Secondaire,Salarié,,2223089,36,Microcrédit,49.0,Non,False
+1008,56,317103.0,Célibataire,Secondaire,Salarié,199.0,2801087,6,Crédit conso,55.0,Non,False
+1009,34,227745.0,Célibataire,Secondaire,Indépendant,107.0,4889242,6,Crédit conso,63.0,Non,False
+1010,56,162748.0,Célibataire,Secondaire,Indépendant,,4637192,48,Crédit auto,50.0,Non,False
+1011,39,154017.0,Célibataire,Universitaire,Salarié,22.0,4986396,24,Microcrédit,98.0,Non,False
+1012,43,,Divorcé(e),Universitaire,Salarié,76.0,1810352,60,Crédit conso,90.0,Non,False
+1013,61,297032.0,Marié(e),Universitaire,Salarié,53.0,456497,60,Microcrédit,47.0,Non,False
+1014,42,64416.0,Marié(e),Secondaire,Salarié,52.0,4503492,60,Crédit conso,45.0,Non,False
+1015,34,359675.0,Marié(e),Secondaire,Salarié,48.0,3441068,6,Microcrédit,92.0,Non,False
+1016,30,438043.0,Marié(e),Secondaire,Chômeur,205.0,2179700,12,Microcrédit,53.0,Non,False
+1017,37,178408.0,Célibataire,Secondaire,Indépendant,77.0,3738387,48,Microcrédit,66.0,Oui,False
+1018,42,283616.0,Marié(e),Secondaire,Indépendant,79.0,1061403,24,Crédit conso,75.0,Non,False
+1019,21,202654.0,Divorcé(e),Universitaire,Salarié,176.0,4469035,60,Crédit conso,90.0,Oui,False
+1020,27,312830.0,Célibataire,Secondaire,Salarié,101.0,4659809,48,Crédit conso,39.0,Non,False
+1021,20,133399.0,Marié(e),Secondaire,Salarié,121.0,1496846,6,Microcrédit,19.0,Oui,True
+1022,58,242855.0,Marié(e),Universitaire,Indépendant,187.0,150020,60,Crédit conso,70.0,Oui,True
+1023,62,348131.0,Divorcé(e),Secondaire,Indépendant,102.0,4876100,24,Crédit auto,72.0,Oui,False
+1024,35,373571.0,Marié(e),Secondaire,Salarié,89.0,4311150,36,Crédit conso,45.0,Non,False
+1025,64,292649.0,Célibataire,Aucun,Informel,89.0,492985,24,Crédit auto,63.0,Non,False
+1026,53,216095.0,Célibataire,Secondaire,Indépendant,192.0,3487184,12,Crédit conso,74.0,Oui,False
+1027,64,90739.0,Célibataire,Universitaire,Salarié,159.0,1588309,60,Crédit conso,91.0,Non,True
+1028,39,174245.0,Marié(e),Secondaire,Salarié,120.0,4620634,60,Crédit conso,13.0,Oui,False
+1029,51,203072.0,Célibataire,Secondaire,Indépendant,206.0,2556214,36,Crédit auto,64.0,Non,False
+1030,64,180226.0,Marié(e),Universitaire,Informel,148.0,4795150,36,Microcrédit,63.0,Non,False
+1031,25,255955.0,Célibataire,Universitaire,Salarié,145.0,617476,60,Microcrédit,98.0,Non,True
+1032,57,215811.0,Célibataire,Universitaire,Salarié,221.0,2704676,12,Microcrédit,73.0,Non,False
+1033,66,267212.0,Célibataire,Universitaire,Indépendant,59.0,619364,36,Crédit conso,31.0,Non,True
+1034,61,370262.0,Marié(e),Secondaire,Salarié,121.0,2457698,6,Microcrédit,34.0,Non,False
+1035,36,209353.0,Célibataire,Secondaire,Indépendant,140.0,4407452,60,Crédit conso,90.0,Non,False
+1036,59,,Célibataire,Aucun,Indépendant,151.0,1703201,24,Crédit conso,68.0,Non,False
+1037,5,179829.0,Célibataire,Aucun,Salarié,29.0,165827,24,Crédit auto,66.0,Non,False
+1038,54,308358.0,Célibataire,Universitaire,Salarié,129.0,340714,12,Crédit conso,63.0,Non,False
+1039,23,317794.0,Célibataire,Universitaire,Indépendant,82.0,4332299,6,Crédit auto,53.0,Non,False
+1040,69,290608.0,Marié(e),Secondaire,Salarié,110.0,2187810,36,Microcrédit,61.0,Non,False
+1041,43,380073.0,Marié(e),Aucun,Salarié,107.0,3578512,60,Crédit auto,85.0,Non,False
+1042,51,231363.0,Célibataire,Secondaire,Informel,110.0,2467490,24,Crédit conso,25.0,Non,False
+1043,62,455216.0,Marié(e),Universitaire,Salarié,24.0,1297155,24,Crédit conso,25.0,Oui,False
+1044,23,331818.0,Divorcé(e),Secondaire,Indépendant,49.0,2593440,24,Crédit conso,90.0,Non,False
+1045,54,-2348.0,Marié(e),Universitaire,Salarié,13.0,750948,24,Crédit conso,64.0,Non,True
+1046,50,430065.0,Marié(e),Universitaire,Indépendant,133.0,118582,48,Crédit auto,70.0,Non,False
+1047,39,173301.0,Marié(e),Universitaire,Salarié,75.0,487734,12,Microcrédit,88.0,Non,False
+1048,38,146589.0,Divorcé(e),Universitaire,Chômeur,83.0,4388079,36,Crédit conso,86.0,Non,True
+1049,23,302377.0,Marié(e),Universitaire,Informel,86.0,1672320,60,Crédit conso,49.0,Non,False
+1050,23,76181.0,Célibataire,Secondaire,Salarié,,629779,60,Microcrédit,30.0,Oui,True
+1051,65,180453.0,Marié(e),Aucun,Indépendant,29.0,2512508,60,Microcrédit,75.0,Non,False
+1052,21,405709.0,Marié(e),Secondaire,Salarié,165.0,1862867,36,Microcrédit,17.0,Non,True
+1053,47,305621.0,Célibataire,Secondaire,Indépendant,57.0,2477636,12,Crédit conso,80.0,Oui,True
+1054,28,331223.0,Célibataire,Universitaire,Informel,93.0,3336976,6,Crédit conso,19.0,Non,True
+1055,47,184308.0,Marié(e),,Indépendant,40.0,4641456,12,Crédit conso,66.0,Non,False
+1056,48,96163.0,Marié(e),Universitaire,Salarié,93.0,3751190,24,Microcrédit,13.0,Non,False
+1057,41,320681.0,Célibataire,Secondaire,Indépendant,56.0,1443352,24,Microcrédit,52.0,Oui,True
+1058,26,343025.0,Marié(e),Secondaire,Salarié,163.0,400912,12,Crédit auto,72.0,Non,False
+1059,20,338499.0,Célibataire,Universitaire,Informel,63.0,2010783,12,Crédit conso,52.0,Non,True
+1060,68,270906.0,Célibataire,Secondaire,Indépendant,97.0,2697349,36,Microcrédit,76.0,Non,False
+1061,48,153293.0,Marié(e),Secondaire,Salarié,15.0,2810878,36,Crédit conso,91.0,Non,False
+1062,57,493776.0,Célibataire,Secondaire,Salarié,87.0,3905425,48,Crédit conso,60.0,Oui,False
+1063,54,297978.0,Célibataire,Universitaire,Informel,77.0,3981500,60,Crédit conso,65.0,Non,False
+1064,53,232611.0,Divorcé(e),Secondaire,Informel,89.0,818278,48,Crédit conso,52.0,Non,False
+1065,41,1165275.0,Célibataire,Secondaire,Salarié,71.0,2078277,60,Microcrédit,33.0,Non,False
+1066,48,264959.0,Célibataire,Secondaire,Salarié,13.0,777402,24,Crédit conso,43.0,Non,False
+1067,23,356960.0,Divorcé(e),Universitaire,Indépendant,,3639868,48,Crédit conso,68.0,Oui,False
+1068,19,268962.0,Marié(e),Universitaire,Salarié,65.0,2819970,48,Crédit auto,11.0,Oui,True
+1069,37,335851.0,Marié(e),Secondaire,Salarié,111.0,3283095,6,Crédit auto,11.0,Non,False
+1070,45,265139.0,Marié(e),Secondaire,Salarié,67.0,377526,12,Crédit conso,19.0,Non,False
+1071,28,238764.0,Célibataire,Universitaire,Salarié,192.0,1095144,36,Crédit conso,32.0,Non,False
+1072,21,314125.0,Marié(e),Secondaire,Indépendant,54.0,323314,48,Crédit conso,24.0,Non,False
+1073,32,310328.0,Marié(e),Secondaire,Chômeur,211.0,4888544,36,Crédit conso,85.0,Non,True
+1074,23,233036.0,Marié(e),Secondaire,Indépendant,122.0,1990634,60,Microcrédit,26.0,Non,False
+1075,66,175079.0,Marié(e),,Salarié,205.0,2061022,48,Crédit conso,91.0,Non,False
+1076,47,284172.0,Marié(e),Secondaire,Indépendant,167.0,3415371,60,Crédit conso,23.0,Non,False
+1077,55,257834.0,Célibataire,Secondaire,Indépendant,152.0,2949792,48,Microcrédit,90.0,Non,False
+1078,68,194512.0,Célibataire,Universitaire,Salarié,24.0,2837690,24,Crédit conso,88.0,Non,False
+1079,19,165759.0,Marié(e),Universitaire,Chômeur,,2357396,6,Microcrédit,85.0,Non,False
+1080,32,291047.0,Marié(e),Secondaire,Indépendant,68.0,4259294,60,Crédit conso,25.0,Non,False
+1081,28,305009.0,Marié(e),Secondaire,Chômeur,101.0,3712369,12,Microcrédit,41.0,Non,False
+1082,25,213996.0,Célibataire,Universitaire,Indépendant,117.0,2276479,12,Microcrédit,32.0,Non,False
+1083,43,192006.0,Marié(e),Universitaire,Indépendant,25.0,3012898,24,Crédit conso,43.0,Non,False
+1084,68,834870.0,Marié(e),Universitaire,Salarié,39.0,2062039,24,Microcrédit,25.0,Oui,False
+1085,62,288225.0,Marié(e),Secondaire,Indépendant,37.0,2058580,12,Microcrédit,43.0,Non,False
+1086,61,169602.0,Marié(e),Secondaire,Salarié,165.0,2801663,60,Crédit conso,,Non,False
+1087,22,474113.0,Divorcé(e),Universitaire,Informel,195.0,2350313,12,Crédit conso,42.0,Non,False
+1088,23,208971.0,Marié(e),Universitaire,Informel,,1450171,6,Crédit conso,77.0,Non,False
+1089,43,7478.0,Marié(e),Secondaire,Informel,221.0,2264934,48,Microcrédit,52.0,Non,False
+1090,21,246982.0,Marié(e),Secondaire,Informel,157.0,2481500,6,Crédit conso,73.0,Non,True
+1091,36,242696.0,Divorcé(e),Universitaire,Informel,119.0,4642520,12,Crédit auto,80.0,Non,True
+1092,37,361171.0,Marié(e),Secondaire,Salarié,146.0,2990656,48,Crédit auto,27.0,Oui,True
+1093,50,278812.0,Marié(e),Secondaire,Indépendant,230.0,102499,12,Crédit conso,77.0,Non,False
+1094,37,166616.0,Marié(e),Secondaire,Indépendant,,2295560,6,Crédit conso,70.0,Non,False
+1095,66,221360.0,Marié(e),Secondaire,Indépendant,231.0,4067380,6,Crédit conso,84.0,Oui,False
+1096,29,282741.0,Célibataire,Secondaire,Informel,160.0,4193904,60,Microcrédit,29.0,Non,False
+1097,64,33528.0,Célibataire,Universitaire,Salarié,160.0,4615907,60,Crédit conso,20.0,Non,False
+1098,18,383862.0,Divorcé(e),Secondaire,Salarié,77.0,3535627,6,Crédit auto,88.0,Oui,False
+1099,43,166883.0,Marié(e),Secondaire,Chômeur,37.0,775311,48,Crédit auto,55.0,Non,True
+1100,31,391704.0,Marié(e),Secondaire,Indépendant,137.0,4110011,60,Crédit conso,73.0,Non,False
+1101,55,289246.0,Divorcé(e),Secondaire,Salarié,184.0,2512448,60,Crédit conso,90.0,Non,False
+1102,54,312959.0,Marié(e),Secondaire,Informel,27.0,1251507,36,Crédit conso,,Non,True
+1103,28,364942.0,Marié(e),Secondaire,Chômeur,205.0,1540194,36,Crédit conso,37.0,Non,True
+1104,53,307313.0,Marié(e),Universitaire,Salarié,99.0,1629872,60,Crédit conso,57.0,Oui,True
+1105,30,317288.0,Marié(e),Aucun,Informel,37.0,4070011,12,Crédit auto,44.0,Non,True
+1106,60,233558.0,Célibataire,Aucun,Chômeur,143.0,1901246,48,Crédit auto,17.0,Non,False
+1107,20,287216.0,Célibataire,Aucun,Chômeur,123.0,1049529,24,Microcrédit,31.0,Non,True
+1108,50,191250.0,Célibataire,Secondaire,Chômeur,148.0,4820684,60,Crédit conso,33.0,Oui,True
+1109,23,215658.0,Célibataire,Universitaire,Indépendant,91.0,2391059,36,Microcrédit,75.0,Non,True
+1110,67,446469.0,Marié(e),Aucun,Salarié,96.0,3894240,48,Microcrédit,95.0,Non,False
+1111,27,169180.0,Célibataire,Universitaire,Salarié,5.0,1538221,48,Crédit conso,73.0,Oui,False
+1112,22,265431.0,Célibataire,Secondaire,Salarié,168.0,2093303,36,Microcrédit,74.0,Non,False
+1113,40,261346.0,Célibataire,Universitaire,Indépendant,,1842470,48,Crédit auto,23.0,Oui,False
+1114,27,218924.0,Célibataire,Secondaire,Salarié,14.0,4273191,48,Crédit conso,34.0,Non,False
+1115,61,301440.0,Marié(e),Universitaire,Salarié,107.0,2937939,36,Crédit conso,12.0,Non,False
+1116,19,308972.0,Marié(e),Secondaire,Salarié,130.0,301420,6,Microcrédit,14.0,Oui,False
+1117,30,157418.0,Marié(e),Secondaire,Salarié,42.0,1028778,60,Crédit auto,,Non,False
+1118,57,260135.0,Célibataire,Universitaire,Informel,46.0,4191340,12,Microcrédit,63.0,Oui,False
+1119,19,,Célibataire,Universitaire,Salarié,98.0,2683719,24,Crédit auto,28.0,Non,True
+1120,37,328854.0,Célibataire,Secondaire,Indépendant,13.0,3894579,12,Microcrédit,63.0,Non,False
+1121,18,267648.0,Marié(e),Secondaire,Indépendant,193.0,4889330,6,Crédit conso,85.0,Non,False
+1122,54,258232.0,Célibataire,Secondaire,Salarié,156.0,713621,6,Crédit conso,19.0,Non,False
+1123,26,315903.0,Marié(e),Universitaire,Chômeur,131.0,2806986,48,Crédit conso,25.0,Oui,True
+1124,34,222448.0,Célibataire,Secondaire,Indépendant,153.0,2567293,12,Crédit conso,55.0,Non,False
+1125,26,341402.0,Marié(e),Secondaire,Salarié,114.0,2491470,6,Crédit conso,38.0,Non,False
+1126,28,155155.0,Célibataire,Universitaire,Salarié,139.0,2075131,12,Microcrédit,24.0,Oui,True
+1127,32,391187.0,Célibataire,Universitaire,Salarié,1.0,1341527,6,Crédit auto,57.0,Non,False
+1128,41,194908.0,Marié(e),Universitaire,Salarié,144.0,254470,24,Microcrédit,20.0,Non,True
+1129,55,80382.0,Célibataire,Universitaire,Salarié,34.0,4653640,6,Crédit conso,43.0,Non,True
+1130,52,217146.0,Célibataire,Universitaire,Indépendant,9.0,3873828,12,Microcrédit,45.0,Oui,False
+1131,47,,Marié(e),,Informel,111.0,3328835,48,Crédit conso,39.0,Non,False
+1132,48,216392.0,Marié(e),Secondaire,Indépendant,213.0,674559,12,Crédit conso,82.0,Non,False
+1133,66,273164.0,Marié(e),Universitaire,Salarié,232.0,4170675,36,Microcrédit,91.0,Non,False
+1134,22,359784.0,Célibataire,Secondaire,Salarié,,2738828,12,Crédit conso,28.0,Non,True
+1135,61,230829.0,Célibataire,Universitaire,Indépendant,20.0,1150911,24,Crédit conso,77.0,Non,False
+1136,67,180838.0,Célibataire,Aucun,Salarié,14.0,2190467,60,Crédit auto,79.0,Non,True
+1137,31,,Célibataire,Aucun,Salarié,162.0,2080245,24,Crédit auto,,Non,False
+1138,28,203181.0,Marié(e),Universitaire,Informel,111.0,3038506,24,Crédit conso,89.0,Non,False
+1139,26,61217.0,Marié(e),Universitaire,Salarié,125.0,3504499,6,Microcrédit,84.0,Non,False
+1140,51,177486.0,Célibataire,Secondaire,Informel,84.0,3698598,24,Crédit conso,31.0,Non,False
+1141,29,374405.0,Marié(e),Universitaire,Salarié,84.0,4293638,12,Crédit auto,45.0,Non,False
+1142,52,167664.0,Célibataire,Universitaire,Chômeur,212.0,256823,60,Crédit conso,32.0,Non,True
+1143,52,312871.0,Marié(e),Secondaire,Indépendant,187.0,1803542,48,Crédit conso,72.0,Non,False
+1144,18,,Célibataire,Aucun,Informel,171.0,2964278,24,Crédit conso,35.0,Non,True
+1145,57,427109.0,Célibataire,Universitaire,Salarié,223.0,2309477,12,Microcrédit,69.0,Non,False
+1146,39,433760.0,Marié(e),Universitaire,Informel,4.0,4923894,6,Microcrédit,14.0,Non,False
+1147,46,309102.0,Marié(e),Secondaire,Informel,230.0,4045705,6,Crédit auto,63.0,Non,False
+1148,25,449125.0,Marié(e),Universitaire,Indépendant,200.0,1891041,48,Microcrédit,,Non,False
+1149,28,285579.0,Célibataire,Universitaire,Indépendant,116.0,3782477,48,Crédit conso,71.0,Oui,True
+1150,58,326851.0,Célibataire,Secondaire,Informel,145.0,839097,12,Microcrédit,,Non,False
+1151,54,376193.0,Célibataire,Universitaire,Salarié,148.0,4533473,48,Crédit auto,21.0,Non,False
+1152,31,267971.0,Célibataire,Secondaire,Indépendant,71.0,2005481,48,Crédit conso,,Non,False
+1153,47,94762.0,Marié(e),,Informel,235.0,3478870,6,Crédit conso,18.0,Non,False
+1154,52,328896.0,Célibataire,Universitaire,Salarié,225.0,4567696,12,Crédit conso,93.0,Oui,True
+1155,38,202814.0,Célibataire,Universitaire,Salarié,73.0,3410408,60,Crédit auto,38.0,Non,True
+1156,54,210247.0,Marié(e),Universitaire,Indépendant,50.0,251703,48,Crédit auto,53.0,Non,False
+1157,22,279789.0,Célibataire,Secondaire,Informel,168.0,2506327,12,Crédit auto,36.0,Non,False
+1158,36,306628.0,Marié(e),Secondaire,Salarié,23.0,3046297,24,Crédit conso,64.0,Non,False
+1159,31,,Marié(e),,Salarié,231.0,4760032,6,Crédit auto,90.0,Non,False
+1160,43,313572.0,Célibataire,Secondaire,Salarié,151.0,117173,60,Crédit conso,14.0,Oui,True
+1161,21,,Divorcé(e),Aucun,Informel,223.0,2882718,6,Crédit auto,61.0,Oui,False
+1162,42,245729.0,Marié(e),,Salarié,224.0,3234462,6,Crédit conso,22.0,Oui,True
+1163,62,334908.0,Célibataire,Secondaire,Indépendant,37.0,284046,36,Crédit auto,51.0,Non,False
+1164,59,427279.0,Célibataire,Universitaire,Salarié,43.0,2342007,12,Microcrédit,24.0,Non,False
+1165,42,462643.0,Célibataire,Secondaire,Informel,,4600642,24,Microcrédit,88.0,Non,True
+1166,35,293297.0,Marié(e),Secondaire,Chômeur,186.0,2873251,48,Crédit conso,27.0,Non,False
+1167,57,334000.0,Marié(e),Secondaire,Salarié,161.0,4952021,24,Crédit conso,59.0,Non,False
+1168,25,448157.0,Marié(e),Aucun,Salarié,74.0,3833288,12,Crédit auto,11.0,Non,False
+1169,56,182916.0,Divorcé(e),Aucun,Informel,94.0,3787918,6,Microcrédit,96.0,Non,False
+1170,57,312969.0,Marié(e),Secondaire,Salarié,,3607854,36,Crédit conso,22.0,Non,True
+1171,31,326834.0,Marié(e),Universitaire,Salarié,22.0,2768063,12,Crédit auto,77.0,Oui,True
+1172,49,394786.0,Célibataire,,Informel,123.0,2802878,60,Crédit conso,56.0,Non,True
+1173,68,136285.0,Marié(e),Universitaire,Chômeur,85.0,4369020,60,Crédit auto,98.0,Non,True
+1174,55,156059.0,Célibataire,Universitaire,Indépendant,42.0,59907,12,Crédit conso,84.0,Non,False
+1175,50,252138.0,Marié(e),Universitaire,Salarié,209.0,4218142,48,Crédit conso,59.0,Non,False
+1176,40,287772.0,Célibataire,Secondaire,Salarié,39.0,3752796,24,Crédit conso,21.0,Non,False
+1177,32,362286.0,Célibataire,Universitaire,Salarié,46.0,4695399,24,Crédit conso,22.0,Non,False
+1178,50,301754.0,Célibataire,Aucun,Informel,168.0,3149815,48,Crédit auto,18.0,Non,False
+1179,42,234858.0,Célibataire,Secondaire,Informel,174.0,1410247,36,Crédit conso,68.0,Non,False
+1180,34,,Marié(e),Universitaire,Informel,230.0,2009612,6,Crédit auto,54.0,Non,False
+1181,50,280104.0,Célibataire,Universitaire,Salarié,,1869073,6,Microcrédit,79.0,Non,False
+1182,64,424501.0,Marié(e),Secondaire,Indépendant,204.0,2238157,60,Crédit auto,52.0,Non,False
+1183,19,266565.0,Célibataire,,Salarié,108.0,4194671,36,Crédit conso,83.0,Oui,True
+1184,31,211691.0,Marié(e),Secondaire,Salarié,192.0,4181980,48,Crédit conso,32.0,Non,False
+1185,57,294960.0,Célibataire,Secondaire,Informel,67.0,2729968,12,Crédit conso,88.0,Non,True
+1186,57,269848.0,Célibataire,Secondaire,Salarié,23.0,1071983,24,Crédit conso,54.0,Non,False
+1187,68,92900.0,Marié(e),Universitaire,Indépendant,227.0,1743495,12,Crédit conso,32.0,Non,False
+1188,56,,Célibataire,Universitaire,Indépendant,35.0,1876650,24,Crédit conso,43.0,Non,False
+1189,68,239926.0,Célibataire,Universitaire,Chômeur,44.0,2032167,12,Crédit conso,25.0,Non,False
+1190,23,195612.0,Célibataire,Secondaire,Informel,129.0,231532,48,Crédit conso,72.0,Oui,False
+1191,23,353558.0,Célibataire,Universitaire,Informel,27.0,1418980,48,Crédit conso,60.0,Non,False
+1192,20,857160.0,Marié(e),Universitaire,Indépendant,153.0,3341677,36,Crédit conso,41.0,Non,False
+1193,24,295561.0,Célibataire,Universitaire,Salarié,22.0,2565091,12,Crédit conso,47.0,Oui,True
+1194,68,,Marié(e),Secondaire,Indépendant,206.0,4627849,12,Crédit auto,65.0,Non,False
+1195,25,260769.0,Marié(e),Secondaire,Indépendant,163.0,271099,36,Crédit conso,78.0,Non,False
+1196,59,291178.0,Célibataire,Aucun,Indépendant,90.0,3618918,36,Crédit auto,26.0,Non,False
+1197,69,119242.0,Divorcé(e),Secondaire,Indépendant,133.0,1197322,48,Crédit auto,95.0,Non,False
+1198,32,269166.0,Marié(e),Universitaire,Salarié,162.0,1724112,48,Crédit conso,48.0,Non,False
+1199,64,478894.0,Marié(e),Universitaire,Salarié,102.0,3884254,60,Microcrédit,50.0,Oui,True
+1200,46,94323.0,Marié(e),,Salarié,37.0,688288,12,Microcrédit,57.0,Non,False
+1201,50,244239.0,Marié(e),Secondaire,Indépendant,162.0,3617312,48,Crédit auto,91.0,Non,True
+1202,69,362323.0,Marié(e),Secondaire,Indépendant,227.0,2739971,48,Crédit conso,37.0,Non,False
+1203,5,280161.0,Célibataire,Secondaire,Indépendant,201.0,1661961,12,Crédit conso,86.0,Non,False
+1204,56,318796.0,Célibataire,Secondaire,Salarié,93.0,3361784,36,Crédit auto,59.0,Non,True
+1205,44,12433.0,Célibataire,Universitaire,Salarié,52.0,1011795,12,Microcrédit,10.0,Non,False
+1206,53,309824.0,Célibataire,Secondaire,Informel,232.0,2632467,6,Microcrédit,59.0,Non,True
+1207,46,173831.0,Célibataire,Universitaire,Informel,37.0,727510,12,Microcrédit,28.0,Non,False
+1208,55,280987.0,Célibataire,Secondaire,Indépendant,220.0,281944,6,Crédit auto,68.0,Non,False
+1209,50,247056.0,Célibataire,Secondaire,Indépendant,186.0,4350675,12,Crédit conso,77.0,Non,False
+1210,54,477833.0,Marié(e),Secondaire,Salarié,42.0,2445968,6,Microcrédit,76.0,Non,True
+1211,44,304669.0,Marié(e),Universitaire,Informel,102.0,457002,6,Crédit conso,50.0,Non,False
+1212,50,238737.0,Divorcé(e),Aucun,Informel,113.0,3682980,12,Microcrédit,19.0,Oui,False
+1213,21,99030.0,Célibataire,Universitaire,Indépendant,3.0,1894823,60,Crédit auto,37.0,Non,False
+1214,39,262114.0,Marié(e),Secondaire,Indépendant,4.0,4135198,48,Crédit conso,43.0,Non,False
+1215,19,332322.0,Marié(e),Universitaire,Indépendant,67.0,3078450,24,Crédit conso,,Non,True
+1216,27,241944.0,Célibataire,Universitaire,Indépendant,227.0,3882511,48,Crédit auto,92.0,Non,False
+1217,22,199434.0,Célibataire,Secondaire,Indépendant,122.0,3387864,6,Crédit conso,65.0,Non,False
+1218,27,192741.0,Divorcé(e),Universitaire,Indépendant,172.0,4462176,12,Crédit conso,61.0,Non,False
+1219,50,303514.0,Marié(e),Secondaire,Indépendant,,2494436,12,Crédit auto,12.0,Oui,True
+1220,55,325938.0,Célibataire,Universitaire,Salarié,152.0,3878923,12,Crédit conso,32.0,Non,False
+1221,30,386121.0,Célibataire,Secondaire,Chômeur,205.0,2720722,12,Crédit conso,26.0,Non,True
+1222,48,150500.0,Célibataire,Secondaire,Informel,10.0,702739,60,Crédit conso,80.0,Non,True
+1223,64,302597.0,Marié(e),Universitaire,Salarié,156.0,758074,24,Microcrédit,35.0,Non,True
+1224,53,,Marié(e),,Indépendant,161.0,1820971,36,Crédit conso,27.0,Non,True
+1225,62,240776.0,Célibataire,Secondaire,Salarié,213.0,2302313,6,Crédit conso,55.0,Oui,False
+1226,41,290182.0,Célibataire,Universitaire,Salarié,141.0,2089242,24,Microcrédit,79.0,Non,False
+1227,69,290765.0,Marié(e),Secondaire,Salarié,119.0,2596199,48,Microcrédit,40.0,Oui,False
+1228,32,302876.0,Marié(e),Secondaire,Indépendant,151.0,4145978,36,Crédit auto,18.0,Non,False
+1229,46,144252.0,Célibataire,Universitaire,Informel,186.0,1180249,36,Microcrédit,44.0,Non,False
+1230,25,175018.0,Marié(e),Secondaire,Indépendant,166.0,1135052,12,Crédit auto,90.0,Non,False
+1231,22,398586.0,Célibataire,Secondaire,Indépendant,25.0,2451574,24,Crédit auto,69.0,Non,False
+1232,46,,Célibataire,Universitaire,Indépendant,170.0,1276642,48,Crédit conso,85.0,Non,False
+1233,64,280601.0,Marié(e),Secondaire,Salarié,35.0,2078978,12,Crédit conso,72.0,Oui,False
+1234,21,355466.0,Célibataire,Universitaire,Salarié,166.0,2907547,12,Microcrédit,61.0,Non,False
+1235,29,296344.0,Marié(e),Secondaire,Informel,188.0,176259,60,Microcrédit,57.0,Oui,True
+1236,62,304652.0,Marié(e),Aucun,Chômeur,143.0,4140798,6,Microcrédit,70.0,Non,False
+1237,19,339457.0,Marié(e),Secondaire,Indépendant,121.0,888628,36,Microcrédit,33.0,Oui,False
+1238,44,38333.0,Célibataire,Universitaire,Indépendant,229.0,1459399,48,Crédit conso,83.0,Non,False
+1239,48,201004.0,Célibataire,Universitaire,Chômeur,58.0,3064445,36,Crédit conso,67.0,Non,False
+1240,68,296860.0,Célibataire,Aucun,Salarié,95.0,3382299,24,Microcrédit,73.0,Non,False
+1241,68,388764.0,Marié(e),Aucun,Informel,5.0,4788012,6,Microcrédit,39.0,Oui,True
+1242,53,256609.0,Marié(e),Universitaire,Indépendant,97.0,174283,12,Microcrédit,38.0,Non,False
+1243,53,165528.0,Marié(e),Aucun,Indépendant,55.0,4687412,6,Microcrédit,19.0,Non,False
+1244,43,168191.0,Marié(e),Universitaire,Salarié,135.0,2377613,12,Crédit auto,48.0,Non,False
+1245,60,338386.0,Divorcé(e),Secondaire,Indépendant,93.0,3784073,6,Microcrédit,64.0,Oui,True
+1246,44,228222.0,Marié(e),Universitaire,Informel,26.0,3927995,12,Microcrédit,,Non,True
+1247,22,249279.0,Célibataire,Secondaire,Salarié,198.0,4386602,36,Microcrédit,27.0,Non,False
+1248,37,311503.0,Célibataire,Universitaire,Indépendant,154.0,4891700,36,Crédit conso,50.0,Oui,False
+1249,28,-40152.0,Marié(e),,Salarié,216.0,2943630,36,Crédit conso,90.0,Non,False
+1250,27,450036.0,Célibataire,,Informel,119.0,2393179,36,Crédit conso,84.0,Non,False
+1251,57,176892.0,Célibataire,Aucun,Indépendant,173.0,3051046,6,Crédit conso,74.0,Non,False
+1252,55,274193.0,Marié(e),Universitaire,Informel,168.0,1994353,12,Crédit conso,90.0,Oui,True
+1253,23,79530.0,Marié(e),Universitaire,Salarié,206.0,87117,36,Crédit conso,55.0,Oui,True
+1254,25,207745.0,Célibataire,Aucun,Salarié,24.0,3325708,6,Crédit conso,69.0,Non,False
+1255,40,374468.0,Marié(e),Aucun,Salarié,85.0,3069621,12,Crédit conso,18.0,Non,False
+1256,64,58383.0,Marié(e),Universitaire,Salarié,145.0,2075558,6,Crédit conso,54.0,Non,False
+1257,43,362620.0,Célibataire,Secondaire,Salarié,11.0,3405672,60,Crédit conso,69.0,Non,True
+1258,63,222630.0,Célibataire,Universitaire,Indépendant,86.0,4432653,36,Crédit conso,37.0,Non,True
+1259,60,298716.0,Célibataire,Secondaire,Salarié,178.0,3936467,24,Crédit conso,12.0,Oui,True
+1260,29,315752.0,Marié(e),Universitaire,Indépendant,108.0,3648557,6,Crédit auto,60.0,Oui,False
+1261,43,294142.0,Marié(e),Universitaire,Salarié,166.0,4785965,36,Crédit auto,17.0,Non,False
+1262,30,163504.0,Marié(e),Universitaire,Indépendant,88.0,4289756,48,Crédit auto,79.0,Non,False
+1263,57,213545.0,Marié(e),Secondaire,Informel,9.0,998784,12,Crédit conso,68.0,Non,False
+1264,35,,Célibataire,Universitaire,Indépendant,221.0,4463319,60,Microcrédit,70.0,Non,False
+1265,42,299179.0,Célibataire,Secondaire,Chômeur,73.0,1911591,36,Crédit auto,67.0,Oui,False
+1266,50,420205.0,Marié(e),Secondaire,Salarié,225.0,1871969,48,Crédit auto,,Non,False
+1267,64,67555.0,Célibataire,Secondaire,Indépendant,237.0,1717106,6,Microcrédit,21.0,Non,True
+1268,57,173835.0,Célibataire,Aucun,Indépendant,76.0,4822560,6,Crédit conso,18.0,Non,False
+1269,60,231822.0,Célibataire,Universitaire,Indépendant,53.0,4903407,48,Microcrédit,,Non,True
+1270,29,267334.0,Célibataire,Aucun,Indépendant,156.0,2310375,60,Microcrédit,92.0,Oui,True
+1271,61,337917.0,Célibataire,Universitaire,Indépendant,101.0,2278742,48,Crédit conso,26.0,Non,False
+1272,53,234780.0,Célibataire,Universitaire,Indépendant,168.0,2425948,12,Crédit conso,,Non,False
+1273,65,218404.0,Célibataire,Universitaire,Indépendant,236.0,1735978,6,Crédit conso,53.0,Non,False
+1274,21,360313.0,Célibataire,Secondaire,Chômeur,136.0,295615,48,Crédit auto,41.0,Non,False
+1275,22,316199.0,Marié(e),Secondaire,Chômeur,190.0,825492,24,Crédit auto,44.0,Non,False
+1276,54,303897.0,Marié(e),Universitaire,Salarié,204.0,1463209,24,Crédit auto,87.0,Non,False
+1277,25,261251.0,Célibataire,,Salarié,164.0,284537,48,Microcrédit,58.0,Non,False
+1278,59,348315.0,Marié(e),Secondaire,Informel,141.0,4321061,12,Crédit conso,63.0,Non,True
+1279,66,184369.0,Célibataire,,Chômeur,100.0,1647259,6,Crédit auto,25.0,Non,True
+1280,99,170730.0,Marié(e),Secondaire,Salarié,72.0,183407,24,Crédit conso,94.0,Non,False
+1281,48,324610.0,Marié(e),Universitaire,Salarié,71.0,1724842,48,Crédit conso,21.0,Non,False
+1282,26,87496.0,Marié(e),Secondaire,Chômeur,166.0,705860,48,Crédit conso,97.0,Non,True
+1283,68,259217.0,Marié(e),Secondaire,Informel,167.0,3419011,36,Crédit conso,17.0,Non,False
+1284,46,218344.0,Célibataire,Secondaire,Salarié,53.0,3990243,48,Crédit conso,30.0,Non,False
+1285,31,109424.0,Célibataire,Secondaire,Indépendant,2.0,418742,12,Microcrédit,57.0,Non,False
+1286,57,156873.0,Marié(e),Aucun,Chômeur,182.0,448759,24,Crédit auto,17.0,Non,False
+1287,58,239102.0,Célibataire,Secondaire,Informel,110.0,3182090,36,Crédit conso,37.0,Non,True
+1288,39,353396.0,Célibataire,Secondaire,Informel,231.0,4182044,24,Crédit conso,89.0,Non,True
+1289,28,184704.0,Marié(e),Universitaire,Informel,,4951901,24,Crédit conso,19.0,Oui,False
+1290,40,371338.0,Marié(e),Secondaire,Salarié,95.0,1456891,12,Crédit conso,61.0,Non,False
+1291,18,256317.0,Marié(e),Secondaire,Informel,70.0,4989380,48,Microcrédit,24.0,Non,False
+1292,63,381038.0,Célibataire,Secondaire,Salarié,18.0,580901,12,Microcrédit,13.0,Non,False
+1293,54,189550.0,Marié(e),Secondaire,Chômeur,33.0,1296511,48,Crédit conso,99.0,Non,False
+1294,38,245119.0,Célibataire,Universitaire,Salarié,205.0,3105196,36,Crédit conso,88.0,Non,False
+1295,43,286848.0,Célibataire,Secondaire,Informel,49.0,912634,12,Crédit conso,71.0,Non,False
+1296,63,232048.0,Marié(e),Aucun,Salarié,174.0,2042335,12,Crédit conso,13.0,Non,False
+1297,53,345302.0,Célibataire,Aucun,Indépendant,45.0,1620925,60,Crédit conso,50.0,Non,False
+1298,40,29243.0,Célibataire,Universitaire,Salarié,183.0,4329970,6,Crédit auto,82.0,Non,False
+1299,18,492240.0,Marié(e),Secondaire,Indépendant,184.0,2693508,12,Crédit conso,64.0,Non,False
+1300,68,335777.0,Célibataire,Universitaire,Informel,82.0,885489,60,Crédit conso,37.0,Non,True
+1301,57,232646.0,Célibataire,Aucun,Informel,50.0,2823059,6,Microcrédit,,Non,False
+1302,32,194767.0,Célibataire,Universitaire,Indépendant,53.0,4853829,48,Microcrédit,18.0,Non,True
+1303,38,163357.0,Célibataire,Universitaire,Salarié,89.0,3181780,48,Crédit auto,11.0,Non,False
+1304,64,314561.0,Célibataire,Secondaire,Chômeur,80.0,317913,48,Crédit auto,76.0,Non,False
+1305,26,349498.0,Marié(e),Aucun,Informel,117.0,3875971,60,Microcrédit,57.0,Non,True
+1306,26,233747.0,Marié(e),Secondaire,Informel,155.0,3299950,60,Crédit conso,78.0,Non,True
+1307,27,,Célibataire,Secondaire,Informel,18.0,2381083,6,Microcrédit,83.0,Non,True
+1308,69,159273.0,Marié(e),Secondaire,Informel,26.0,4410538,48,Crédit auto,37.0,Non,False
+1309,43,141618.0,Célibataire,Secondaire,Indépendant,175.0,2180586,24,Crédit conso,88.0,Non,True
+1310,58,431334.0,Célibataire,Aucun,Informel,146.0,3928979,12,Crédit conso,23.0,Non,True
+1311,52,309110.0,Marié(e),Secondaire,Indépendant,224.0,493604,60,Microcrédit,55.0,Oui,True
+1312,69,389684.0,Célibataire,Secondaire,Informel,178.0,3508398,60,Crédit auto,96.0,Non,False
+1313,42,164606.0,Divorcé(e),Secondaire,Informel,6.0,1253307,60,Crédit conso,22.0,Non,False
+1314,43,157647.0,Célibataire,Aucun,Salarié,156.0,1863743,6,Crédit conso,25.0,Non,False
+1315,28,214139.0,Marié(e),Universitaire,Salarié,170.0,1997188,48,Microcrédit,49.0,Non,False
+1316,55,167594.0,Célibataire,,Salarié,68.0,73088,24,Microcrédit,81.0,Non,False
+1317,19,320536.0,Célibataire,Universitaire,Salarié,93.0,1990929,12,Microcrédit,90.0,Non,False
+1318,24,174887.0,Célibataire,Secondaire,Indépendant,112.0,896430,12,Microcrédit,39.0,Non,False
+1319,35,132833.0,Marié(e),Aucun,Informel,106.0,1925390,48,Crédit auto,90.0,Non,True
+1320,44,264201.0,Marié(e),Secondaire,Salarié,119.0,4110097,24,Crédit auto,74.0,Non,False
+1321,51,121001.0,Divorcé(e),,Indépendant,185.0,1238037,6,Crédit auto,67.0,Non,True
+1322,44,70053.0,Célibataire,Universitaire,Chômeur,,4261656,60,Crédit conso,97.0,Non,True
+1323,34,263325.0,Célibataire,Universitaire,Informel,169.0,4371092,60,Microcrédit,57.0,Oui,False
+1324,60,75077.0,Célibataire,Secondaire,Indépendant,203.0,4658668,48,Microcrédit,58.0,Non,False
+1325,61,327527.0,Marié(e),Universitaire,Informel,41.0,3751844,12,Crédit auto,98.0,Non,True
+1326,68,110466.0,Marié(e),Secondaire,Indépendant,12.0,4217542,60,Crédit conso,11.0,Non,True
+1327,41,25932.0,Célibataire,Universitaire,Salarié,153.0,3947619,12,Microcrédit,98.0,Oui,False
+1328,42,220620.0,Marié(e),Universitaire,Salarié,17.0,2597482,12,Crédit conso,23.0,Non,False
+1329,24,264459.0,Célibataire,Secondaire,Salarié,41.0,4884549,48,Crédit auto,26.0,Non,False
+1330,69,299147.0,Marié(e),Secondaire,Salarié,50.0,4786340,36,Crédit conso,40.0,Non,False
+1331,23,267201.0,Marié(e),Secondaire,Chômeur,112.0,4359462,36,Crédit conso,,Non,False
+1332,41,144068.0,Célibataire,Universitaire,Informel,211.0,1318165,36,Crédit conso,79.0,Non,True
+1333,50,321306.0,Célibataire,Secondaire,Indépendant,143.0,3883574,24,Crédit conso,98.0,Non,True
+1334,66,346013.0,Divorcé(e),Universitaire,Indépendant,,3619284,48,Crédit auto,46.0,Non,False
+1335,46,129423.0,Marié(e),Universitaire,Salarié,2.0,4466447,12,Microcrédit,73.0,Non,False
+1336,60,231899.0,Marié(e),Secondaire,Informel,218.0,2933553,60,Crédit conso,39.0,Non,True
+1337,39,222555.0,Marié(e),Secondaire,Informel,78.0,2948444,24,Crédit conso,43.0,Non,False
+1338,43,272038.0,Célibataire,Universitaire,Salarié,97.0,4644927,36,Microcrédit,27.0,Non,True
+1339,45,229507.0,Marié(e),Secondaire,Salarié,172.0,3220663,6,Crédit auto,97.0,Non,False
+1340,67,243212.0,Marié(e),,Indépendant,149.0,2647381,24,Crédit auto,72.0,Non,False
+1341,38,314181.0,Marié(e),Secondaire,Indépendant,231.0,2720519,24,Microcrédit,58.0,Non,False
+1342,66,138614.0,Célibataire,Secondaire,Indépendant,22.0,84111,48,Crédit conso,65.0,Non,True
+1343,24,323737.0,Célibataire,Aucun,Indépendant,58.0,2990134,60,Microcrédit,67.0,Oui,True
+1344,34,,Célibataire,Universitaire,Indépendant,189.0,2353921,24,Crédit conso,36.0,Non,False
+1345,37,413413.0,Célibataire,Secondaire,Salarié,112.0,4726637,60,Crédit auto,64.0,Non,False
+1346,58,35663.0,Célibataire,Universitaire,Salarié,67.0,1589605,48,Crédit conso,,Oui,True
+1347,66,231709.0,Célibataire,Secondaire,Indépendant,53.0,2365160,6,Crédit auto,28.0,Oui,True
+1348,37,53489.0,Célibataire,Universitaire,Informel,,90565,12,Microcrédit,32.0,Oui,True
+1349,39,6493.0,Célibataire,Secondaire,Chômeur,232.0,1329938,12,Crédit conso,56.0,Non,False
+1350,45,264409.0,Marié(e),Aucun,Informel,150.0,661204,36,Microcrédit,88.0,Oui,True
+1351,57,210084.0,Célibataire,Universitaire,Informel,110.0,1088734,36,Microcrédit,75.0,Non,False
+1352,66,279985.0,Célibataire,Aucun,Indépendant,59.0,4282537,6,Crédit auto,60.0,Non,False
+1353,24,298612.0,Célibataire,Secondaire,Indépendant,72.0,4529143,12,Microcrédit,93.0,Non,False
+1354,18,374789.0,Célibataire,Secondaire,Chômeur,215.0,1057992,36,Crédit conso,37.0,Non,False
+1355,49,255392.0,Marié(e),Universitaire,Salarié,212.0,1749304,60,Crédit conso,66.0,Non,False
+1356,30,542335.0,Célibataire,Universitaire,Indépendant,232.0,4418110,24,Microcrédit,67.0,Non,False
+1357,47,280640.0,Marié(e),Secondaire,Indépendant,237.0,393401,48,Crédit conso,24.0,Non,False
+1358,40,434247.0,Divorcé(e),Secondaire,Indépendant,54.0,2935089,36,Crédit conso,25.0,Non,False
+1359,68,16716.0,Marié(e),Universitaire,Salarié,116.0,2021443,6,Crédit conso,56.0,Non,True
+1360,36,384973.0,Marié(e),Aucun,Indépendant,207.0,2452910,12,Crédit conso,72.0,Non,False
+1361,49,231923.0,Marié(e),Universitaire,Informel,62.0,3196738,6,Crédit auto,21.0,Non,False
+1362,47,55165.0,Marié(e),Secondaire,Indépendant,183.0,294300,48,Crédit conso,52.0,Non,False
+1363,46,292054.0,Célibataire,Universitaire,Informel,54.0,3700730,48,Crédit conso,93.0,Non,False
+1364,66,219704.0,Célibataire,Universitaire,Salarié,24.0,4395237,6,Crédit auto,38.0,Non,False
+1365,62,308005.0,Marié(e),Universitaire,Chômeur,25.0,3613069,36,Crédit auto,58.0,Non,False
+1366,46,351107.0,Célibataire,Universitaire,Indépendant,,714729,36,Crédit conso,12.0,Non,False
+1367,47,101084.0,Célibataire,Secondaire,Indépendant,62.0,4926335,12,Crédit conso,78.0,Oui,False
+1368,99,351491.0,Marié(e),Secondaire,Salarié,172.0,1174232,60,Microcrédit,,Non,False
+1369,57,250647.0,Marié(e),Aucun,Salarié,72.0,1839695,12,Crédit conso,75.0,Non,False
+1370,36,385284.0,Célibataire,,Indépendant,78.0,2506982,24,Crédit conso,96.0,Non,False
+1371,35,229485.0,Marié(e),Universitaire,Indépendant,166.0,3370938,60,Crédit conso,99.0,Non,False
+1372,18,202959.0,Célibataire,Universitaire,Indépendant,224.0,3132745,24,Crédit conso,35.0,Non,False
+1373,31,252705.0,Marié(e),Secondaire,Salarié,64.0,2206941,12,Crédit conso,80.0,Non,False
+1374,68,260186.0,Célibataire,Aucun,Informel,68.0,3789941,60,Microcrédit,83.0,Non,True
+1375,64,183721.0,Célibataire,Secondaire,Informel,183.0,1579278,60,Microcrédit,78.0,Non,False
+1376,67,200369.0,Marié(e),Universitaire,Salarié,8.0,3272353,24,Microcrédit,,Non,False
+1377,19,127312.0,Célibataire,Secondaire,Indépendant,235.0,219162,6,Microcrédit,85.0,Oui,True
+1378,45,206535.0,Marié(e),Secondaire,Informel,197.0,1651669,36,Crédit conso,51.0,Non,False
+1379,66,317631.0,Célibataire,Universitaire,Indépendant,155.0,4640075,60,Crédit conso,40.0,Non,False
+1380,67,236264.0,Célibataire,,Salarié,172.0,3770257,60,Microcrédit,31.0,Oui,True
+1381,47,350906.0,Marié(e),Secondaire,Indépendant,25.0,3142959,24,Crédit conso,26.0,Non,False
+1382,55,231457.0,Célibataire,Secondaire,Salarié,27.0,2737434,60,Microcrédit,93.0,Non,False
+1383,68,106848.0,Célibataire,Universitaire,Salarié,39.0,2523301,24,Microcrédit,29.0,Non,False
+1384,21,309727.0,Célibataire,Secondaire,Salarié,142.0,2949650,6,Microcrédit,,Non,False
+1385,18,182637.0,Marié(e),Universitaire,Indépendant,133.0,2807233,60,Crédit conso,58.0,Non,False
+1386,25,226663.0,Divorcé(e),Aucun,Salarié,26.0,1962990,48,Microcrédit,96.0,Non,False
+1387,46,373757.0,Divorcé(e),Universitaire,Chômeur,37.0,2939888,12,Crédit conso,47.0,Oui,True
+1388,56,133912.0,Célibataire,Secondaire,Salarié,195.0,3438669,6,Crédit conso,62.0,Non,False
+1389,20,266474.0,Célibataire,Secondaire,Salarié,202.0,3762983,48,Crédit conso,37.0,Oui,False
+1390,49,245948.0,Célibataire,Universitaire,Indépendant,84.0,4999888,6,Microcrédit,86.0,Oui,True
+1391,27,,Marié(e),,Salarié,63.0,4585211,36,Microcrédit,38.0,Non,False
+1392,27,335515.0,Célibataire,,Indépendant,29.0,4022622,6,Crédit conso,81.0,Non,False
+1393,36,276383.0,Divorcé(e),Universitaire,Salarié,209.0,2520319,6,Crédit conso,20.0,Non,False
+1394,63,213962.0,Célibataire,Secondaire,Salarié,98.0,4886363,36,Crédit conso,56.0,Non,False
+1395,51,297337.0,Divorcé(e),Universitaire,Salarié,130.0,2149741,60,Microcrédit,54.0,Non,False
+1396,50,383565.0,Marié(e),,Indépendant,189.0,2534319,12,Crédit conso,27.0,Non,False
+1397,40,247271.0,Marié(e),,Salarié,11.0,2029681,48,Crédit conso,59.0,Non,False
+1398,99,223274.0,Célibataire,,Informel,90.0,57711,24,Crédit conso,98.0,Non,False
+1399,49,288817.0,Célibataire,Secondaire,Indépendant,29.0,1316548,12,Crédit conso,58.0,Non,False
+1400,67,253872.0,Célibataire,Secondaire,Indépendant,212.0,4565878,6,Crédit auto,,Non,True
+1401,24,116229.0,Célibataire,Universitaire,Indépendant,37.0,2865839,24,Crédit conso,,Non,True
+1402,46,273933.0,Célibataire,Universitaire,Indépendant,84.0,800506,36,Microcrédit,70.0,Non,False
+1403,25,115323.0,Marié(e),Secondaire,Chômeur,59.0,3036189,12,Microcrédit,30.0,Non,False
+1404,18,287448.0,Célibataire,Secondaire,Salarié,37.0,4503293,60,Crédit auto,80.0,Non,False
+1405,20,,Marié(e),Secondaire,Salarié,103.0,923002,48,Microcrédit,70.0,Non,False
+1406,41,253687.0,Marié(e),Universitaire,Salarié,142.0,3569983,12,Crédit conso,85.0,Non,False
+1407,40,289059.0,Célibataire,Secondaire,Salarié,145.0,4548178,12,Crédit auto,45.0,Oui,False
+1408,25,495390.0,Divorcé(e),Secondaire,Salarié,179.0,3332750,60,Crédit auto,33.0,Non,False
+1409,64,324274.0,Célibataire,Secondaire,Indépendant,28.0,1855166,24,Crédit auto,41.0,Oui,True
+1410,99,386479.0,Célibataire,Secondaire,Indépendant,111.0,1303159,36,Microcrédit,68.0,Non,False
+1411,20,437174.0,Célibataire,Secondaire,Chômeur,229.0,3089933,60,Crédit auto,99.0,Oui,True
+1412,68,298925.0,Marié(e),Secondaire,Salarié,187.0,4926425,36,Crédit conso,84.0,Non,False
+1413,99,278568.0,Célibataire,Secondaire,Salarié,20.0,245507,60,Microcrédit,91.0,Oui,False
+1414,45,143327.0,Célibataire,Secondaire,Chômeur,144.0,515718,12,Crédit conso,14.0,Non,True
+1415,64,238337.0,Marié(e),Universitaire,Informel,232.0,1225370,36,Microcrédit,25.0,Non,True
+1416,25,177691.0,Célibataire,Secondaire,Indépendant,145.0,384267,24,Microcrédit,20.0,Oui,False
+1417,51,209894.0,Marié(e),Universitaire,Indépendant,184.0,3630697,24,Crédit auto,44.0,Non,False
+1418,52,437066.0,Divorcé(e),Universitaire,Informel,118.0,3021413,48,Microcrédit,84.0,Non,True
+1419,49,,Divorcé(e),Universitaire,Indépendant,164.0,4901225,36,Crédit conso,51.0,Non,False
+1420,41,162410.0,Célibataire,Universitaire,Salarié,59.0,156948,48,Crédit conso,96.0,Non,False
+1421,31,387453.0,Célibataire,Secondaire,Informel,165.0,2522385,60,Crédit conso,,Non,False
+1422,49,345527.0,Célibataire,Secondaire,Indépendant,139.0,1687346,6,Crédit auto,19.0,Non,False
+1423,63,350765.0,Célibataire,Secondaire,Salarié,202.0,1429912,24,Microcrédit,91.0,Oui,True
+1424,60,49386.0,Célibataire,Secondaire,Indépendant,239.0,661442,12,Crédit conso,17.0,Non,True
+1425,33,444867.0,Célibataire,Universitaire,Indépendant,112.0,3806082,24,Crédit auto,35.0,Non,False
+1426,21,194148.0,Divorcé(e),Universitaire,Informel,211.0,2365632,6,Microcrédit,12.0,Non,False
+1427,69,327795.0,Divorcé(e),Universitaire,Salarié,200.0,2663137,12,Crédit conso,68.0,Non,False
+1428,54,502379.0,Célibataire,,Informel,128.0,1782266,36,Crédit conso,,Non,True
+1429,38,465533.0,Célibataire,Universitaire,Indépendant,57.0,4372818,36,Crédit conso,12.0,Non,False
+1430,31,152243.0,Célibataire,Secondaire,Indépendant,2.0,2966561,24,Microcrédit,47.0,Non,False
+1431,48,105548.0,Célibataire,Secondaire,Salarié,190.0,4249287,12,Crédit auto,11.0,Non,False
+1432,65,393034.0,Marié(e),Secondaire,Informel,148.0,745269,60,Crédit conso,26.0,Non,True
+1433,35,264205.0,Marié(e),Universitaire,Chômeur,22.0,1075926,12,Crédit conso,82.0,Non,True
+1434,24,199911.0,Marié(e),Secondaire,Salarié,136.0,3391280,48,Crédit auto,45.0,Non,False
+1435,27,312121.0,Marié(e),Universitaire,Salarié,82.0,3872417,6,Microcrédit,95.0,Non,False
+1436,24,233712.0,Marié(e),Universitaire,Indépendant,236.0,4412110,36,Crédit conso,97.0,Non,False
+1437,50,320132.0,Marié(e),Universitaire,Informel,,2876866,24,Crédit conso,82.0,Non,False
+1438,40,256698.0,Célibataire,Aucun,Salarié,109.0,3434754,12,Crédit auto,11.0,Non,False
+1439,38,322238.0,Marié(e),Universitaire,Indépendant,115.0,691800,36,Microcrédit,94.0,Non,False
+1440,36,160546.0,Célibataire,Universitaire,Indépendant,146.0,116786,24,Microcrédit,43.0,Non,False
+1441,65,392446.0,Célibataire,Secondaire,Salarié,61.0,2414054,36,Crédit conso,36.0,Non,False
+1442,36,319762.0,Célibataire,Secondaire,Indépendant,86.0,1463387,24,Crédit conso,46.0,Non,False
+1443,53,314629.0,Célibataire,Secondaire,Salarié,218.0,4326977,36,Crédit conso,80.0,Non,False
+1444,46,138233.0,Divorcé(e),Aucun,Informel,218.0,2300056,60,Crédit conso,31.0,Oui,True
+1445,35,419963.0,Célibataire,,Indépendant,166.0,2406263,48,Crédit auto,77.0,Oui,True
+1446,19,248628.0,Célibataire,Universitaire,Indépendant,99.0,4883461,6,Crédit conso,23.0,Non,False
+1447,18,,Célibataire,,Salarié,203.0,3639609,36,Crédit conso,32.0,Non,False
+1448,64,217717.0,Marié(e),Secondaire,Salarié,26.0,1343520,6,Microcrédit,53.0,Non,False
+1449,22,276088.0,Célibataire,Universitaire,Informel,173.0,2582230,36,Crédit conso,98.0,Oui,True
+1450,37,,Divorcé(e),Secondaire,Indépendant,33.0,4526176,12,Microcrédit,74.0,Non,False
+1451,28,-31993.0,Marié(e),Universitaire,Indépendant,32.0,4085702,48,Crédit conso,88.0,Non,True
+1452,59,308244.0,Marié(e),Secondaire,Indépendant,91.0,4075725,60,Microcrédit,87.0,Non,False
+1453,19,446534.0,Marié(e),Secondaire,Indépendant,222.0,483073,48,Crédit conso,70.0,Non,True
+1454,20,303978.0,Célibataire,Secondaire,Salarié,95.0,1519975,6,Crédit conso,94.0,Non,False
+1455,40,154229.0,Célibataire,Secondaire,Salarié,177.0,531537,12,Microcrédit,64.0,Non,False
+1456,29,314996.0,Marié(e),Aucun,Salarié,147.0,3979570,24,Crédit auto,80.0,Non,False
+1457,37,,Célibataire,,Informel,167.0,4893611,48,Crédit auto,94.0,Oui,False
+1458,22,301246.0,Célibataire,Secondaire,Salarié,226.0,2136866,60,Crédit auto,59.0,Non,False
+1459,54,242587.0,Marié(e),Universitaire,Salarié,94.0,4639684,12,Microcrédit,21.0,Non,False
+1460,55,225785.0,Célibataire,Secondaire,Informel,185.0,3579161,12,Crédit auto,88.0,Non,False
+1461,47,225369.0,Divorcé(e),Secondaire,Salarié,158.0,2633092,6,Microcrédit,,Non,False
+1462,26,319777.0,Célibataire,Universitaire,Indépendant,37.0,1867389,60,Crédit conso,26.0,Non,False
+1463,51,109287.0,Marié(e),Secondaire,Salarié,213.0,1625685,12,Crédit auto,43.0,Non,False
+1464,61,212812.0,Marié(e),Universitaire,Salarié,172.0,4561538,12,Crédit conso,44.0,Non,False
+1465,52,409560.0,Marié(e),Universitaire,Indépendant,40.0,1514308,24,Crédit auto,48.0,Non,True
+1466,69,413419.0,Célibataire,Universitaire,Salarié,136.0,2026553,6,Crédit conso,87.0,Non,False
+1467,39,102185.0,Marié(e),Aucun,Informel,136.0,1272178,6,Crédit conso,,Non,False
+1468,61,136858.0,Marié(e),Secondaire,Indépendant,190.0,4238084,60,Crédit conso,68.0,Non,True
+1469,41,222937.0,Célibataire,Universitaire,Salarié,78.0,4190946,12,Crédit auto,14.0,Non,False
+1470,34,339258.0,Célibataire,Universitaire,Salarié,204.0,273626,24,Crédit conso,39.0,Non,False
+1471,27,67252.0,Marié(e),Aucun,Indépendant,127.0,2383731,36,Microcrédit,13.0,Oui,True
+1472,47,244519.0,Marié(e),Secondaire,Salarié,21.0,4182313,48,Microcrédit,24.0,Non,False
+1473,63,202582.0,Célibataire,Secondaire,Salarié,15.0,2541231,6,Microcrédit,44.0,Non,False
+1474,40,382596.0,Divorcé(e),Secondaire,Indépendant,31.0,2687588,24,Crédit conso,83.0,Non,False
+1475,49,82309.0,Célibataire,Secondaire,Informel,193.0,1153035,60,Microcrédit,64.0,Non,True
+1476,34,259254.0,Célibataire,Secondaire,Indépendant,217.0,4066384,24,Crédit conso,75.0,Oui,True
+1477,67,,Marié(e),Universitaire,Informel,141.0,1615831,12,Crédit auto,69.0,Non,True
+1478,68,396979.0,Marié(e),Universitaire,Informel,,4336258,48,Microcrédit,33.0,Oui,True
+1479,34,309765.0,Marié(e),Universitaire,Salarié,97.0,994545,6,Microcrédit,31.0,Non,False
+1480,31,191418.0,Divorcé(e),Secondaire,Informel,135.0,4857971,36,Crédit conso,53.0,Oui,True
+1481,26,335338.0,Célibataire,Secondaire,Informel,227.0,333197,12,Crédit conso,41.0,Non,False
+1482,57,211117.0,Célibataire,Universitaire,Salarié,20.0,932816,6,Crédit conso,92.0,Oui,True
+1483,19,349932.0,Célibataire,Universitaire,Chômeur,55.0,546626,60,Crédit conso,,Non,False
+1484,62,226292.0,Marié(e),Universitaire,Salarié,45.0,3364004,6,Microcrédit,94.0,Non,True
+1485,42,355466.0,Marié(e),Universitaire,Salarié,42.0,1796176,24,Crédit auto,12.0,Non,False
+1486,56,293608.0,Célibataire,Secondaire,Informel,119.0,4476719,48,Microcrédit,79.0,Non,False
+1487,26,576049.0,Célibataire,Universitaire,Indépendant,219.0,504318,36,Crédit conso,41.0,Non,False
+1488,39,244710.0,Célibataire,Secondaire,Salarié,45.0,3335091,48,Microcrédit,11.0,Non,False
+1489,60,288286.0,Marié(e),Secondaire,Salarié,235.0,328429,24,Microcrédit,97.0,Non,False
+1490,63,202057.0,Célibataire,Universitaire,Informel,47.0,4568037,36,Crédit conso,68.0,Non,True
+1491,21,250268.0,Célibataire,Aucun,Informel,197.0,675329,36,Crédit conso,82.0,Non,False
+1492,43,-20183.0,Marié(e),Aucun,Indépendant,,1973884,12,Microcrédit,86.0,Non,False
+1493,46,296558.0,Marié(e),Secondaire,Chômeur,30.0,1677255,36,Crédit conso,23.0,Non,False
+1494,62,384287.0,Marié(e),Secondaire,Salarié,160.0,4245911,6,Crédit conso,60.0,Non,False
+1495,51,,Marié(e),Universitaire,Salarié,171.0,3198681,48,Crédit conso,20.0,Non,False
+1496,40,118613.0,Célibataire,Secondaire,Indépendant,70.0,1044426,60,Crédit auto,87.0,Non,False
+1497,54,169821.0,Marié(e),Secondaire,Informel,7.0,2995267,60,Microcrédit,89.0,Non,True
+1498,28,6980.0,Marié(e),Secondaire,Salarié,200.0,3921306,48,Crédit auto,19.0,Non,False
+1499,23,347892.0,Divorcé(e),Aucun,Salarié,129.0,3177813,12,Microcrédit,93.0,Oui,True
+1500,35,149348.0,Célibataire,Aucun,Informel,144.0,961974,36,Crédit conso,89.0,Non,True
+1501,38,247129.0,Célibataire,Universitaire,Chômeur,51.0,1711393,24,Microcrédit,67.0,Non,False
+1502,59,234626.0,Célibataire,Secondaire,Indépendant,44.0,4958394,6,Crédit conso,43.0,Non,False
+1503,53,398772.0,Célibataire,Universitaire,Salarié,36.0,3456820,12,Crédit conso,89.0,Non,True
+1504,58,258528.0,Marié(e),Universitaire,Chômeur,169.0,2498466,36,Crédit conso,87.0,Non,False
+1505,55,330889.0,Célibataire,Universitaire,Informel,,1518084,60,Microcrédit,62.0,Non,True
+1506,51,,Célibataire,Aucun,Indépendant,208.0,2716551,24,Crédit conso,37.0,Non,False
+1507,34,385941.0,Célibataire,Secondaire,Informel,116.0,3140109,36,Microcrédit,,Non,False
+1508,54,226087.0,Célibataire,Universitaire,Informel,37.0,518897,12,Crédit conso,35.0,Non,False
+1509,42,436961.0,Célibataire,Secondaire,Chômeur,98.0,3422053,24,Crédit conso,16.0,Non,False
+1510,55,51433.0,Célibataire,Universitaire,Informel,123.0,4545939,24,Microcrédit,54.0,Non,True
+1511,29,335747.0,Célibataire,,Indépendant,238.0,3212633,24,Crédit auto,54.0,Non,False
+1512,40,163338.0,Marié(e),Universitaire,Indépendant,230.0,1223767,24,Crédit conso,80.0,Non,False
+1513,59,200725.0,Marié(e),Universitaire,Indépendant,221.0,3353034,36,Crédit conso,44.0,Non,False
+1514,39,306941.0,Célibataire,Secondaire,Indépendant,5.0,116538,24,Crédit conso,61.0,Oui,False
+1515,38,306140.0,Divorcé(e),Secondaire,Informel,67.0,4932237,36,Crédit conso,30.0,Oui,True
+1516,44,310642.0,Marié(e),Universitaire,Chômeur,,1978347,24,Crédit conso,,Non,False
+1517,48,111384.0,Marié(e),Secondaire,Indépendant,100.0,2409177,24,Crédit conso,53.0,Non,False
+1518,23,394903.0,Célibataire,Aucun,Indépendant,162.0,4439696,12,Microcrédit,89.0,Non,False
+1519,44,159935.0,Célibataire,,Indépendant,185.0,1227569,36,Microcrédit,65.0,Oui,False
+1520,57,173271.0,Célibataire,Secondaire,Indépendant,184.0,2944914,60,Crédit conso,19.0,Non,False
+1521,51,313789.0,Célibataire,Universitaire,Indépendant,200.0,4391387,36,Crédit conso,32.0,Non,False
+1522,29,221327.0,Célibataire,Universitaire,Salarié,133.0,1182113,48,Crédit auto,57.0,Non,False
+1523,62,280826.0,Divorcé(e),Secondaire,Indépendant,12.0,4829577,60,Microcrédit,61.0,Non,False
+1524,24,34339.0,Célibataire,Universitaire,Salarié,186.0,481508,12,Crédit conso,,Non,False
+1525,27,278432.0,Célibataire,Universitaire,Salarié,213.0,4890896,36,Crédit conso,64.0,Oui,False
+1526,62,271783.0,Marié(e),Universitaire,Informel,219.0,186322,12,Microcrédit,52.0,Oui,False
+1527,34,199014.0,Célibataire,,Salarié,29.0,308116,60,Crédit conso,59.0,Non,False
+1528,43,42592.0,Marié(e),Secondaire,Salarié,99.0,4005449,12,Microcrédit,15.0,Oui,True
+1529,38,228719.0,Marié(e),Universitaire,Salarié,1.0,2180239,12,Crédit conso,42.0,Non,False
+1530,45,246262.0,Marié(e),Aucun,Salarié,57.0,2183520,6,Crédit auto,,Non,False
+1531,63,213277.0,Divorcé(e),Secondaire,Informel,35.0,1743512,36,Microcrédit,64.0,Oui,False
+1532,19,66382.0,Célibataire,Universitaire,Indépendant,71.0,3286421,12,Crédit auto,48.0,Non,False
+1533,60,409473.0,Marié(e),Secondaire,Informel,172.0,4827492,6,Microcrédit,21.0,Oui,True
+1534,18,186113.0,Divorcé(e),Secondaire,Salarié,233.0,2847678,6,Crédit auto,40.0,Non,False
+1535,68,227779.0,Marié(e),Secondaire,Salarié,,2303557,24,Microcrédit,83.0,Non,True
+1536,53,9052.0,Célibataire,Secondaire,Salarié,125.0,1918058,24,Crédit auto,62.0,Oui,True
+1537,68,409485.0,Divorcé(e),Universitaire,Informel,192.0,1720663,60,Crédit conso,43.0,Non,True
+1538,43,203345.0,Célibataire,Secondaire,Indépendant,76.0,4644641,36,Crédit conso,50.0,Non,False
+1539,46,259846.0,Divorcé(e),Aucun,Chômeur,49.0,2817189,24,Crédit conso,19.0,Oui,False
+1540,38,362073.0,Célibataire,Universitaire,Indépendant,206.0,3020993,60,Crédit conso,61.0,Non,False
+1541,28,182369.0,Marié(e),Universitaire,Indépendant,31.0,1606610,36,Crédit conso,84.0,Non,False
+1542,57,346324.0,Marié(e),Universitaire,Informel,97.0,1886301,60,Crédit conso,66.0,Oui,True
+1543,28,43867.0,Célibataire,Secondaire,Chômeur,42.0,3087099,6,Crédit conso,87.0,Oui,True
+1544,53,,Célibataire,Secondaire,Salarié,124.0,1597053,6,Crédit conso,12.0,Non,False
+1545,66,407224.0,Célibataire,Universitaire,Salarié,94.0,361356,36,Crédit conso,66.0,Non,False
+1546,56,191958.0,Divorcé(e),Secondaire,Indépendant,,3148787,60,Crédit conso,,Non,False
+1547,57,361888.0,Marié(e),Universitaire,Indépendant,53.0,3271004,60,Microcrédit,16.0,Non,False
+1548,52,433392.0,Marié(e),Secondaire,Chômeur,46.0,2908968,24,Crédit conso,13.0,Non,True
+1549,51,224515.0,Marié(e),Secondaire,Indépendant,13.0,4194101,24,Crédit auto,48.0,Non,False
+1550,64,216247.0,Marié(e),Universitaire,Salarié,175.0,3619073,36,Crédit conso,57.0,Non,False
+1551,41,160170.0,Célibataire,Universitaire,Chômeur,54.0,4086454,48,Microcrédit,83.0,Non,False
+1552,39,199026.0,Célibataire,Universitaire,Informel,156.0,2244999,24,Crédit auto,88.0,Oui,True
+1553,22,,Marié(e),Secondaire,Salarié,,827725,12,Crédit conso,25.0,Non,False
+1554,50,160088.0,Célibataire,Aucun,Chômeur,62.0,1393961,24,Crédit conso,47.0,Non,False
+1555,53,369883.0,Célibataire,Secondaire,Salarié,18.0,3554043,48,Crédit auto,13.0,Non,True
+1556,64,171007.0,Célibataire,Secondaire,Salarié,90.0,3865922,60,Microcrédit,13.0,Non,False
+1557,37,275852.0,Célibataire,Secondaire,Chômeur,136.0,309966,6,Crédit conso,36.0,Non,True
+1558,36,253823.0,Marié(e),Aucun,Indépendant,100.0,1781126,6,Crédit conso,95.0,Non,False
+1559,52,399809.0,Célibataire,Aucun,Salarié,36.0,4317136,60,Microcrédit,95.0,Non,False
+1560,69,199684.0,Marié(e),Universitaire,Salarié,106.0,1382103,6,Crédit conso,26.0,Non,True
+1561,60,288114.0,Célibataire,Universitaire,Informel,91.0,3962062,24,Microcrédit,79.0,Oui,True
+1562,5,329106.0,Célibataire,Universitaire,Salarié,51.0,2533587,6,Crédit conso,63.0,Non,False
+1563,62,398974.0,Célibataire,Secondaire,Indépendant,184.0,4137892,48,Microcrédit,17.0,Non,False
+1564,60,198224.0,Marié(e),Universitaire,Indépendant,215.0,4231717,48,Microcrédit,62.0,Non,False
+1565,51,188210.0,Marié(e),Secondaire,Salarié,27.0,1474820,24,Crédit auto,14.0,Non,False
+1566,26,,Divorcé(e),Secondaire,Indépendant,35.0,1838976,60,Microcrédit,78.0,Non,False
+1567,43,473629.0,Marié(e),,Informel,115.0,3614610,12,Crédit conso,56.0,Oui,False
+1568,19,388447.0,Marié(e),Secondaire,Indépendant,63.0,2080934,24,Crédit auto,83.0,Non,False
+1569,26,245779.0,Marié(e),Secondaire,Salarié,17.0,3324272,6,Crédit conso,49.0,Non,False
+1570,26,443143.0,Divorcé(e),Secondaire,Salarié,88.0,2068422,24,Crédit auto,16.0,Non,False
+1571,57,239813.0,Marié(e),Secondaire,Indépendant,162.0,2184707,48,Microcrédit,21.0,Non,False
+1572,34,322441.0,Célibataire,Universitaire,Informel,195.0,1809144,24,Crédit conso,34.0,Non,True
+1573,18,251017.0,Marié(e),Universitaire,Salarié,77.0,868838,24,Microcrédit,37.0,Non,False
+1574,42,289780.0,Marié(e),Universitaire,Salarié,166.0,4231497,12,Crédit auto,,Non,False
+1575,60,279176.0,Marié(e),Secondaire,Indépendant,,2889173,48,Crédit conso,,Non,False
+1576,57,207501.0,Célibataire,Universitaire,Indépendant,7.0,2608485,36,Crédit conso,56.0,Non,True
+1577,59,359249.0,Marié(e),Aucun,Salarié,215.0,3932224,36,Crédit conso,58.0,Non,False
+1578,42,,Divorcé(e),Secondaire,Informel,207.0,2439580,48,Microcrédit,95.0,Non,False
+1579,56,352769.0,Célibataire,Universitaire,Salarié,211.0,2822683,36,Microcrédit,63.0,Non,False
+1580,52,282022.0,Marié(e),Aucun,Informel,14.0,1975635,6,Microcrédit,27.0,Non,False
+1581,20,159343.0,Célibataire,Universitaire,Indépendant,6.0,2030413,36,Microcrédit,36.0,Non,False
+1582,67,420938.0,Célibataire,Secondaire,Indépendant,,4668055,6,Crédit auto,81.0,Non,False
+1583,54,223744.0,Célibataire,Universitaire,Salarié,85.0,4333327,48,Crédit conso,15.0,Non,False
+1584,61,286406.0,Célibataire,Universitaire,Informel,213.0,4409076,36,Crédit conso,84.0,Oui,False
+1585,61,313538.0,Marié(e),Secondaire,Salarié,117.0,1140092,36,Crédit conso,78.0,Non,False
+1586,68,285742.0,Célibataire,Secondaire,Salarié,63.0,3154490,60,Crédit auto,80.0,Oui,True
+1587,47,341541.0,Célibataire,Universitaire,Indépendant,11.0,4499927,6,Crédit conso,31.0,Non,False
+1588,55,357337.0,Célibataire,Secondaire,Informel,209.0,2686455,6,Crédit conso,68.0,Non,False
+1589,51,227516.0,Célibataire,Secondaire,Salarié,55.0,1851220,24,Crédit conso,,Non,False
+1590,29,412546.0,Célibataire,Universitaire,Salarié,173.0,4205035,12,Microcrédit,77.0,Non,True
+1591,36,223309.0,Marié(e),Secondaire,Informel,174.0,3610180,36,Crédit conso,41.0,Oui,True
+1592,54,283674.0,Célibataire,Universitaire,Informel,206.0,4573088,60,Crédit auto,92.0,Non,True
+1593,61,211232.0,Marié(e),Secondaire,Salarié,100.0,3803206,12,Crédit auto,10.0,Non,False
+1594,66,182652.0,Marié(e),Secondaire,Indépendant,15.0,2141862,60,Microcrédit,63.0,Non,False
+1595,34,354419.0,Célibataire,Universitaire,Indépendant,196.0,1013208,12,Microcrédit,55.0,Non,False
+1596,27,562189.0,Marié(e),Secondaire,Indépendant,1.0,1185583,36,Crédit conso,50.0,Non,False
+1597,66,213824.0,Célibataire,Secondaire,Informel,127.0,3876994,60,Crédit conso,50.0,Non,True
+1598,64,371532.0,Célibataire,Secondaire,Salarié,91.0,792003,6,Microcrédit,17.0,Non,True
+1599,29,217408.0,Célibataire,Secondaire,Informel,104.0,4754262,24,Crédit conso,41.0,Non,False
+1600,33,248951.0,Célibataire,Secondaire,Indépendant,181.0,1107721,60,Microcrédit,39.0,Non,True
+1601,41,425758.0,Marié(e),Secondaire,Indépendant,154.0,68226,48,Microcrédit,55.0,Oui,True
+1602,36,142646.0,Marié(e),Secondaire,Indépendant,30.0,3460674,36,Crédit conso,61.0,Non,False
+1603,25,116184.0,Célibataire,Secondaire,Chômeur,168.0,2695559,36,Crédit conso,98.0,Non,False
+1604,48,241280.0,Marié(e),Universitaire,Salarié,163.0,1162136,48,Crédit auto,70.0,Oui,False
+1605,38,316365.0,Célibataire,Universitaire,Salarié,46.0,3441469,12,Crédit conso,22.0,Non,False
+1606,34,296366.0,Marié(e),Secondaire,Salarié,42.0,3943809,24,Microcrédit,98.0,Non,False
+1607,40,286067.0,Célibataire,Universitaire,Chômeur,64.0,4629449,12,Microcrédit,49.0,Non,False
+1608,54,253413.0,Célibataire,Universitaire,Informel,49.0,3651070,48,Microcrédit,70.0,Non,True
+1609,33,328654.0,Célibataire,Secondaire,Indépendant,220.0,645929,48,Crédit conso,53.0,Oui,False
+1610,23,-41367.0,Célibataire,Universitaire,Salarié,0.0,101712,24,Crédit auto,71.0,Non,True
+1611,25,174919.0,Marié(e),Secondaire,Informel,199.0,4689709,48,Crédit auto,53.0,Non,True
+1612,42,240638.0,Marié(e),Universitaire,Informel,184.0,1025288,48,Crédit conso,57.0,Non,True
+1613,35,320453.0,Célibataire,Aucun,Indépendant,143.0,3850101,60,Crédit conso,83.0,Non,False
+1614,42,398976.0,Marié(e),Secondaire,Salarié,121.0,4574733,24,Crédit conso,68.0,Oui,False
+1615,29,807450.0,Marié(e),Universitaire,Salarié,27.0,4359582,36,Crédit auto,66.0,Non,False
+1616,32,395707.0,Marié(e),Aucun,Indépendant,85.0,4753576,12,Microcrédit,20.0,Non,False
+1617,43,204743.0,Célibataire,Secondaire,Informel,81.0,2312353,36,Crédit conso,34.0,Non,False
+1618,58,237009.0,Célibataire,Secondaire,Salarié,21.0,2958096,36,Microcrédit,70.0,Non,False
+1619,62,308143.0,Divorcé(e),Secondaire,Indépendant,40.0,3822093,60,Crédit conso,55.0,Non,False
+1620,43,229676.0,Marié(e),Universitaire,Salarié,75.0,784391,12,Crédit auto,63.0,Non,False
+1621,64,361011.0,Célibataire,Universitaire,Informel,146.0,1362784,36,Microcrédit,43.0,Non,False
+1622,49,209539.0,Célibataire,Secondaire,Indépendant,88.0,4864206,24,Microcrédit,93.0,Non,False
+1623,27,211046.0,Célibataire,Aucun,Salarié,177.0,3378367,12,Crédit conso,16.0,Non,False
+1624,33,355197.0,Marié(e),Universitaire,Indépendant,58.0,1431872,6,Crédit conso,71.0,Oui,True
+1625,24,173687.0,Marié(e),Secondaire,Salarié,68.0,4973175,60,Crédit auto,66.0,Non,False
+1626,34,274892.0,Célibataire,Universitaire,Salarié,,2633896,36,Crédit conso,85.0,Oui,False
+1627,40,,Marié(e),Secondaire,Informel,166.0,371064,48,Microcrédit,14.0,Non,False
+1628,43,431963.0,Marié(e),Secondaire,Salarié,122.0,4652844,12,Crédit auto,85.0,Oui,True
+1629,38,370655.0,Marié(e),Secondaire,Salarié,,2735400,6,Crédit conso,44.0,Oui,False
+1630,39,525010.0,Marié(e),Secondaire,Salarié,238.0,172994,48,Microcrédit,93.0,Non,False
+1631,24,383836.0,Marié(e),Secondaire,Salarié,6.0,1393348,6,Crédit conso,46.0,Non,False
+1632,31,685170.0,Célibataire,Secondaire,Salarié,100.0,4974760,36,Crédit conso,69.0,Non,False
+1633,32,316864.0,Marié(e),Secondaire,Salarié,110.0,1932460,48,Crédit conso,74.0,Non,False
+1634,24,158199.0,Célibataire,Aucun,Indépendant,179.0,1447581,36,Crédit conso,25.0,Non,False
+1635,26,407803.0,Célibataire,Aucun,Salarié,187.0,77949,48,Crédit conso,39.0,Non,False
+1636,68,139885.0,Célibataire,Secondaire,Informel,51.0,1301260,12,Crédit conso,82.0,Non,False
+1637,65,135084.0,Célibataire,Secondaire,Salarié,206.0,2482833,24,Crédit auto,51.0,Non,True
+1638,25,,Célibataire,Secondaire,Salarié,233.0,428147,24,Microcrédit,70.0,Non,False
+1639,67,201162.0,Célibataire,Secondaire,Salarié,,1880662,6,Microcrédit,83.0,Non,False
+1640,40,181052.0,Marié(e),Universitaire,Informel,25.0,1074483,60,Crédit conso,86.0,Non,False
+1641,5,123835.0,Célibataire,Universitaire,Indépendant,124.0,624989,48,Crédit conso,57.0,Non,True
+1642,35,448980.0,Marié(e),Secondaire,Informel,217.0,886943,36,Crédit conso,71.0,Oui,True
+1643,48,302988.0,Célibataire,Secondaire,Salarié,237.0,2558648,60,Crédit auto,93.0,Non,False
+1644,47,291223.0,Divorcé(e),Secondaire,Informel,89.0,3235155,12,Microcrédit,73.0,Non,False
+1645,69,408916.0,Marié(e),Universitaire,Salarié,121.0,4341484,12,Crédit conso,66.0,Oui,True
+1646,56,275625.0,Célibataire,Secondaire,Salarié,9.0,677838,12,Crédit conso,77.0,Non,False
+1647,52,175131.0,Marié(e),Secondaire,Indépendant,16.0,4120199,24,Crédit auto,,Non,False
+1648,35,79979.0,Marié(e),Universitaire,Salarié,205.0,1176528,36,Crédit auto,37.0,Non,True
+1649,59,169494.0,Marié(e),Secondaire,Chômeur,1.0,4310350,12,Crédit conso,86.0,Non,False
+1650,56,400541.0,Marié(e),Secondaire,Salarié,111.0,1920208,12,Microcrédit,12.0,Oui,False
+1651,34,124466.0,Marié(e),Secondaire,Chômeur,204.0,2762510,6,Microcrédit,46.0,Non,False
+1652,31,285312.0,Marié(e),Universitaire,Indépendant,26.0,884754,48,Microcrédit,57.0,Oui,False
+1653,48,353392.0,Célibataire,Aucun,Indépendant,200.0,3265974,48,Microcrédit,,Non,False
+1654,41,278534.0,Célibataire,Universitaire,Salarié,70.0,2687023,48,Microcrédit,92.0,Oui,True
+1655,52,1449490.0,Marié(e),Universitaire,Salarié,175.0,1443440,60,Crédit conso,26.0,Non,False
+1656,61,315560.0,Célibataire,Secondaire,Chômeur,201.0,498431,6,Crédit conso,91.0,Non,True
+1657,62,287928.0,Célibataire,Secondaire,Salarié,,1778789,24,Microcrédit,91.0,Non,False
+1658,51,410907.0,Célibataire,,Indépendant,8.0,449325,60,Crédit conso,96.0,Oui,True
+1659,20,145970.0,Célibataire,Universitaire,Chômeur,85.0,2469053,6,Crédit conso,49.0,Non,False
+1660,54,274042.0,Divorcé(e),Universitaire,Salarié,22.0,1361958,12,Crédit conso,59.0,Non,False
+1661,60,68175.0,Célibataire,Secondaire,Indépendant,198.0,2792710,36,Crédit conso,82.0,Non,False
+1662,57,42625.0,Célibataire,Universitaire,Indépendant,239.0,65064,60,Crédit conso,38.0,Non,False
+1663,43,241832.0,Marié(e),Aucun,Salarié,72.0,3856708,60,Crédit auto,60.0,Non,False
+1664,40,,Marié(e),Aucun,Salarié,26.0,709830,12,Crédit conso,51.0,Non,False
+1665,61,413066.0,Célibataire,Universitaire,Indépendant,215.0,989507,12,Microcrédit,38.0,Oui,False
+1666,56,491979.0,Célibataire,Universitaire,Salarié,92.0,1437979,36,Crédit conso,75.0,Oui,True
+1667,32,381986.0,Divorcé(e),Secondaire,Informel,80.0,686480,48,Microcrédit,26.0,Non,True
+1668,66,322716.0,Marié(e),Universitaire,Salarié,83.0,1457296,60,Crédit auto,40.0,Non,False
+1669,21,265996.0,Célibataire,Universitaire,Chômeur,198.0,2776921,6,Crédit auto,61.0,Non,False
+1670,46,96877.0,Célibataire,Universitaire,Salarié,42.0,1261694,24,Crédit conso,48.0,Non,True
+1671,39,235396.0,Célibataire,Universitaire,Indépendant,,520471,12,Crédit conso,69.0,Oui,True
+1672,42,379037.0,Célibataire,Universitaire,Indépendant,6.0,936357,12,Crédit conso,60.0,Oui,True
+1673,30,339828.0,Célibataire,Secondaire,Salarié,91.0,1421028,24,Microcrédit,93.0,Non,False
+1674,35,121366.0,Marié(e),Universitaire,Salarié,82.0,506435,6,Microcrédit,25.0,Non,True
+1675,50,311402.0,Célibataire,Secondaire,Informel,190.0,588359,12,Microcrédit,,Non,False
+1676,33,302839.0,Marié(e),Universitaire,Informel,83.0,2519536,24,Crédit conso,99.0,Oui,True
+1677,62,284989.0,Célibataire,Secondaire,Salarié,43.0,4770710,12,Crédit conso,93.0,Oui,True
+1678,59,247214.0,Marié(e),Universitaire,Indépendant,166.0,3258136,48,Crédit conso,51.0,Non,False
+1679,61,,Marié(e),Secondaire,Salarié,,2166310,48,Crédit auto,60.0,Oui,False
+1680,19,319731.0,Célibataire,Aucun,Salarié,134.0,4952785,12,Crédit conso,33.0,Non,False
+1681,52,185854.0,Marié(e),Secondaire,Indépendant,197.0,594162,12,Crédit conso,91.0,Non,False
+1682,59,295501.0,Célibataire,Universitaire,Informel,24.0,4483443,48,Crédit conso,52.0,Oui,False
+1683,51,231060.0,Marié(e),Universitaire,Salarié,232.0,3518454,12,Crédit auto,82.0,Oui,True
+1684,47,101276.0,Marié(e),Secondaire,Chômeur,58.0,4366907,6,Crédit auto,28.0,Non,False
+1685,30,,Célibataire,Universitaire,Salarié,140.0,1032207,6,Crédit conso,93.0,Non,False
+1686,30,93631.0,Célibataire,Universitaire,Indépendant,102.0,1513497,36,Crédit conso,70.0,Non,True
+1687,35,348009.0,Célibataire,Universitaire,Indépendant,231.0,3789397,6,Microcrédit,72.0,Non,False
+1688,49,285588.0,Marié(e),Aucun,Indépendant,85.0,4742125,60,Crédit conso,35.0,Non,False
+1689,49,214450.0,Célibataire,Universitaire,Indépendant,208.0,3371453,60,Crédit auto,44.0,Non,False
+1690,52,392052.0,Célibataire,Secondaire,Salarié,111.0,828873,60,Crédit conso,76.0,Non,False
+1691,56,256799.0,Célibataire,Universitaire,Informel,85.0,516548,12,Crédit auto,65.0,Oui,True
+1692,63,106877.0,Célibataire,Universitaire,Informel,97.0,2482095,12,Microcrédit,49.0,Oui,True
+1693,99,206052.0,Marié(e),Universitaire,Salarié,61.0,4568633,24,Microcrédit,38.0,Non,False
+1694,46,413285.0,Célibataire,Universitaire,Informel,7.0,3667257,60,Crédit conso,15.0,Non,False
+1695,66,183052.0,Marié(e),Secondaire,Salarié,112.0,2450834,60,Crédit conso,61.0,Non,False
+1696,46,277522.0,Célibataire,Secondaire,Informel,172.0,2646057,6,Microcrédit,10.0,Non,True
+1697,61,324387.0,Célibataire,Secondaire,Salarié,145.0,3407198,48,Crédit conso,61.0,Non,False
+1698,33,308994.0,Marié(e),Aucun,Salarié,215.0,3630176,48,Microcrédit,33.0,Non,True
+1699,61,494945.0,Divorcé(e),Secondaire,Salarié,59.0,170026,36,Crédit conso,,Non,False
+1700,64,132369.0,Marié(e),Universitaire,Indépendant,59.0,496295,24,Crédit conso,16.0,Non,True
+1701,27,142353.0,Célibataire,Universitaire,Indépendant,105.0,2827540,48,Microcrédit,84.0,Non,False
+1702,47,134024.0,Célibataire,Secondaire,Salarié,,3762151,36,Crédit conso,20.0,Oui,True
+1703,42,220408.0,Marié(e),Secondaire,Salarié,193.0,4930730,6,Crédit conso,45.0,Non,False
+1704,56,359937.0,Célibataire,Aucun,Salarié,90.0,4998381,24,Crédit conso,29.0,Non,False
+1705,37,146826.0,Célibataire,Aucun,Indépendant,13.0,3279198,24,Crédit conso,72.0,Oui,False
+1706,22,361336.0,Marié(e),Aucun,Indépendant,47.0,2915530,60,Microcrédit,89.0,Non,False
+1707,18,253512.0,Marié(e),Universitaire,Salarié,102.0,1144526,12,Crédit conso,72.0,Non,False
+1708,47,,Divorcé(e),Aucun,Salarié,55.0,3906811,60,Crédit conso,78.0,Oui,False
+1709,66,74863.0,Divorcé(e),Universitaire,Informel,11.0,2425521,6,Microcrédit,97.0,Non,True
+1710,20,97242.0,Marié(e),Secondaire,Salarié,,543466,60,Crédit conso,39.0,Non,False
+1711,62,183414.0,Célibataire,Universitaire,Salarié,219.0,4324015,24,Crédit conso,39.0,Non,False
+1712,31,233084.0,Célibataire,Universitaire,Salarié,54.0,2288275,60,Microcrédit,93.0,Non,True
+1713,47,384606.0,Marié(e),Universitaire,Indépendant,155.0,3975300,36,Microcrédit,31.0,Oui,False
+1714,67,329908.0,Marié(e),Universitaire,Indépendant,109.0,3880278,60,Crédit conso,70.0,Oui,True
+1715,21,166105.0,Célibataire,Universitaire,Indépendant,216.0,283597,48,Crédit conso,30.0,Non,False
+1716,99,290866.0,Célibataire,Universitaire,Salarié,3.0,2695348,6,Microcrédit,46.0,Non,False
+1717,54,415154.0,Célibataire,Universitaire,Informel,217.0,4611295,6,Microcrédit,36.0,Non,False
+1718,42,437391.0,Marié(e),Secondaire,Salarié,35.0,3054494,24,Microcrédit,44.0,Non,False
+1719,65,218559.0,Célibataire,Secondaire,Informel,177.0,2925780,60,Crédit conso,47.0,Non,False
+1720,18,345828.0,Célibataire,Secondaire,Indépendant,130.0,4163942,24,Crédit conso,69.0,Oui,False
+1721,63,388995.0,Marié(e),Universitaire,Indépendant,0.0,2947596,24,Crédit conso,79.0,Oui,False
+1722,32,99292.0,Marié(e),Secondaire,Salarié,16.0,2164564,36,Microcrédit,41.0,Non,False
+1723,26,198759.0,Célibataire,Universitaire,Salarié,198.0,3160806,12,Microcrédit,89.0,Non,False
+1724,32,472001.0,Marié(e),,Indépendant,61.0,317800,24,Crédit auto,,Non,False
+1725,66,219896.0,Marié(e),Secondaire,Indépendant,47.0,2625326,12,Crédit conso,36.0,Non,False
+1726,41,-42895.0,Célibataire,Secondaire,Salarié,61.0,1507556,12,Crédit conso,12.0,Non,True
+1727,21,,Célibataire,Universitaire,Chômeur,68.0,1717349,6,Microcrédit,58.0,Oui,True
+1728,29,362462.0,Célibataire,Secondaire,Chômeur,146.0,3639974,48,Crédit conso,94.0,Oui,True
+1729,54,250651.0,Célibataire,Universitaire,Indépendant,102.0,4394899,48,Crédit conso,39.0,Oui,False
+1730,54,321536.0,Divorcé(e),Secondaire,Chômeur,109.0,4817039,60,Crédit auto,31.0,Oui,True
+1731,60,343822.0,Célibataire,Universitaire,Salarié,161.0,2196909,36,Crédit conso,28.0,Non,False
+1732,23,214506.0,Marié(e),Secondaire,Salarié,226.0,834402,36,Crédit auto,40.0,Oui,False
+1733,56,198060.0,Célibataire,Universitaire,Salarié,176.0,1489485,48,Microcrédit,29.0,Oui,True
+1734,63,265344.0,Célibataire,Secondaire,Indépendant,207.0,1038892,60,Microcrédit,28.0,Non,False
+1735,41,267777.0,Marié(e),Secondaire,Salarié,231.0,428976,48,Crédit conso,11.0,Non,True
+1736,28,255407.0,Célibataire,Secondaire,Chômeur,174.0,2197680,60,Crédit conso,49.0,Non,True
+1737,30,259515.0,Célibataire,Secondaire,Salarié,230.0,3494102,60,Microcrédit,48.0,Non,False
+1738,51,175145.0,Célibataire,Universitaire,Salarié,90.0,4292546,60,Crédit conso,81.0,Non,True
+1739,42,325028.0,Célibataire,Universitaire,Informel,232.0,509099,60,Crédit conso,63.0,Non,True
+1740,24,309923.0,Marié(e),Secondaire,Salarié,,3310416,6,Microcrédit,36.0,Oui,False
+1741,69,116399.0,Célibataire,Secondaire,Salarié,113.0,3687310,6,Microcrédit,,Oui,True
+1742,21,211083.0,Marié(e),Secondaire,Indépendant,,2673223,48,Microcrédit,21.0,Non,False
+1743,25,259307.0,Marié(e),Universitaire,Salarié,88.0,2175542,60,Crédit auto,87.0,Non,False
+1744,37,196568.0,Célibataire,Universitaire,Salarié,153.0,1170678,24,Crédit auto,80.0,Non,False
+1745,46,,Célibataire,Secondaire,Salarié,55.0,3475298,60,Crédit auto,26.0,Non,False
+1746,68,243311.0,Célibataire,Universitaire,Indépendant,77.0,2729628,24,Crédit conso,99.0,Non,False
+1747,62,266907.0,Marié(e),Universitaire,Chômeur,13.0,1717095,6,Microcrédit,93.0,Non,False
+1748,63,209929.0,Célibataire,Universitaire,Informel,205.0,753446,60,Crédit conso,19.0,Non,True
+1749,27,50678.0,Marié(e),Universitaire,Salarié,24.0,281360,12,Microcrédit,28.0,Oui,False
+1750,60,44965.0,Célibataire,Universitaire,Salarié,227.0,919946,48,Crédit conso,,Non,False
+1751,51,308960.0,Marié(e),Universitaire,Indépendant,131.0,2890689,60,Crédit conso,39.0,Non,False
+1752,43,276691.0,Célibataire,Secondaire,Chômeur,238.0,4130570,36,Microcrédit,39.0,Non,False
+1753,58,293866.0,Marié(e),Universitaire,Salarié,206.0,3854379,24,Crédit conso,34.0,Oui,False
+1754,66,263447.0,Célibataire,Secondaire,Salarié,31.0,4354395,60,Crédit conso,97.0,Non,False
+1755,20,271456.0,Célibataire,Secondaire,Informel,81.0,3032856,12,Crédit conso,83.0,Oui,True
+1756,23,346902.0,Célibataire,Secondaire,Chômeur,77.0,623681,24,Crédit auto,75.0,Non,False
+1757,22,294461.0,Célibataire,Universitaire,Salarié,192.0,1168346,12,Crédit conso,44.0,Non,False
+1758,22,354090.0,Divorcé(e),Secondaire,Salarié,105.0,3170309,48,Crédit conso,60.0,Non,True
+1759,64,267146.0,Célibataire,Secondaire,Salarié,188.0,849800,48,Crédit conso,80.0,Non,False
+1760,40,219961.0,Célibataire,Secondaire,Salarié,19.0,4429689,48,Microcrédit,80.0,Non,True
+1761,66,269420.0,Marié(e),,Indépendant,73.0,98838,6,Crédit conso,36.0,Oui,True
+1762,26,166382.0,Célibataire,Secondaire,Indépendant,9.0,2680174,12,Crédit auto,19.0,Non,False
+1763,52,212015.0,Marié(e),Universitaire,Indépendant,122.0,2778627,60,Crédit conso,52.0,Non,False
+1764,37,267757.0,Marié(e),,Salarié,215.0,4343633,36,Crédit auto,64.0,Oui,True
+1765,66,266431.0,Célibataire,,Salarié,33.0,2667298,36,Crédit conso,,Non,False
+1766,59,239358.0,Divorcé(e),Universitaire,Salarié,188.0,3601141,48,Crédit conso,15.0,Non,False
+1767,52,111181.0,Célibataire,Universitaire,Salarié,219.0,905327,36,Crédit auto,15.0,Non,True
+1768,67,313640.0,Célibataire,Secondaire,Informel,154.0,3316152,24,Microcrédit,86.0,Non,True
+1769,35,333422.0,Marié(e),Universitaire,Salarié,39.0,3121487,12,Microcrédit,57.0,Non,False
+1770,34,414369.0,Marié(e),Universitaire,Salarié,192.0,4083415,12,Microcrédit,86.0,Oui,False
+1771,41,294177.0,Célibataire,Secondaire,Salarié,126.0,370217,12,Crédit conso,11.0,Non,True
+1772,20,250146.0,Marié(e),Secondaire,Indépendant,32.0,294042,24,Crédit conso,92.0,Non,False
+1773,49,148697.0,Célibataire,Universitaire,Indépendant,195.0,275683,60,Microcrédit,60.0,Non,False
+1774,52,399201.0,Célibataire,Universitaire,Informel,70.0,1314123,6,Crédit conso,,Non,True
+1775,55,274783.0,Marié(e),Secondaire,Salarié,136.0,1342179,24,Microcrédit,28.0,Non,False
+1776,30,269337.0,Célibataire,Secondaire,Informel,143.0,1378142,12,Crédit auto,11.0,Non,True
+1777,64,,Célibataire,Secondaire,Salarié,132.0,2219815,12,Crédit auto,60.0,Non,True
+1778,42,218203.0,Marié(e),Universitaire,Salarié,97.0,4345520,12,Microcrédit,35.0,Non,True
+1779,26,318826.0,Divorcé(e),Secondaire,Chômeur,123.0,2922040,60,Microcrédit,79.0,Non,False
+1780,21,147855.0,Célibataire,Secondaire,Salarié,150.0,1355068,36,Microcrédit,,Oui,False
+1781,31,412543.0,Marié(e),Universitaire,Indépendant,42.0,4539191,6,Microcrédit,32.0,Non,False
+1782,54,,Marié(e),Secondaire,Salarié,113.0,584396,24,Crédit auto,63.0,Non,False
+1783,51,214593.0,Divorcé(e),Secondaire,Indépendant,88.0,1303282,12,Crédit conso,24.0,Oui,True
+1784,28,163613.0,Marié(e),Secondaire,Informel,184.0,3756196,48,Microcrédit,15.0,Oui,True
+1785,5,48479.0,Célibataire,Universitaire,Informel,178.0,4037422,6,Crédit auto,44.0,Non,False
+1786,20,124858.0,Célibataire,Aucun,Informel,12.0,4910787,48,Crédit conso,84.0,Non,False
+1787,45,322991.0,Célibataire,Universitaire,Indépendant,127.0,2099871,6,Crédit conso,17.0,Non,False
+1788,46,281534.0,Marié(e),Secondaire,Salarié,151.0,4568382,12,Crédit auto,66.0,Non,False
+1789,26,299365.0,Marié(e),Secondaire,Indépendant,138.0,1963894,6,Crédit conso,59.0,Non,False
+1790,20,,Marié(e),Secondaire,Informel,51.0,80881,6,Crédit conso,58.0,Non,False
+1791,42,210418.0,Divorcé(e),Secondaire,Salarié,16.0,3293899,12,Microcrédit,97.0,Non,False
+1792,51,386727.0,Célibataire,Universitaire,Indépendant,164.0,3095313,60,Microcrédit,30.0,Non,False
+1793,29,240397.0,Célibataire,,Informel,12.0,4462119,48,Crédit conso,45.0,Non,False
+1794,59,122770.0,Célibataire,Universitaire,Indépendant,189.0,2458247,60,Crédit conso,80.0,Non,True
+1795,26,238839.0,Célibataire,Aucun,Salarié,218.0,2418048,48,Crédit conso,78.0,Non,False
+1796,32,172898.0,Célibataire,Universitaire,Informel,,691627,36,Crédit auto,67.0,Non,False
+1797,57,283367.0,Célibataire,Universitaire,Salarié,96.0,755051,48,Crédit conso,72.0,Non,False
+1798,42,252054.0,Marié(e),Universitaire,Salarié,105.0,1047807,48,Crédit auto,25.0,Non,True
+1799,22,304329.0,Marié(e),Secondaire,Indépendant,95.0,4528791,6,Crédit conso,,Non,False
+1800,28,128207.0,Marié(e),Secondaire,Salarié,7.0,274320,36,Crédit conso,87.0,Oui,False
+1801,51,205128.0,Marié(e),Secondaire,Informel,55.0,4788265,12,Crédit conso,61.0,Non,True
+1802,41,359043.0,Célibataire,Universitaire,Salarié,220.0,3552896,12,Crédit auto,11.0,Non,True
+1803,32,114571.0,Marié(e),Secondaire,Salarié,103.0,819483,24,Crédit conso,98.0,Non,False
+1804,99,149688.0,Marié(e),Universitaire,Salarié,82.0,4282383,36,Crédit conso,86.0,Non,True
+1805,25,269929.0,Marié(e),Universitaire,Chômeur,197.0,3239948,6,Crédit auto,,Non,True
+1806,22,278672.0,Célibataire,Secondaire,Indépendant,43.0,2260030,24,Microcrédit,90.0,Non,False
+1807,65,201115.0,Célibataire,Universitaire,Salarié,187.0,3312311,24,Crédit auto,85.0,Oui,False
+1808,43,222156.0,Célibataire,Universitaire,Salarié,102.0,98720,12,Microcrédit,,Oui,False
+1809,35,,Marié(e),Universitaire,Salarié,111.0,1637582,48,Crédit auto,95.0,Non,False
+1810,23,334963.0,Marié(e),Secondaire,Indépendant,168.0,3624541,6,Microcrédit,48.0,Non,False
+1811,54,143077.0,Marié(e),Secondaire,Salarié,148.0,4735871,36,Crédit auto,10.0,Oui,False
+1812,65,286431.0,Célibataire,Secondaire,Indépendant,213.0,3119474,24,Microcrédit,46.0,Non,False
+1813,30,401201.0,Marié(e),Universitaire,Indépendant,41.0,3948486,6,Crédit conso,30.0,Non,False
+1814,45,238410.0,Divorcé(e),Universitaire,Informel,,4650384,12,Microcrédit,10.0,Non,False
+1815,22,142016.0,Célibataire,Secondaire,Indépendant,201.0,4856970,24,Crédit conso,13.0,Oui,True
+1816,30,137390.0,Célibataire,Universitaire,Indépendant,156.0,2848627,24,Crédit auto,67.0,Non,False
+1817,34,233926.0,Divorcé(e),Aucun,Salarié,207.0,1483038,60,Microcrédit,10.0,Non,False
+1818,67,353584.0,Célibataire,Universitaire,Informel,192.0,2592322,12,Crédit auto,22.0,Non,False
+1819,57,245924.0,Divorcé(e),Universitaire,Informel,144.0,1734009,60,Microcrédit,55.0,Non,False
+1820,62,268923.0,Divorcé(e),Universitaire,Salarié,29.0,2027924,12,Crédit auto,56.0,Oui,False
+1821,49,150365.0,Marié(e),Universitaire,Chômeur,25.0,1636282,12,Crédit conso,90.0,Oui,False
+1822,46,348311.0,Marié(e),Secondaire,Salarié,180.0,3153300,60,Microcrédit,85.0,Non,True
+1823,68,135434.0,Marié(e),Secondaire,Salarié,124.0,2759515,6,Crédit conso,16.0,Non,True
+1824,20,199550.0,Marié(e),Universitaire,Salarié,237.0,3698850,6,Crédit conso,60.0,Non,True
+1825,57,312991.0,Célibataire,Secondaire,Chômeur,18.0,2474523,6,Microcrédit,12.0,Non,False
+1826,51,46056.0,Célibataire,Secondaire,Indépendant,52.0,4650355,48,Microcrédit,59.0,Oui,True
+1827,57,267396.0,Célibataire,Universitaire,Informel,84.0,1586843,24,Microcrédit,35.0,Non,False
+1828,44,146092.0,Marié(e),Secondaire,Salarié,16.0,937889,6,Crédit conso,40.0,Non,False
+1829,30,251654.0,Célibataire,Universitaire,Indépendant,,3565376,48,Crédit conso,71.0,Oui,False
+1830,62,214794.0,Célibataire,Universitaire,Salarié,,3844218,24,Crédit conso,35.0,Non,False
+1831,50,460583.0,Célibataire,Universitaire,Informel,212.0,3753535,6,Crédit conso,76.0,Oui,False
+1832,23,210687.0,Marié(e),Universitaire,Salarié,180.0,729520,12,Microcrédit,64.0,Non,False
+1833,41,434265.0,Divorcé(e),Universitaire,Salarié,104.0,4711905,36,Crédit conso,37.0,Non,False
+1834,36,308695.0,Divorcé(e),Universitaire,Salarié,103.0,3599292,6,Crédit conso,53.0,Non,False
+1835,33,169854.0,Célibataire,Universitaire,Informel,191.0,657748,36,Crédit conso,90.0,Non,True
+1836,57,283081.0,Marié(e),Secondaire,Indépendant,172.0,298792,6,Microcrédit,47.0,Non,False
+1837,45,219559.0,Marié(e),Universitaire,Indépendant,176.0,4873260,12,Microcrédit,39.0,Oui,False
+1838,50,274215.0,Marié(e),Universitaire,Indépendant,146.0,1113205,36,Crédit conso,75.0,Non,False
+1839,65,178610.0,Marié(e),,Chômeur,123.0,885488,48,Crédit conso,17.0,Non,True
+1840,58,419017.0,Célibataire,Aucun,Informel,198.0,3993433,12,Microcrédit,23.0,Oui,False
+1841,30,342539.0,Divorcé(e),Universitaire,Informel,80.0,188966,36,Crédit conso,71.0,Non,False
+1842,60,253178.0,Célibataire,Aucun,Salarié,192.0,1018305,36,Crédit auto,84.0,Non,False
+1843,62,422911.0,Célibataire,,Salarié,36.0,2269540,60,Crédit auto,72.0,Non,False
+1844,42,257427.0,Marié(e),Universitaire,Chômeur,120.0,2350660,60,Crédit auto,88.0,Non,False
+1845,59,359762.0,Célibataire,Secondaire,Indépendant,69.0,675070,12,Crédit conso,75.0,Non,True
+1846,53,253830.0,Célibataire,Universitaire,Salarié,153.0,3631870,12,Microcrédit,49.0,Non,False
+1847,44,289388.0,Marié(e),Aucun,Indépendant,129.0,4054750,12,Crédit conso,22.0,Non,False
+1848,55,241856.0,Célibataire,Universitaire,Chômeur,58.0,2579195,24,Crédit conso,26.0,Non,True
+1849,24,259530.0,Marié(e),Secondaire,Salarié,223.0,3633719,48,Microcrédit,24.0,Non,False
+1850,22,1335265.0,Marié(e),Universitaire,Indépendant,239.0,1388245,6,Microcrédit,42.0,Non,True
+1851,60,183026.0,Marié(e),Secondaire,Informel,117.0,3562385,60,Crédit conso,25.0,Oui,True
+1852,62,209893.0,Marié(e),Secondaire,Indépendant,132.0,2088731,36,Crédit conso,22.0,Non,False
+1853,68,228324.0,Marié(e),Secondaire,Salarié,36.0,4897993,60,Crédit auto,95.0,Non,False
+1854,48,272971.0,Marié(e),Secondaire,Chômeur,30.0,4930150,6,Crédit auto,32.0,Non,True
+1855,40,246942.0,Marié(e),Secondaire,Chômeur,203.0,4604142,12,Crédit auto,45.0,Non,False
+1856,59,367303.0,Marié(e),Aucun,Informel,98.0,242527,60,Crédit conso,52.0,Non,False
+1857,27,334711.0,Marié(e),Secondaire,Indépendant,93.0,3756152,48,Crédit conso,59.0,Non,False
+1858,49,230367.0,Marié(e),Universitaire,Salarié,175.0,1029929,48,Crédit auto,,Non,False
+1859,60,388178.0,Célibataire,Universitaire,Chômeur,5.0,2203691,24,Crédit auto,90.0,Oui,False
+1860,47,437302.0,Célibataire,Universitaire,Salarié,14.0,262736,60,Crédit auto,22.0,Non,False
+1861,56,45617.0,Divorcé(e),Universitaire,Informel,,468158,12,Crédit conso,39.0,Non,False
+1862,48,343229.0,Célibataire,Secondaire,Chômeur,188.0,1166939,36,Crédit conso,66.0,Oui,True
+1863,35,180701.0,Célibataire,Secondaire,Indépendant,15.0,528739,24,Crédit conso,39.0,Oui,True
+1864,53,330074.0,Marié(e),Secondaire,Informel,19.0,292723,12,Crédit conso,80.0,Non,False
+1865,19,373823.0,Célibataire,,Informel,76.0,2078366,24,Crédit conso,19.0,Non,False
+1866,31,811500.0,Célibataire,Universitaire,Salarié,43.0,4855029,60,Crédit auto,75.0,Oui,False
+1867,30,64767.0,Divorcé(e),Aucun,Indépendant,169.0,4901307,6,Crédit conso,92.0,Non,True
+1868,46,333543.0,Marié(e),Secondaire,Salarié,45.0,2000908,60,Microcrédit,48.0,Non,True
+1869,29,263540.0,Célibataire,Secondaire,Indépendant,94.0,860161,12,Microcrédit,46.0,Non,False
+1870,56,83156.0,Divorcé(e),Universitaire,Salarié,,3818995,36,Crédit conso,12.0,Non,False
+1871,19,502956.0,Divorcé(e),Universitaire,Indépendant,63.0,4515905,36,Microcrédit,98.0,Non,False
+1872,49,312441.0,Célibataire,Secondaire,Informel,156.0,240701,12,Crédit conso,43.0,Non,True
+1873,30,317010.0,Célibataire,Secondaire,Chômeur,130.0,1524542,24,Crédit auto,95.0,Oui,True
+1874,63,386581.0,Marié(e),Universitaire,Salarié,8.0,3565994,48,Microcrédit,47.0,Non,False
+1875,44,191917.0,Marié(e),Universitaire,Indépendant,202.0,2249172,12,Crédit auto,23.0,Non,False
+1876,66,263045.0,Marié(e),Aucun,Indépendant,202.0,2381770,60,Crédit conso,73.0,Non,False
+1877,58,118067.0,Marié(e),Universitaire,Chômeur,152.0,3888878,36,Crédit conso,48.0,Non,False
+1878,34,189205.0,Marié(e),Secondaire,Indépendant,213.0,1973413,6,Crédit conso,63.0,Oui,True
+1879,57,288566.0,Célibataire,Universitaire,Indépendant,41.0,952562,36,Crédit conso,11.0,Non,False
+1880,48,83471.0,Marié(e),Universitaire,Chômeur,173.0,4409797,48,Crédit conso,52.0,Non,False
+1881,51,186371.0,Célibataire,,Salarié,72.0,1953046,36,Crédit conso,62.0,Non,False
+1882,41,,Marié(e),Secondaire,Chômeur,83.0,2920469,48,Crédit conso,12.0,Oui,False
+1883,62,264209.0,Marié(e),Universitaire,Chômeur,58.0,4457577,12,Crédit conso,50.0,Non,False
+1884,52,307470.0,Célibataire,Secondaire,Chômeur,,3782341,36,Microcrédit,17.0,Non,False
+1885,65,324215.0,Marié(e),Universitaire,Salarié,201.0,4532048,24,Microcrédit,99.0,Non,False
+1886,23,349881.0,Célibataire,Universitaire,Indépendant,149.0,2357846,60,Crédit conso,84.0,Non,False
+1887,36,387211.0,Célibataire,Universitaire,Informel,,2409203,24,Crédit auto,72.0,Non,True
+1888,47,310724.0,Marié(e),Secondaire,Salarié,62.0,3625115,60,Microcrédit,74.0,Oui,False
+1889,24,438733.0,Célibataire,Secondaire,Indépendant,72.0,3519398,36,Crédit auto,88.0,Non,False
+1890,27,261950.0,Marié(e),Universitaire,Salarié,60.0,1873384,36,Crédit conso,13.0,Non,True
+1891,58,232667.0,Célibataire,Aucun,Salarié,63.0,2308618,60,Crédit conso,77.0,Oui,True
+1892,49,310730.0,Marié(e),Universitaire,Indépendant,68.0,3341196,6,Microcrédit,,Non,False
+1893,51,228358.0,Marié(e),Universitaire,Indépendant,167.0,1050209,36,Crédit auto,84.0,Non,False
+1894,45,435256.0,Marié(e),,Salarié,202.0,162168,6,Crédit auto,59.0,Oui,True
+1895,32,363098.0,Célibataire,Universitaire,Indépendant,128.0,4878405,6,Crédit conso,32.0,Non,False
+1896,47,325027.0,Divorcé(e),,Indépendant,105.0,2404112,60,Crédit conso,70.0,Non,False
+1897,54,263141.0,Célibataire,Secondaire,Indépendant,64.0,4902858,6,Crédit conso,56.0,Non,False
+1898,46,209252.0,Célibataire,Universitaire,Indépendant,121.0,3462661,6,Crédit conso,12.0,Non,False
+1899,39,320132.0,Célibataire,Universitaire,Indépendant,61.0,2626063,12,Crédit conso,26.0,Non,False
+1900,21,137290.0,Célibataire,Secondaire,Indépendant,181.0,1862878,24,Crédit auto,31.0,Oui,True
+1901,37,403436.0,Divorcé(e),Universitaire,Salarié,102.0,2339358,6,Crédit auto,25.0,Non,False
+1902,49,232236.0,Célibataire,Secondaire,Indépendant,59.0,311041,24,Microcrédit,89.0,Non,False
+1903,53,280510.0,Marié(e),Secondaire,Indépendant,45.0,3351777,6,Microcrédit,12.0,Non,False
+1904,67,159039.0,Marié(e),Secondaire,Indépendant,4.0,4346271,24,Crédit conso,,Oui,True
+1905,21,,Célibataire,Universitaire,Salarié,112.0,443345,36,Crédit auto,,Non,True
+1906,44,,Marié(e),Secondaire,Informel,149.0,1420403,36,Crédit auto,51.0,Non,False
+1907,34,314922.0,Célibataire,Secondaire,Salarié,217.0,3503203,24,Crédit conso,11.0,Non,False
+1908,29,325739.0,Célibataire,Secondaire,Chômeur,180.0,2395871,6,Microcrédit,48.0,Non,False
+1909,39,185236.0,Célibataire,Universitaire,Salarié,69.0,2588871,12,Crédit conso,55.0,Non,False
+1910,34,137647.0,Divorcé(e),Secondaire,Chômeur,159.0,208621,24,Crédit conso,57.0,Oui,True
+1911,27,403189.0,Divorcé(e),Secondaire,Indépendant,239.0,3732358,48,Microcrédit,36.0,Non,True
+1912,18,230770.0,Célibataire,Secondaire,Indépendant,10.0,4018577,12,Microcrédit,24.0,Non,True
+1913,39,272484.0,Célibataire,Universitaire,Salarié,137.0,757609,48,Crédit auto,16.0,Non,False
+1914,43,298546.0,Marié(e),,Salarié,238.0,2652807,24,Crédit auto,66.0,Non,True
+1915,35,124629.0,Célibataire,Secondaire,Salarié,,280099,6,Crédit auto,,Non,True
+1916,67,296266.0,Marié(e),Universitaire,Salarié,97.0,2144269,48,Microcrédit,18.0,Non,False
+1917,31,259912.0,Marié(e),Secondaire,Indépendant,30.0,968241,24,Microcrédit,15.0,Oui,True
+1918,64,185646.0,Célibataire,Universitaire,Salarié,11.0,2672739,12,Crédit conso,66.0,Non,True
+1919,46,134346.0,Marié(e),Secondaire,Informel,107.0,1347816,6,Crédit auto,85.0,Non,True
+1920,29,310588.0,Célibataire,Secondaire,Salarié,79.0,4692356,48,Crédit conso,39.0,Oui,True
+1921,53,362771.0,Divorcé(e),Secondaire,Chômeur,165.0,4417757,24,Crédit conso,64.0,Oui,True
+1922,52,267859.0,Divorcé(e),Universitaire,Indépendant,,426430,6,Crédit conso,93.0,Oui,False
+1923,69,,Célibataire,Universitaire,Salarié,193.0,1052475,6,Crédit conso,93.0,Non,True
+1924,29,144266.0,Célibataire,Secondaire,Indépendant,51.0,368442,36,Crédit auto,63.0,Non,False
+1925,24,206787.0,Divorcé(e),Universitaire,Salarié,132.0,2040589,6,Microcrédit,36.0,Oui,False
+1926,46,406461.0,Divorcé(e),Aucun,Salarié,138.0,3977526,24,Crédit conso,93.0,Oui,False
+1927,28,225324.0,Célibataire,Aucun,Indépendant,24.0,2663182,12,Crédit conso,68.0,Non,False
+1928,50,203143.0,Marié(e),,Indépendant,34.0,1470545,60,Crédit auto,16.0,Non,False
+1929,23,82651.0,Célibataire,Universitaire,Chômeur,162.0,3311365,36,Microcrédit,49.0,Oui,True
+1930,64,,Célibataire,,Indépendant,21.0,311046,24,Crédit conso,81.0,Non,False
+1931,32,126706.0,Marié(e),Secondaire,Chômeur,164.0,1034413,24,Microcrédit,11.0,Non,False
+1932,49,149682.0,Célibataire,Aucun,Chômeur,213.0,2255349,24,Crédit conso,23.0,Non,True
+1933,68,1309975.0,Divorcé(e),Secondaire,Informel,182.0,1229436,48,Microcrédit,19.0,Non,False
+1934,28,209883.0,Célibataire,Aucun,Indépendant,202.0,110285,48,Microcrédit,59.0,Non,False
+1935,40,419949.0,Marié(e),Aucun,Salarié,95.0,2952450,12,Crédit conso,27.0,Oui,False
+1936,43,357800.0,Célibataire,,Salarié,226.0,3858681,24,Microcrédit,27.0,Non,False
+1937,51,189111.0,Marié(e),Secondaire,Indépendant,222.0,4515943,48,Crédit conso,25.0,Non,False
+1938,63,158318.0,Marié(e),Secondaire,Indépendant,236.0,4490434,48,Crédit conso,61.0,Non,True
+1939,51,388264.0,Célibataire,Secondaire,Salarié,116.0,3927796,48,Crédit auto,78.0,Non,False
+1940,46,416004.0,Marié(e),,Indépendant,199.0,564938,12,Crédit conso,61.0,Non,False
+1941,21,30575.0,Célibataire,Secondaire,Salarié,191.0,3120132,12,Microcrédit,40.0,Oui,True
+1942,34,259285.0,Célibataire,Universitaire,Informel,19.0,4503054,24,Microcrédit,93.0,Non,True
+1943,52,224812.0,Marié(e),Secondaire,Salarié,105.0,2439642,36,Crédit auto,32.0,Non,False
+1944,30,314912.0,Célibataire,Universitaire,Indépendant,225.0,4352925,24,Crédit conso,51.0,Non,False
+1945,58,444266.0,Marié(e),Aucun,Informel,3.0,4725919,48,Crédit auto,90.0,Non,False
+1946,56,201594.0,Marié(e),Secondaire,Salarié,17.0,168833,60,Crédit conso,71.0,Non,False
+1947,32,43930.0,Marié(e),Secondaire,Indépendant,50.0,2158086,48,Crédit auto,86.0,Non,True
+1948,46,307900.0,Célibataire,Secondaire,Informel,195.0,2440019,6,Microcrédit,59.0,Non,False
+1949,46,388996.0,Célibataire,Secondaire,Salarié,,1824702,60,Crédit conso,86.0,Non,False
+1950,28,219624.0,Célibataire,Universitaire,Salarié,,4726195,60,Crédit conso,90.0,Non,False
+1951,69,179496.0,Marié(e),Aucun,Salarié,136.0,2388782,24,Microcrédit,24.0,Non,True
+1952,49,206274.0,Marié(e),Secondaire,Indépendant,79.0,1659387,48,Crédit conso,99.0,Non,False
+1953,19,335020.0,Marié(e),Universitaire,Indépendant,,4083310,48,Crédit auto,53.0,Non,False
+1954,64,204553.0,Célibataire,Secondaire,Salarié,101.0,433094,36,Crédit conso,51.0,Non,False
+1955,31,282876.0,Célibataire,Universitaire,Indépendant,24.0,216804,6,Crédit auto,54.0,Non,False
+1956,37,252780.0,Célibataire,Secondaire,Salarié,195.0,3761662,24,Microcrédit,44.0,Non,False
+1957,39,242462.0,Célibataire,Universitaire,Informel,168.0,3437752,12,Crédit conso,,Non,False
+1958,28,320129.0,Célibataire,Secondaire,Salarié,58.0,2117139,24,Crédit conso,83.0,Oui,True
+1959,44,202142.0,Célibataire,Secondaire,Informel,44.0,4034936,60,Crédit conso,84.0,Non,False
+1960,20,206941.0,Célibataire,Universitaire,Indépendant,40.0,4525564,24,Crédit auto,47.0,Non,False
+1961,34,329760.0,Célibataire,Secondaire,Informel,37.0,4185241,36,Microcrédit,79.0,Non,False
+1962,61,151307.0,Célibataire,Secondaire,Indépendant,116.0,3308586,24,Microcrédit,73.0,Non,False
+1963,45,161977.0,Célibataire,Universitaire,Indépendant,18.0,3939359,36,Microcrédit,16.0,Non,False
+1964,46,123968.0,Célibataire,Secondaire,Salarié,13.0,4320924,60,Crédit conso,53.0,Non,False
+1965,38,334901.0,Célibataire,Secondaire,Informel,126.0,471972,36,Crédit conso,85.0,Non,False
+1966,64,239476.0,Marié(e),Universitaire,Indépendant,148.0,132604,48,Crédit auto,16.0,Non,False
+1967,33,118638.0,Célibataire,Secondaire,Indépendant,142.0,1908558,12,Crédit conso,75.0,Non,True
+1968,54,,Célibataire,Universitaire,Indépendant,2.0,2871331,60,Crédit conso,69.0,Non,False
+1969,37,194445.0,Célibataire,Universitaire,Informel,36.0,2432508,36,Crédit conso,10.0,Non,True
+1970,23,162832.0,Célibataire,Secondaire,Indépendant,116.0,2449414,6,Microcrédit,71.0,Oui,True
+1971,36,230432.0,Célibataire,Secondaire,Salarié,173.0,1640404,60,Crédit auto,96.0,Non,False
+1972,22,397872.0,Célibataire,Aucun,Indépendant,15.0,2334533,6,Crédit auto,98.0,Non,False
+1973,20,210503.0,Marié(e),Aucun,Indépendant,141.0,3916491,12,Crédit auto,27.0,Non,False
+1974,18,307533.0,Célibataire,Universitaire,Chômeur,8.0,4053615,36,Crédit conso,16.0,Non,False
+1975,55,322708.0,Célibataire,Secondaire,Informel,238.0,3839149,60,Crédit auto,63.0,Non,False
+1976,32,294327.0,Marié(e),Secondaire,Indépendant,6.0,4697193,60,Crédit conso,76.0,Non,False
+1977,51,377107.0,Célibataire,Universitaire,Salarié,141.0,2033756,12,Crédit conso,19.0,Non,False
+1978,52,179288.0,Célibataire,Universitaire,Informel,133.0,486060,48,Crédit auto,70.0,Non,False
+1979,66,145666.0,Marié(e),Secondaire,Indépendant,212.0,846184,6,Microcrédit,68.0,Oui,True
+1980,42,143703.0,Marié(e),Secondaire,Chômeur,14.0,1566503,60,Crédit conso,68.0,Non,True
+1981,41,235553.0,Célibataire,Universitaire,Salarié,179.0,483886,24,Crédit conso,78.0,Non,False
+1982,29,155295.0,Célibataire,,Salarié,71.0,4931142,6,Crédit conso,72.0,Non,False
+1983,35,264754.0,Célibataire,Universitaire,Salarié,161.0,469655,36,Crédit conso,17.0,Non,True
+1984,32,257698.0,Célibataire,Secondaire,Indépendant,103.0,1521602,12,Microcrédit,87.0,Non,False
+1985,61,351857.0,Marié(e),Aucun,Chômeur,128.0,1426956,6,Crédit auto,64.0,Non,False
+1986,33,279114.0,Célibataire,Aucun,Salarié,95.0,1012217,24,Crédit conso,15.0,Oui,False
+1987,44,208384.0,Célibataire,Secondaire,Informel,121.0,2936632,24,Microcrédit,10.0,Non,False
+1988,25,291084.0,Divorcé(e),Universitaire,Indépendant,114.0,2049370,12,Crédit conso,65.0,Non,False
+1989,63,146980.0,Divorcé(e),Universitaire,Informel,196.0,3778922,12,Crédit conso,84.0,Oui,False
+1990,42,246185.0,Célibataire,Universitaire,Salarié,221.0,388781,6,Crédit conso,97.0,Non,False
+1991,34,,Marié(e),Secondaire,Informel,213.0,341922,36,Crédit conso,19.0,Oui,True
+1992,46,262931.0,Célibataire,Universitaire,Salarié,147.0,2885900,48,Microcrédit,,Non,False
+1993,25,291506.0,Marié(e),,Informel,79.0,4365222,24,Crédit auto,25.0,Oui,True
+1994,32,185595.0,Célibataire,Universitaire,Salarié,6.0,1975044,12,Crédit auto,25.0,Non,False
+1995,44,365203.0,Célibataire,,Indépendant,134.0,3647120,48,Crédit conso,65.0,Non,False
+1996,63,432216.0,Célibataire,Secondaire,Informel,49.0,4699922,48,Crédit conso,15.0,Non,False
+1997,67,89732.0,Célibataire,Universitaire,Salarié,129.0,4201963,48,Crédit conso,39.0,Non,False
+1998,69,128440.0,Célibataire,Secondaire,Salarié,46.0,3705053,36,Crédit conso,72.0,Non,False
+1999,24,254308.0,Marié(e),Universitaire,Indépendant,13.0,822793,12,Crédit auto,,Non,False
+2000,20,224344.0,Marié(e),Secondaire,Indépendant,30.0,61957,24,Crédit auto,60.0,Non,True
